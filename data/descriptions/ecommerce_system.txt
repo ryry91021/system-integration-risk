@@ -1,0 +1,17 @@
+The system is a cloud-based e-commerce platform with five subsystems: Client Access, Identity, Commerce, Storage, and Integrations.
+The Client Access subsystem contains the Web Client, Load Balancer, API Gateway, and Rate Limit Service.
+The Identity subsystem contains the Authentication Service, User Service, User Database, and Session Cache.
+The Commerce subsystem contains the Catalog Service, Cart Service, Order Service, and Inventory Service.
+The Storage subsystem contains the Catalog Database, Cart Cache, Order Database, and Inventory Database.
+The Integrations subsystem contains the Payment Service, Payment Provider, Message Broker, and Notification Service.
+The Web Client depends on the Load Balancer using HTTPS. The Load Balancer depends on the API Gateway using HTTPS.
+The API Gateway depends on the Rate Limit Service, Authentication Service, Catalog Service, Cart Service, Order Service, and User Service using HTTPS.
+The Rate Limit Service depends on the Session Cache using the Redis protocol.
+The Authentication Service depends on the User Service using HTTPS and the Session Cache using the Redis protocol.
+The User Service depends on the User Database using the PostgreSQL protocol.
+The Catalog Service depends on the Catalog Database using the PostgreSQL protocol.
+The Cart Service depends on the Cart Cache using the Redis protocol and the Catalog Service using HTTPS.
+The Order Service depends on the Order Database using the PostgreSQL protocol. It also depends on the Cart Service, Inventory Service, and Payment Service using HTTPS. The Order Service depends on the Message Broker using AMQP to publish order events.
+The Inventory Service depends on the Inventory Database using the PostgreSQL protocol.
+The Payment Service depends on the Payment Provider with HTTPS to process transactions.
+The Notification Service depends on the Message Broker using AMQP to consume order events and the User Service using HTTPS to retrieve customer contact information.

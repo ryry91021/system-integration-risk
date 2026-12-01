@@ -1,0 +1,156 @@
+{
+  "nodes": 20,
+  "edges": 24,
+  "weakly_connected_components": 1,
+  "isolated_nodes": [],
+  "degree_distribution": {
+    "1": 7,
+    "2": 7,
+    "3": 2,
+    "4": 2,
+    "6": 1,
+    "7": 1
+  },
+  "components": [
+    {
+      "id": "Web Client",
+      "name": "Web Client",
+      "in_degree": 0,
+      "out_degree": 1,
+      "total_degree": 1
+    },
+    {
+      "id": "Load Balancer",
+      "name": "Load Balancer",
+      "in_degree": 1,
+      "out_degree": 1,
+      "total_degree": 2
+    },
+    {
+      "id": "API Gateway",
+      "name": "API Gateway",
+      "in_degree": 1,
+      "out_degree": 6,
+      "total_degree": 7
+    },
+    {
+      "id": "Rate Limit Service",
+      "name": "Rate Limit Service",
+      "in_degree": 1,
+      "out_degree": 1,
+      "total_degree": 2
+    },
+    {
+      "id": "Authentication Service",
+      "name": "Authentication Service",
+      "in_degree": 1,
+      "out_degree": 2,
+      "total_degree": 3
+    },
+    {
+      "id": "User Service",
+      "name": "User Service",
+      "in_degree": 3,
+      "out_degree": 1,
+      "total_degree": 4
+    },
+    {
+      "id": "User Database",
+      "name": "User Database",
+      "in_degree": 1,
+      "out_degree": 0,
+      "total_degree": 1
+    },
+    {
+      "id": "Session Cache",
+      "name": "Session Cache",
+      "in_degree": 2,
+      "out_degree": 0,
+      "total_degree": 2
+    },
+    {
+      "id": "Catalog Service",
+      "name": "Catalog Service",
+      "in_degree": 2,
+      "out_degree": 1,
+      "total_degree": 3
+    },
+    {
+      "id": "Cart Service",
+      "name": "Cart Service",
+      "in_degree": 2,
+      "out_degree": 2,
+      "total_degree": 4
+    },
+    {
+      "id": "Order Service",
+      "name": "Order Service",
+      "in_degree": 1,
+      "out_degree": 5,
+      "total_degree": 6
+    },
+    {
+      "id": "Inventory Service",
+      "name": "Inventory Service",
+      "in_degree": 1,
+      "out_degree": 1,
+      "total_degree": 2
+    },
+    {
+      "id": "Catalog Database",
+      "name": "Catalog Database",
+      "in_degree": 1,
+      "out_degree": 0,
+      "total_degree": 1
+    },
+    {
+      "id": "Cart Cache",
+      "name": "Cart Cache",
+      "in_degree": 1,
+      "out_degree": 0,
+      "total_degree": 1
+    },
+    {
+      "id": "Order Database",
+      "name": "Order Database",
+      "in_degree": 1,
+      "out_degree": 0,
+      "total_degree": 1
+    },
+    {
+      "id": "Inventory Database",
+      "name": "Inventory Database",
+      "in_degree": 1,
+      "out_degree": 0,
+      "total_degree": 1
+    },
+    {
+      "id": "Payment Service",
+      "name": "Payment Service",
+      "in_degree": 1,
+      "out_degree": 1,
+      "total_degree": 2
+    },
+    {
+      "id": "Payment Provider",
+      "name": "Payment Provider",
+      "in_degree": 1,
+      "out_degree": 0,
+      "total_degree": 1
+    },
+    {
+      "id": "Message Broker",
+      "name": "Message Broker",
+      "in_degree": 2,
+      "out_degree": 0,
+      "total_degree": 2
+    },
+    {
+      "id": "Notification Service",
+      "name": "Notification Service",
+      "in_degree": 0,
+      "out_degree": 2,
+      "total_degree": 2
+    }
+  ]
+}
