@@ -1,2 +1,7 @@
 __pycache__/
 .DS_Store
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
