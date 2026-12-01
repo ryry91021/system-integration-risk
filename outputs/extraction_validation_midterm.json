@@ -1,0 +1,63 @@
+{
+  "components": {
+    "expected": 3,
+    "extracted": 3,
+    "true_positives": 3,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "missing": [],
+    "unexpected": []
+  },
+  "dependencies": {
+    "expected": 2,
+    "extracted": 2,
+    "true_positives": 2,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "missing": [],
+    "unexpected": []
+  },
+  "subsystems": {
+    "expected": 3,
+    "extracted": 0,
+    "true_positives": 0,
+    "false_positives": 0,
+    "false_negatives": 3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "missing": [
+      [
+        "api gateway",
+        "application services"
+      ],
+      [
+        "authentication service",
+        "application services"
+      ],
+      [
+        "postgresql database",
+        "data storage"
+      ]
+    ],
+    "unexpected": []
+  },
+  "interfaces": {
+    "expected": 2,
+    "extracted": 2,
+    "true_positives": 2,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "missing": [],
+    "unexpected": []
+  }
+}

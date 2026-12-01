@@ -1,0 +1,31 @@
+{
+  "nodes": [
+    {
+      "id": "api-gateway",
+      "name": "API Gateway",
+      "subsystem": "Application Services"
+    },
+    {
+      "id": "auth-service",
+      "name": "Authentication Service",
+      "subsystem": "Application Services"
+    },
+    {
+      "id": "postgres-database",
+      "name": "PostgreSQL Database",
+      "subsystem": "Data Storage"
+    }
+  ],
+  "edges": [
+    {
+      "source": "api-gateway",
+      "target": "auth-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "auth-service",
+      "target": "postgres-database",
+      "interface": "PostgreSQL's wire protocol"
+    }
+  ]
+}
