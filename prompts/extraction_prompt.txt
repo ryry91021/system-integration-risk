@@ -7,6 +7,16 @@ Extract:
 - Directed dependencies
 - Interfaces associated with dependencies
 
+Subsystem extraction:
+- Identify all explicitly named subsystems.
+- Identify which components belong to each subsystem.
+- Assign the subsystem name to each corresponding component.
+- A statement assigning multiple components to a subsystem
+  applies to every listed component.
+- Return null only when no subsystem membership is specified.
+- Before returning the JSON, verify that every explicitly
+  stated subsystem assignment has been preserved.
+
 Rules:
 1. Only extract information supported by the input.
 2. Do not invent additional components or dependencies.
@@ -14,3 +24,11 @@ Rules:
 4. An edge A -> B means A depends on B.
 5. Do not confuse response traffic with dependencies.
 6. Return JSON matching the supplied schema.
+7. Preserve every explicitly stated subsystem assignment.
+8. Populate the subsystem field whenever membership is
+   specified in the system description.
+9. Use null for subsystem only when membership is not
+   specified or cannot be established from the input.
+10. Preserve explicitly stated communication interfaces.
+11. Extract every explicitly stated dependency without
+    introducing unsupported relationships.

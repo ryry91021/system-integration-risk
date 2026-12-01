@@ -16,14 +16,14 @@
       "total_degree": 1
     },
     {
-      "id": "auth-service",
+      "id": "authentication-service",
       "name": "Authentication Service",
       "in_degree": 1,
       "out_degree": 1,
       "total_degree": 2
     },
     {
-      "id": "postgres-database",
+      "id": "postgresql-database",
       "name": "PostgreSQL Database",
       "in_degree": 1,
       "out_degree": 0,

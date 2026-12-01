@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 from ollama import chat
-from pydantic import BaseModel, model_validator
+from pydantic import BaseModel, model_validator, Field
 
 
 class Component(BaseModel):
@@ -10,7 +10,12 @@ class Component(BaseModel):
     name: str
     type: str
     description: str
-    subsystem: str | None = None
+    subsystem: str | None = Field(description=(
+        "The explicitly stated subsystem to which this component "
+        "belongs. Preserve the subsystem name from the source "
+        "description. Use null only if membership is unspecified."
+        )
+    )
 
 
 class Dependency(BaseModel):
@@ -57,10 +62,11 @@ def extract_system(description: str) -> SystemGraph:
         format=SystemGraph.model_json_schema(),
         options={"temperature": 0}
     )
+    
+    message=str(response.message.content)
+    
 
-    return SystemGraph.model_validate_json(
-        response.message.content
-    )
+    return SystemGraph.model_validate_json(message)
 
 
 if __name__ == "__main__":
