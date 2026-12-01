@@ -1,0 +1,37 @@
+{
+  "nodes": [
+    {
+      "id": "api-gateway",
+      "name": "API Gateway",
+      "type": "Service",
+      "description": "Cloud-based application component for handling requests",
+      "subsystem": "Application Services"
+    },
+    {
+      "id": "authentication-service",
+      "name": "Authentication Service",
+      "type": "Service",
+      "description": "Cloud-based application component for validating requests and retrieving credentials",
+      "subsystem": "Application Services"
+    },
+    {
+      "id": "postgresql-database",
+      "name": "PostgreSQL Database",
+      "type": "Database",
+      "description": "Cloud-based application component for storing user credentials",
+      "subsystem": "Data Storage"
+    }
+  ],
+  "edges": [
+    {
+      "source": "api-gateway",
+      "target": "authentication-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "authentication-service",
+      "target": "postgresql-database",
+      "interface": "PostgreSQL's wire protocol"
+    }
+  ]
+}
