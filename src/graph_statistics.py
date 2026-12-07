@@ -5,6 +5,7 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 import networkx as nx
+from adjustText import adjust_text
 
 
 def analyze_graph(graph: nx.DiGraph) -> dict:
@@ -34,34 +35,111 @@ def analyze_graph(graph: nx.DiGraph) -> dict:
     return stats
 
 
-def visualize_graph(graph: nx.DiGraph, output: Path):
-    plt.figure(figsize=(11, 7))
+def visualize_graph(graph: nx.DiGraph, output_path: Path):
+    fig, ax = plt.subplots(figsize=(18, 12))
 
-    positions = nx.spring_layout(graph, seed=42)
+    subsystems = sorted({
+        data.get("subsystem") or "Unassigned"
+        for _, data in graph.nodes(data=True)
+    })
 
-    labels = {
-        node: data.get("name", node)
-        for node, data in graph.nodes(data=True)
+    cmap = plt.get_cmap("tab10")
+
+    colors = {
+        subsystem: cmap(i % 10)
+        for i, subsystem in enumerate(subsystems)
     }
 
-    nx.draw_networkx(
+    pos = nx.spring_layout(
         graph,
-        pos=positions,
-        labels=labels,
-        node_size=3500,
-        font_size=10,
-        arrows=True,
-        arrowsize=20,
-        node_color="lightblue",
-        edge_color="gray",
+        seed=42,
+        k=2.5,
+        iterations=500,
     )
 
-    plt.title("System Dependency Graph")
-    plt.axis("off")
-    plt.tight_layout()
-    plt.savefig(output, dpi=300, bbox_inches="tight")
-    plt.close()
+    for subsystem in subsystems:
+        nodes = [
+            node for node, data in graph.nodes(data=True)
+            if (data.get("subsystem") or "Unassigned") == subsystem
+        ]
 
+        nx.draw_networkx_nodes(
+            graph,
+            pos,
+            nodelist=nodes,
+            node_color=[colors[subsystem]],
+            node_size=450,
+            edgecolors="white",
+            linewidths=1.5,
+            label=subsystem,
+            ax=ax,
+        )
+
+    nx.draw_networkx_edges(
+        graph,
+        pos,
+        arrows=True,
+        arrowsize=16,
+        node_size=450,
+        edge_color="#64748b",
+        alpha=0.85,
+        width=1.2,
+        connectionstyle="arc3,rad=0.08",
+        ax=ax,
+    )
+
+    texts = []
+
+    for node, (x, y) in pos.items():
+        texts.append(
+            ax.text(
+                x,
+                y + 0.06,
+                graph.nodes[node].get("name", node),
+                fontsize=9,
+                ha="center",
+                va="bottom",
+            )
+        )
+
+    ax.margins(0.15)
+
+
+    ax.legend(
+        title="Subsystems",
+        loc="upper left",
+        frameon=True,
+    )
+
+    ax.set_title(
+        "System Dependency Graph",
+        fontsize=18,
+        fontweight="bold",
+        pad=20,
+    )
+
+    ax.axis("off")
+
+    fig.tight_layout()
+    adjust_text(
+            texts,
+            x=[p[0] for p in pos.values()],
+            y=[p[1] for p in pos.values()],
+            ax=ax,
+            expand=(1.3, 1.5),
+            force_text=(0.5, 0.8),
+            force_static=(0.5, 0.8),
+            arrowprops={
+                "arrowstyle": "-",
+                "color": "#94a3b8",
+                "lw": 0.5,
+            },
+            target_x=[p[0] for p in pos.values()],
+            target_y=[p[1] for p in pos.values()],
+            min_arrow_len=10,
+        )
+    fig.savefig(output_path, dpi=300, bbox_inches="tight")
+    plt.close(fig)
 
 def visualize_degree_distribution(stats: dict, output: Path):
     distribution = stats["degree_distribution"]
