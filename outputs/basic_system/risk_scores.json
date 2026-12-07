@@ -1,0 +1,41 @@
+{
+  "weights": {
+    "in_degree": 0.3,
+    "out_degree": 0.2,
+    "betweenness": 0.5
+  },
+  "nodes": 3,
+  "edges": 2,
+  "components": [
+    {
+      "id": "authentication-service",
+      "name": "Authentication Service",
+      "type": "Service",
+      "subsystem": "Application Services",
+      "in_degree_centrality": 0.5,
+      "out_degree_centrality": 0.5,
+      "betweenness_centrality": 0.5,
+      "risk_score": 0.5
+    },
+    {
+      "id": "postgresql-database",
+      "name": "PostgreSQL Database",
+      "type": "Database",
+      "subsystem": "Data Storage",
+      "in_degree_centrality": 0.5,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.15
+    },
+    {
+      "id": "api-gateway",
+      "name": "API Gateway",
+      "type": "Service",
+      "subsystem": "Application Services",
+      "in_degree_centrality": 0.0,
+      "out_degree_centrality": 0.5,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.1
+    }
+  ]
+}

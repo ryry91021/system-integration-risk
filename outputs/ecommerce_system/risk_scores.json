@@ -1,0 +1,211 @@
+{
+  "weights": {
+    "in_degree": 0.3,
+    "out_degree": 0.2,
+    "betweenness": 0.5
+  },
+  "nodes": 20,
+  "edges": 24,
+  "components": [
+    {
+      "id": "API Gateway",
+      "name": "API Gateway",
+      "type": "Component",
+      "subsystem": "Client Access",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.3157894736842105,
+      "betweenness_centrality": 0.0935672514619883,
+      "risk_score": 0.12573099415204678
+    },
+    {
+      "id": "Order Service",
+      "name": "Order Service",
+      "type": "Component",
+      "subsystem": "Commerce",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.2631578947368421,
+      "betweenness_centrality": 0.05263157894736842,
+      "risk_score": 0.09473684210526315
+    },
+    {
+      "id": "User Service",
+      "name": "User Service",
+      "type": "Component",
+      "subsystem": "Identity",
+      "in_degree_centrality": 0.15789473684210525,
+      "out_degree_centrality": 0.05263157894736842,
+      "betweenness_centrality": 0.014619883040935672,
+      "risk_score": 0.0652046783625731
+    },
+    {
+      "id": "Cart Service",
+      "name": "Cart Service",
+      "type": "Component",
+      "subsystem": "Commerce",
+      "in_degree_centrality": 0.10526315789473684,
+      "out_degree_centrality": 0.10526315789473684,
+      "betweenness_centrality": 0.017543859649122806,
+      "risk_score": 0.06140350877192982
+    },
+    {
+      "id": "Load Balancer",
+      "name": "Load Balancer",
+      "type": "Component",
+      "subsystem": "Client Access",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.05263157894736842,
+      "betweenness_centrality": 0.049707602339181284,
+      "risk_score": 0.05116959064327485
+    },
+    {
+      "id": "Catalog Service",
+      "name": "Catalog Service",
+      "type": "Component",
+      "subsystem": "Commerce",
+      "in_degree_centrality": 0.10526315789473684,
+      "out_degree_centrality": 0.05263157894736842,
+      "betweenness_centrality": 0.014619883040935672,
+      "risk_score": 0.049415204678362565
+    },
+    {
+      "id": "Authentication Service",
+      "name": "Authentication Service",
+      "type": "Component",
+      "subsystem": "Identity",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.10526315789473684,
+      "betweenness_centrality": 0.0043859649122807015,
+      "risk_score": 0.03903508771929824
+    },
+    {
+      "id": "Inventory Service",
+      "name": "Inventory Service",
+      "type": "Component",
+      "subsystem": "Commerce",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.05263157894736842,
+      "betweenness_centrality": 0.011695906432748537,
+      "risk_score": 0.03216374269005848
+    },
+    {
+      "id": "Payment Service",
+      "name": "Payment Service",
+      "type": "Component",
+      "subsystem": "Integrations",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.05263157894736842,
+      "betweenness_centrality": 0.011695906432748537,
+      "risk_score": 0.03216374269005848
+    },
+    {
+      "id": "Session Cache",
+      "name": "Session Cache",
+      "type": "Component",
+      "subsystem": "Identity",
+      "in_degree_centrality": 0.10526315789473684,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.03157894736842105
+    },
+    {
+      "id": "Message Broker",
+      "name": "Message Broker",
+      "type": "Component",
+      "subsystem": "Integrations",
+      "in_degree_centrality": 0.10526315789473684,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.03157894736842105
+    },
+    {
+      "id": "Rate Limit Service",
+      "name": "Rate Limit Service",
+      "type": "Component",
+      "subsystem": "Client Access",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.05263157894736842,
+      "betweenness_centrality": 0.0043859649122807015,
+      "risk_score": 0.02850877192982456
+    },
+    {
+      "id": "Notification Service",
+      "name": "Notification Service",
+      "type": "Component",
+      "subsystem": "Integrations",
+      "in_degree_centrality": 0.0,
+      "out_degree_centrality": 0.10526315789473684,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.021052631578947368
+    },
+    {
+      "id": "User Database",
+      "name": "User Database",
+      "type": "Component",
+      "subsystem": "Identity",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.015789473684210523
+    },
+    {
+      "id": "Catalog Database",
+      "name": "Catalog Database",
+      "type": "Component",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.015789473684210523
+    },
+    {
+      "id": "Cart Cache",
+      "name": "Cart Cache",
+      "type": "Component",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.015789473684210523
+    },
+    {
+      "id": "Order Database",
+      "name": "Order Database",
+      "type": "Component",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.015789473684210523
+    },
+    {
+      "id": "Inventory Database",
+      "name": "Inventory Database",
+      "type": "Component",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.015789473684210523
+    },
+    {
+      "id": "Payment Provider",
+      "name": "Payment Provider",
+      "type": "Component",
+      "subsystem": "Integrations",
+      "in_degree_centrality": 0.05263157894736842,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.015789473684210523
+    },
+    {
+      "id": "Web Client",
+      "name": "Web Client",
+      "type": "Component",
+      "subsystem": "Client Access",
+      "in_degree_centrality": 0.0,
+      "out_degree_centrality": 0.05263157894736842,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.010526315789473684
+    }
+  ]
+}
