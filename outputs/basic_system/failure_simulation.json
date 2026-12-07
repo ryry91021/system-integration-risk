@@ -1,0 +1,48 @@
+{
+  "nodes": 3,
+  "edges": 2,
+  "assumption": "All dependencies are required",
+  "components": [
+    {
+      "id": "postgresql-database",
+      "name": "PostgreSQL Database",
+      "subsystem": "Data Storage",
+      "directly_affected": [
+        "authentication-service"
+      ],
+      "indirectly_affected": [
+        "api-gateway"
+      ],
+      "affected_components": [
+        "api-gateway",
+        "authentication-service"
+      ],
+      "affected_count": 2,
+      "failure_impact": 1.0
+    },
+    {
+      "id": "authentication-service",
+      "name": "Authentication Service",
+      "subsystem": "Application Services",
+      "directly_affected": [
+        "api-gateway"
+      ],
+      "indirectly_affected": [],
+      "affected_components": [
+        "api-gateway"
+      ],
+      "affected_count": 1,
+      "failure_impact": 0.5
+    },
+    {
+      "id": "api-gateway",
+      "name": "API Gateway",
+      "subsystem": "Application Services",
+      "directly_affected": [],
+      "indirectly_affected": [],
+      "affected_components": [],
+      "affected_count": 0,
+      "failure_impact": 0.0
+    }
+  ]
+}

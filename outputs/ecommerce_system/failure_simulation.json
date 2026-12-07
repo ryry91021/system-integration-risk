@@ -1,0 +1,410 @@
+{
+  "nodes": 20,
+  "edges": 24,
+  "assumption": "All dependencies are required",
+  "components": [
+    {
+      "id": "User Database",
+      "name": "User Database",
+      "subsystem": "Identity",
+      "directly_affected": [
+        "User Service"
+      ],
+      "indirectly_affected": [
+        "API Gateway",
+        "Authentication Service",
+        "Load Balancer",
+        "Notification Service",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Authentication Service",
+        "Load Balancer",
+        "Notification Service",
+        "User Service",
+        "Web Client"
+      ],
+      "affected_count": 6,
+      "failure_impact": 0.3157894736842105
+    },
+    {
+      "id": "Catalog Database",
+      "name": "Catalog Database",
+      "subsystem": "Storage",
+      "directly_affected": [
+        "Catalog Service"
+      ],
+      "indirectly_affected": [
+        "API Gateway",
+        "Cart Service",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Cart Service",
+        "Catalog Service",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_count": 6,
+      "failure_impact": 0.3157894736842105
+    },
+    {
+      "id": "User Service",
+      "name": "User Service",
+      "subsystem": "Identity",
+      "directly_affected": [
+        "API Gateway",
+        "Authentication Service",
+        "Notification Service"
+      ],
+      "indirectly_affected": [
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Authentication Service",
+        "Load Balancer",
+        "Notification Service",
+        "Web Client"
+      ],
+      "affected_count": 5,
+      "failure_impact": 0.2631578947368421
+    },
+    {
+      "id": "Session Cache",
+      "name": "Session Cache",
+      "subsystem": "Identity",
+      "directly_affected": [
+        "Authentication Service",
+        "Rate Limit Service"
+      ],
+      "indirectly_affected": [
+        "API Gateway",
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Authentication Service",
+        "Load Balancer",
+        "Rate Limit Service",
+        "Web Client"
+      ],
+      "affected_count": 5,
+      "failure_impact": 0.2631578947368421
+    },
+    {
+      "id": "Catalog Service",
+      "name": "Catalog Service",
+      "subsystem": "Commerce",
+      "directly_affected": [
+        "API Gateway",
+        "Cart Service"
+      ],
+      "indirectly_affected": [
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Cart Service",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_count": 5,
+      "failure_impact": 0.2631578947368421
+    },
+    {
+      "id": "Cart Cache",
+      "name": "Cart Cache",
+      "subsystem": "Storage",
+      "directly_affected": [
+        "Cart Service"
+      ],
+      "indirectly_affected": [
+        "API Gateway",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Cart Service",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_count": 5,
+      "failure_impact": 0.2631578947368421
+    },
+    {
+      "id": "Inventory Database",
+      "name": "Inventory Database",
+      "subsystem": "Storage",
+      "directly_affected": [
+        "Inventory Service"
+      ],
+      "indirectly_affected": [
+        "API Gateway",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Inventory Service",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_count": 5,
+      "failure_impact": 0.2631578947368421
+    },
+    {
+      "id": "Payment Provider",
+      "name": "Payment Provider",
+      "subsystem": "Integrations",
+      "directly_affected": [
+        "Payment Service"
+      ],
+      "indirectly_affected": [
+        "API Gateway",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Load Balancer",
+        "Order Service",
+        "Payment Service",
+        "Web Client"
+      ],
+      "affected_count": 5,
+      "failure_impact": 0.2631578947368421
+    },
+    {
+      "id": "Message Broker",
+      "name": "Message Broker",
+      "subsystem": "Integrations",
+      "directly_affected": [
+        "Notification Service",
+        "Order Service"
+      ],
+      "indirectly_affected": [
+        "API Gateway",
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Load Balancer",
+        "Notification Service",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_count": 5,
+      "failure_impact": 0.2631578947368421
+    },
+    {
+      "id": "Cart Service",
+      "name": "Cart Service",
+      "subsystem": "Commerce",
+      "directly_affected": [
+        "API Gateway",
+        "Order Service"
+      ],
+      "indirectly_affected": [
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_count": 4,
+      "failure_impact": 0.21052631578947367
+    },
+    {
+      "id": "Inventory Service",
+      "name": "Inventory Service",
+      "subsystem": "Commerce",
+      "directly_affected": [
+        "Order Service"
+      ],
+      "indirectly_affected": [
+        "API Gateway",
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_count": 4,
+      "failure_impact": 0.21052631578947367
+    },
+    {
+      "id": "Order Database",
+      "name": "Order Database",
+      "subsystem": "Storage",
+      "directly_affected": [
+        "Order Service"
+      ],
+      "indirectly_affected": [
+        "API Gateway",
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_count": 4,
+      "failure_impact": 0.21052631578947367
+    },
+    {
+      "id": "Payment Service",
+      "name": "Payment Service",
+      "subsystem": "Integrations",
+      "directly_affected": [
+        "Order Service"
+      ],
+      "indirectly_affected": [
+        "API Gateway",
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Load Balancer",
+        "Order Service",
+        "Web Client"
+      ],
+      "affected_count": 4,
+      "failure_impact": 0.21052631578947367
+    },
+    {
+      "id": "Rate Limit Service",
+      "name": "Rate Limit Service",
+      "subsystem": "Client Access",
+      "directly_affected": [
+        "API Gateway"
+      ],
+      "indirectly_affected": [
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_count": 3,
+      "failure_impact": 0.15789473684210525
+    },
+    {
+      "id": "Authentication Service",
+      "name": "Authentication Service",
+      "subsystem": "Identity",
+      "directly_affected": [
+        "API Gateway"
+      ],
+      "indirectly_affected": [
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_count": 3,
+      "failure_impact": 0.15789473684210525
+    },
+    {
+      "id": "Order Service",
+      "name": "Order Service",
+      "subsystem": "Commerce",
+      "directly_affected": [
+        "API Gateway"
+      ],
+      "indirectly_affected": [
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_components": [
+        "API Gateway",
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_count": 3,
+      "failure_impact": 0.15789473684210525
+    },
+    {
+      "id": "API Gateway",
+      "name": "API Gateway",
+      "subsystem": "Client Access",
+      "directly_affected": [
+        "Load Balancer"
+      ],
+      "indirectly_affected": [
+        "Web Client"
+      ],
+      "affected_components": [
+        "Load Balancer",
+        "Web Client"
+      ],
+      "affected_count": 2,
+      "failure_impact": 0.10526315789473684
+    },
+    {
+      "id": "Load Balancer",
+      "name": "Load Balancer",
+      "subsystem": "Client Access",
+      "directly_affected": [
+        "Web Client"
+      ],
+      "indirectly_affected": [],
+      "affected_components": [
+        "Web Client"
+      ],
+      "affected_count": 1,
+      "failure_impact": 0.05263157894736842
+    },
+    {
+      "id": "Web Client",
+      "name": "Web Client",
+      "subsystem": "Client Access",
+      "directly_affected": [],
+      "indirectly_affected": [],
+      "affected_components": [],
+      "affected_count": 0,
+      "failure_impact": 0.0
+    },
+    {
+      "id": "Notification Service",
+      "name": "Notification Service",
+      "subsystem": "Integrations",
+      "directly_affected": [],
+      "indirectly_affected": [],
+      "affected_components": [],
+      "affected_count": 0,
+      "failure_impact": 0.0
+    }
+  ]
+}

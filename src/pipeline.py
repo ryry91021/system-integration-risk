@@ -12,16 +12,23 @@ from src.graph_statistics import (
     visualize_degree_distribution,
 )
 from src.validator import validate_extraction
+from src.risk_scoring import calculate_risk_scores
+from src.failure_simulation import simulate_failures
+from src.risk_comparison import compare_risk, visualize_comparison
 
 
-def save_json(data, path):
+def save_json(data: dict, path: Path):
     path.write_text(
         json.dumps(data, indent=2),
         encoding="utf-8",
     )
 
 
-def run_pipeline(description_path, reference_path, output_dir):
+def run_pipeline(
+    description_path: Path,
+    reference_path: Path | None,
+    output_dir: Path,
+):
     output_dir.mkdir(parents=True, exist_ok=True)
 
     # 1. Extract system information
@@ -36,19 +43,24 @@ def run_pipeline(description_path, reference_path, output_dir):
         output_dir / "extracted_system.json",
     )
 
-    # 2. Validate extraction
-    print("Validating extraction...")
+    # 2. Validate extraction (optional)
+    validation = {}
 
-    expected = json.loads(
-        reference_path.read_text(encoding="utf-8")
-    )
+    if reference_path is not None:
+        print("Validating extraction...")
 
-    validation = validate_extraction(expected, extracted)
+        expected = json.loads(
+            reference_path.read_text(encoding="utf-8")
+        )
 
-    save_json(
-        validation,
-        output_dir / "extraction_validation.json",
-    )
+        validation = validate_extraction(expected, extracted)
+
+        save_json(
+            validation,
+            output_dir / "extraction_validation.json",
+        )
+    else:
+        print("Skipping extraction validation: no reference provided.")
 
     # 3. Build directed graph
     print("Constructing dependency graph...")
@@ -61,6 +73,8 @@ def run_pipeline(description_path, reference_path, output_dir):
     )
 
     # 4. Calculate graph statistics
+    print("Calculating graph statistics...")
+
     stats = analyze_graph(graph)
 
     save_json(
@@ -68,7 +82,9 @@ def run_pipeline(description_path, reference_path, output_dir):
         output_dir / "graph_statistics.json",
     )
 
-    # 5. Generate visualizations
+    # 5. Generate graph visualizations
+    print("Generating graph visualizations...")
+
     visualize_graph(
         graph,
         output_dir / "system_graph.png",
@@ -79,21 +95,104 @@ def run_pipeline(description_path, reference_path, output_dir):
         output_dir / "degree_distribution.png",
     )
 
-    print(f"\nNodes: {graph.number_of_nodes()}")
+    # 6. Calculate structural risk
+    print("Calculating structural risk...")
+
+    risk = calculate_risk_scores(graph)
+
+    save_json(
+        risk,
+        output_dir / "risk_scores.json",
+    )
+
+    # 7. Simulate component failures
+    print("Simulating component failures...")
+
+    simulation = simulate_failures(graph)
+
+    save_json(
+        simulation,
+        output_dir / "failure_simulation.json",
+    )
+
+    # 8. Compare risk assessment methodologies
+    print("Comparing risk methodologies...")
+
+    comparison = compare_risk(risk, simulation)
+
+    save_json(
+        comparison,
+        output_dir / "risk_comparison.json",
+    )
+
+    visualize_comparison(comparison, output_dir)
+
+    # 9. Display pipeline summary
+    print("\n" + "=" * 50)
+    print("PIPELINE SUMMARY")
+    print("=" * 50)
+
+    print(f"Nodes: {graph.number_of_nodes()}")
     print(f"Edges: {graph.number_of_edges()}")
 
-    for category, metrics in validation.items():
-        print(f"{category}: F1 = {metrics['f1']:.3f}")
+    if validation:
+        print("\nExtraction Validation:")
+
+        for category, metrics in validation.items():
+            print(f"  {category}: F1 = {metrics['f1']:.3f}")
+    else:
+        print("\nExtraction validation skipped.")
+
+    print("\nRisk Comparison:")
+    print(f"  Spearman correlation: {comparison['spearman']}")
+    print(f"  Kendall correlation: {comparison['kendall']}")
+
+    print("\nHighest Structural Risk:")
+
+    for component in risk["components"][:5]:
+        print(
+            f"  {component['name']}: "
+            f"{component['risk_score']:.4f}"
+        )
+
+    print("\nHighest Failure Impact:")
+
+    for component in simulation["components"][:5]:
+        print(
+            f"  {component['name']}: "
+            f"{component['failure_impact']:.4f} "
+            f"({component['affected_count']} affected)"
+        )
 
     print(f"\nResults saved to {output_dir}")
+    print("=" * 50)
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
+    parser = argparse.ArgumentParser(
+        description="System Integration Risk Analysis Pipeline"
+    )
 
-    parser.add_argument("--input", type=Path, required=True)
-    parser.add_argument("--reference", type=Path, required=True)
-    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--input",
+        type=Path,
+        required=True,
+        help="System description file",
+    )
+
+    parser.add_argument(
+        "--reference",
+        type=Path,
+        default=None,
+        help="Optional ground-truth JSON file for extraction validation",
+    )
+
+    parser.add_argument(
+        "--output",
+        type=Path,
+        required=True,
+        help="Output directory",
+    )
 
     args = parser.parse_args()
 
