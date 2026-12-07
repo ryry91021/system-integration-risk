@@ -1,0 +1,325 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-07">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="name" type="string" />
+      <attribute id="1" title="type" type="string" />
+      <attribute id="2" title="subsystem" type="string" />
+      <attribute id="3" title="description" type="string" />
+    </attributes>
+    <nodes>
+      <node id="client_0" label="client_0">
+        <attvalues>
+          <attvalue for="0" value="Client 1" />
+          <attvalue for="1" value="client" />
+          <attvalue for="2" value="Access" />
+          <attvalue for="3" value="client in Access" />
+        </attvalues>
+      </node>
+      <node id="client_1" label="client_1">
+        <attvalues>
+          <attvalue for="0" value="Client 2" />
+          <attvalue for="1" value="client" />
+          <attvalue for="2" value="Access" />
+          <attvalue for="3" value="client in Access" />
+        </attvalues>
+      </node>
+      <node id="client_2" label="client_2">
+        <attvalues>
+          <attvalue for="0" value="Client 3" />
+          <attvalue for="1" value="client" />
+          <attvalue for="2" value="Access" />
+          <attvalue for="3" value="client in Access" />
+        </attvalues>
+      </node>
+      <node id="module_0_service_0" label="module_0_service_0">
+        <attvalues>
+          <attvalue for="0" value="Module 0 Service 1" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 1" />
+          <attvalue for="3" value="service in Module 1" />
+        </attvalues>
+      </node>
+      <node id="module_0_service_1" label="module_0_service_1">
+        <attvalues>
+          <attvalue for="0" value="Module 0 Service 2" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 1" />
+          <attvalue for="3" value="service in Module 1" />
+        </attvalues>
+      </node>
+      <node id="module_0_service_2" label="module_0_service_2">
+        <attvalues>
+          <attvalue for="0" value="Module 0 Service 3" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 1" />
+          <attvalue for="3" value="service in Module 1" />
+        </attvalues>
+      </node>
+      <node id="module_0_database_0" label="module_0_database_0">
+        <attvalues>
+          <attvalue for="0" value="Module 0 Database 1" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Module 1" />
+          <attvalue for="3" value="database in Module 1" />
+        </attvalues>
+      </node>
+      <node id="module_0_database_1" label="module_0_database_1">
+        <attvalues>
+          <attvalue for="0" value="Module 0 Database 2" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Module 1" />
+          <attvalue for="3" value="database in Module 1" />
+        </attvalues>
+      </node>
+      <node id="module_1_service_0" label="module_1_service_0">
+        <attvalues>
+          <attvalue for="0" value="Module 1 Service 1" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 2" />
+          <attvalue for="3" value="service in Module 2" />
+        </attvalues>
+      </node>
+      <node id="module_1_service_1" label="module_1_service_1">
+        <attvalues>
+          <attvalue for="0" value="Module 1 Service 2" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 2" />
+          <attvalue for="3" value="service in Module 2" />
+        </attvalues>
+      </node>
+      <node id="module_1_service_2" label="module_1_service_2">
+        <attvalues>
+          <attvalue for="0" value="Module 1 Service 3" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 2" />
+          <attvalue for="3" value="service in Module 2" />
+        </attvalues>
+      </node>
+      <node id="module_1_service_3" label="module_1_service_3">
+        <attvalues>
+          <attvalue for="0" value="Module 1 Service 4" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 2" />
+          <attvalue for="3" value="service in Module 2" />
+        </attvalues>
+      </node>
+      <node id="module_1_service_4" label="module_1_service_4">
+        <attvalues>
+          <attvalue for="0" value="Module 1 Service 5" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 2" />
+          <attvalue for="3" value="service in Module 2" />
+        </attvalues>
+      </node>
+      <node id="module_1_database_0" label="module_1_database_0">
+        <attvalues>
+          <attvalue for="0" value="Module 1 Database 1" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Module 2" />
+          <attvalue for="3" value="database in Module 2" />
+        </attvalues>
+      </node>
+      <node id="module_1_database_1" label="module_1_database_1">
+        <attvalues>
+          <attvalue for="0" value="Module 1 Database 2" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Module 2" />
+          <attvalue for="3" value="database in Module 2" />
+        </attvalues>
+      </node>
+      <node id="module_1_database_2" label="module_1_database_2">
+        <attvalues>
+          <attvalue for="0" value="Module 1 Database 3" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Module 2" />
+          <attvalue for="3" value="database in Module 2" />
+        </attvalues>
+      </node>
+      <node id="module_2_service_0" label="module_2_service_0">
+        <attvalues>
+          <attvalue for="0" value="Module 2 Service 1" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 3" />
+          <attvalue for="3" value="service in Module 3" />
+        </attvalues>
+      </node>
+      <node id="module_2_service_1" label="module_2_service_1">
+        <attvalues>
+          <attvalue for="0" value="Module 2 Service 2" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 3" />
+          <attvalue for="3" value="service in Module 3" />
+        </attvalues>
+      </node>
+      <node id="module_2_database_0" label="module_2_database_0">
+        <attvalues>
+          <attvalue for="0" value="Module 2 Database 1" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Module 3" />
+          <attvalue for="3" value="database in Module 3" />
+        </attvalues>
+      </node>
+      <node id="module_2_database_1" label="module_2_database_1">
+        <attvalues>
+          <attvalue for="0" value="Module 2 Database 2" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Module 3" />
+          <attvalue for="3" value="database in Module 3" />
+        </attvalues>
+      </node>
+      <node id="module_2_database_2" label="module_2_database_2">
+        <attvalues>
+          <attvalue for="0" value="Module 2 Database 3" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Module 3" />
+          <attvalue for="3" value="database in Module 3" />
+        </attvalues>
+      </node>
+      <node id="module_3_service_0" label="module_3_service_0">
+        <attvalues>
+          <attvalue for="0" value="Module 3 Service 1" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 4" />
+          <attvalue for="3" value="service in Module 4" />
+        </attvalues>
+      </node>
+      <node id="module_3_service_1" label="module_3_service_1">
+        <attvalues>
+          <attvalue for="0" value="Module 3 Service 2" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 4" />
+          <attvalue for="3" value="service in Module 4" />
+        </attvalues>
+      </node>
+      <node id="module_3_service_2" label="module_3_service_2">
+        <attvalues>
+          <attvalue for="0" value="Module 3 Service 3" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 4" />
+          <attvalue for="3" value="service in Module 4" />
+        </attvalues>
+      </node>
+      <node id="module_3_database_0" label="module_3_database_0">
+        <attvalues>
+          <attvalue for="0" value="Module 3 Database 1" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Module 4" />
+          <attvalue for="3" value="database in Module 4" />
+        </attvalues>
+      </node>
+      <node id="module_3_database_1" label="module_3_database_1">
+        <attvalues>
+          <attvalue for="0" value="Module 3 Database 2" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Module 4" />
+          <attvalue for="3" value="database in Module 4" />
+        </attvalues>
+      </node>
+      <node id="module_4_service_0" label="module_4_service_0">
+        <attvalues>
+          <attvalue for="0" value="Module 4 Service 1" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 5" />
+          <attvalue for="3" value="service in Module 5" />
+        </attvalues>
+      </node>
+      <node id="module_4_service_1" label="module_4_service_1">
+        <attvalues>
+          <attvalue for="0" value="Module 4 Service 2" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 5" />
+          <attvalue for="3" value="service in Module 5" />
+        </attvalues>
+      </node>
+      <node id="module_4_service_2" label="module_4_service_2">
+        <attvalues>
+          <attvalue for="0" value="Module 4 Service 3" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 5" />
+          <attvalue for="3" value="service in Module 5" />
+        </attvalues>
+      </node>
+      <node id="module_4_service_3" label="module_4_service_3">
+        <attvalues>
+          <attvalue for="0" value="Module 4 Service 4" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 5" />
+          <attvalue for="3" value="service in Module 5" />
+        </attvalues>
+      </node>
+      <node id="module_4_service_4" label="module_4_service_4">
+        <attvalues>
+          <attvalue for="0" value="Module 4 Service 5" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Module 5" />
+          <attvalue for="3" value="service in Module 5" />
+        </attvalues>
+      </node>
+      <node id="module_4_database_0" label="module_4_database_0">
+        <attvalues>
+          <attvalue for="0" value="Module 4 Database 1" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Module 5" />
+          <attvalue for="3" value="database in Module 5" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="client_0" target="module_0_service_0" id="0" type="depends_on" />
+      <edge source="client_1" target="module_1_service_0" id="1" type="depends_on" />
+      <edge source="client_1" target="module_3_service_0" id="2" type="depends_on" />
+      <edge source="client_2" target="module_4_service_0" id="3" type="depends_on" />
+      <edge source="client_2" target="module_2_service_0" id="4" type="depends_on" />
+      <edge source="module_0_service_0" target="module_0_database_1" id="5" type="depends_on" />
+      <edge source="module_0_service_0" target="module_0_service_1" id="6" type="depends_on" />
+      <edge source="module_0_service_1" target="module_0_database_0" id="7" type="depends_on" />
+      <edge source="module_0_service_1" target="module_0_database_1" id="8" type="depends_on" />
+      <edge source="module_0_service_1" target="module_0_service_2" id="9" type="depends_on" />
+      <edge source="module_0_service_1" target="module_1_service_2" id="10" type="depends_on" />
+      <edge source="module_0_service_2" target="module_0_database_0" id="11" type="depends_on" />
+      <edge source="module_1_service_0" target="module_1_database_2" id="12" type="depends_on" />
+      <edge source="module_1_service_0" target="module_1_database_0" id="13" type="depends_on" />
+      <edge source="module_1_service_0" target="module_1_service_1" id="14" type="depends_on" />
+      <edge source="module_1_service_1" target="module_1_database_2" id="15" type="depends_on" />
+      <edge source="module_1_service_1" target="module_1_database_0" id="16" type="depends_on" />
+      <edge source="module_1_service_1" target="module_1_service_2" id="17" type="depends_on" />
+      <edge source="module_1_service_2" target="module_1_database_0" id="18" type="depends_on" />
+      <edge source="module_1_service_2" target="module_1_database_2" id="19" type="depends_on" />
+      <edge source="module_1_service_2" target="module_1_database_1" id="20" type="depends_on" />
+      <edge source="module_1_service_2" target="module_1_service_3" id="21" type="depends_on" />
+      <edge source="module_1_service_3" target="module_1_database_0" id="22" type="depends_on" />
+      <edge source="module_1_service_3" target="module_1_database_2" id="23" type="depends_on" />
+      <edge source="module_1_service_3" target="module_1_service_4" id="24" type="depends_on" />
+      <edge source="module_1_service_4" target="module_1_database_0" id="25" type="depends_on" />
+      <edge source="module_1_service_4" target="module_1_database_1" id="26" type="depends_on" />
+      <edge source="module_1_service_4" target="module_1_database_2" id="27" type="depends_on" />
+      <edge source="module_2_service_0" target="module_2_database_0" id="28" type="depends_on" />
+      <edge source="module_2_service_0" target="module_2_database_1" id="29" type="depends_on" />
+      <edge source="module_2_service_0" target="module_2_service_1" id="30" type="depends_on" />
+      <edge source="module_2_service_0" target="module_3_service_0" id="31" type="depends_on" />
+      <edge source="module_2_service_1" target="module_2_database_0" id="32" type="depends_on" />
+      <edge source="module_2_service_1" target="module_2_database_1" id="33" type="depends_on" />
+      <edge source="module_2_service_1" target="module_2_database_2" id="34" type="depends_on" />
+      <edge source="module_3_service_0" target="module_3_database_0" id="35" type="depends_on" />
+      <edge source="module_3_service_0" target="module_3_service_1" id="36" type="depends_on" />
+      <edge source="module_3_service_1" target="module_3_database_1" id="37" type="depends_on" />
+      <edge source="module_3_service_1" target="module_3_service_2" id="38" type="depends_on" />
+      <edge source="module_3_service_2" target="module_3_database_1" id="39" type="depends_on" />
+      <edge source="module_3_service_2" target="module_3_database_0" id="40" type="depends_on" />
+      <edge source="module_3_service_2" target="module_4_service_4" id="41" type="depends_on" />
+      <edge source="module_4_service_0" target="module_4_database_0" id="42" type="depends_on" />
+      <edge source="module_4_service_0" target="module_4_service_1" id="43" type="depends_on" />
+      <edge source="module_4_service_1" target="module_4_database_0" id="44" type="depends_on" />
+      <edge source="module_4_service_1" target="module_4_service_2" id="45" type="depends_on" />
+      <edge source="module_4_service_2" target="module_4_database_0" id="46" type="depends_on" />
+      <edge source="module_4_service_2" target="module_4_service_3" id="47" type="depends_on" />
+      <edge source="module_4_service_3" target="module_4_database_0" id="48" type="depends_on" />
+      <edge source="module_4_service_3" target="module_4_service_4" id="49" type="depends_on" />
+      <edge source="module_4_service_4" target="module_4_database_0" id="50" type="depends_on" />
+    </edges>
+  </graph>
+</gexf>

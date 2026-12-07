@@ -1,0 +1,241 @@
+{
+  "weights": {
+    "in_degree": 0.3,
+    "out_degree": 0.2,
+    "betweenness": 0.5
+  },
+  "nodes": 23,
+  "edges": 40,
+  "components": [
+    {
+      "id": "service_layer_1_1",
+      "name": "Service Layer 1 2",
+      "type": "service",
+      "subsystem": "Application Layer 2",
+      "in_degree_centrality": 0.18181818181818182,
+      "out_degree_centrality": 0.13636363636363635,
+      "betweenness_centrality": 0.04189514189514189,
+      "risk_score": 0.10276575276575275
+    },
+    {
+      "id": "gateway_0",
+      "name": "Gateway 1",
+      "type": "gateway",
+      "subsystem": "Access",
+      "in_degree_centrality": 0.18181818181818182,
+      "out_degree_centrality": 0.045454545454545456,
+      "betweenness_centrality": 0.05013227513227513,
+      "risk_score": 0.0887025012025012
+    },
+    {
+      "id": "gateway_2",
+      "name": "Gateway 3",
+      "type": "gateway",
+      "subsystem": "Access",
+      "in_degree_centrality": 0.13636363636363635,
+      "out_degree_centrality": 0.09090909090909091,
+      "betweenness_centrality": 0.04552669552669552,
+      "risk_score": 0.08185425685425685
+    },
+    {
+      "id": "service_layer_0_3",
+      "name": "Service Layer 0 4",
+      "type": "service",
+      "subsystem": "Application Layer 1",
+      "in_degree_centrality": 0.045454545454545456,
+      "out_degree_centrality": 0.13636363636363635,
+      "betweenness_centrality": 0.05662578162578163,
+      "risk_score": 0.06922198172198173
+    },
+    {
+      "id": "gateway_1",
+      "name": "Gateway 2",
+      "type": "gateway",
+      "subsystem": "Access",
+      "in_degree_centrality": 0.09090909090909091,
+      "out_degree_centrality": 0.09090909090909091,
+      "betweenness_centrality": 0.021224146224146225,
+      "risk_score": 0.05606661856661857
+    },
+    {
+      "id": "database_2",
+      "name": "Database 3",
+      "type": "database",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.18181818181818182,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.05454545454545454
+    },
+    {
+      "id": "database_3",
+      "name": "Database 4",
+      "type": "database",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.18181818181818182,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.05454545454545454
+    },
+    {
+      "id": "service_layer_1_4",
+      "name": "Service Layer 1 5",
+      "type": "service",
+      "subsystem": "Application Layer 2",
+      "in_degree_centrality": 0.09090909090909091,
+      "out_degree_centrality": 0.09090909090909091,
+      "betweenness_centrality": 0.016366041366041365,
+      "risk_score": 0.05363756613756614
+    },
+    {
+      "id": "service_layer_1_3",
+      "name": "Service Layer 1 4",
+      "type": "service",
+      "subsystem": "Application Layer 2",
+      "in_degree_centrality": 0.09090909090909091,
+      "out_degree_centrality": 0.09090909090909091,
+      "betweenness_centrality": 0.011026936026936027,
+      "risk_score": 0.05096801346801347
+    },
+    {
+      "id": "service_layer_1_5",
+      "name": "Service Layer 1 6",
+      "type": "service",
+      "subsystem": "Application Layer 2",
+      "in_degree_centrality": 0.045454545454545456,
+      "out_degree_centrality": 0.13636363636363635,
+      "betweenness_centrality": 0.012698412698412697,
+      "risk_score": 0.047258297258297256
+    },
+    {
+      "id": "service_layer_1_0",
+      "name": "Service Layer 1 1",
+      "type": "service",
+      "subsystem": "Application Layer 2",
+      "in_degree_centrality": 0.045454545454545456,
+      "out_degree_centrality": 0.13636363636363635,
+      "betweenness_centrality": 0.012638287638287636,
+      "risk_score": 0.04722823472823473
+    },
+    {
+      "id": "service_layer_0_4",
+      "name": "Service Layer 0 5",
+      "type": "service",
+      "subsystem": "Application Layer 1",
+      "in_degree_centrality": 0.045454545454545456,
+      "out_degree_centrality": 0.09090909090909091,
+      "betweenness_centrality": 0.028835978835978836,
+      "risk_score": 0.04623617123617124
+    },
+    {
+      "id": "service_layer_0_2",
+      "name": "Service Layer 0 3",
+      "type": "service",
+      "subsystem": "Application Layer 1",
+      "in_degree_centrality": 0.045454545454545456,
+      "out_degree_centrality": 0.09090909090909091,
+      "betweenness_centrality": 0.023184223184223182,
+      "risk_score": 0.04341029341029341
+    },
+    {
+      "id": "database_0",
+      "name": "Database 1",
+      "type": "database",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.13636363636363635,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.0409090909090909
+    },
+    {
+      "id": "database_1",
+      "name": "Database 2",
+      "type": "database",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.13636363636363635,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.0409090909090909
+    },
+    {
+      "id": "service_layer_0_1",
+      "name": "Service Layer 0 2",
+      "type": "service",
+      "subsystem": "Application Layer 1",
+      "in_degree_centrality": 0.045454545454545456,
+      "out_degree_centrality": 0.09090909090909091,
+      "betweenness_centrality": 0.01485088985088985,
+      "risk_score": 0.03924362674362675
+    },
+    {
+      "id": "service_layer_1_2",
+      "name": "Service Layer 1 3",
+      "type": "service",
+      "subsystem": "Application Layer 2",
+      "in_degree_centrality": 0.045454545454545456,
+      "out_degree_centrality": 0.09090909090909091,
+      "betweenness_centrality": 0.0136002886002886,
+      "risk_score": 0.03861832611832612
+    },
+    {
+      "id": "service_layer_0_0",
+      "name": "Service Layer 0 1",
+      "type": "service",
+      "subsystem": "Application Layer 1",
+      "in_degree_centrality": 0.045454545454545456,
+      "out_degree_centrality": 0.09090909090909091,
+      "betweenness_centrality": 0.012866762866762867,
+      "risk_score": 0.03825156325156326
+    },
+    {
+      "id": "client_1",
+      "name": "Client 2",
+      "type": "client",
+      "subsystem": "Presentation",
+      "in_degree_centrality": 0.0,
+      "out_degree_centrality": 0.13636363636363635,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.02727272727272727
+    },
+    {
+      "id": "client_3",
+      "name": "Client 4",
+      "type": "client",
+      "subsystem": "Presentation",
+      "in_degree_centrality": 0.0,
+      "out_degree_centrality": 0.13636363636363635,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.02727272727272727
+    },
+    {
+      "id": "client_2",
+      "name": "Client 3",
+      "type": "client",
+      "subsystem": "Presentation",
+      "in_degree_centrality": 0.0,
+      "out_degree_centrality": 0.09090909090909091,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.018181818181818184
+    },
+    {
+      "id": "database_4",
+      "name": "Database 5",
+      "type": "database",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.045454545454545456,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.013636363636363636
+    },
+    {
+      "id": "client_0",
+      "name": "Client 1",
+      "type": "client",
+      "subsystem": "Presentation",
+      "in_degree_centrality": 0.0,
+      "out_degree_centrality": 0.045454545454545456,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.009090909090909092
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "weights": {
+    "in_degree": 0.3,
+    "out_degree": 0.2,
+    "betweenness": 0.5
+  },
+  "nodes": 15,
+  "edges": 27,
+  "components": [
+    {
+      "id": "shared_service_3",
+      "name": "Shared Service 4",
+      "type": "service",
+      "subsystem": "Shared Infrastructure",
+      "in_degree_centrality": 0.3571428571428571,
+      "out_degree_centrality": 0.14285714285714285,
+      "betweenness_centrality": 0.05170940170940171,
+      "risk_score": 0.16156898656898655
+    },
+    {
+      "id": "shared_service_1",
+      "name": "Shared Service 2",
+      "type": "service",
+      "subsystem": "Shared Infrastructure",
+      "in_degree_centrality": 0.21428571428571427,
+      "out_degree_centrality": 0.14285714285714285,
+      "betweenness_centrality": 0.03235653235653236,
+      "risk_score": 0.10903540903540902
+    },
+    {
+      "id": "database_2",
+      "name": "Database 3",
+      "type": "database",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.2857142857142857,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.0857142857142857
+    },
+    {
+      "id": "shared_service_2",
+      "name": "Shared Service 3",
+      "type": "service",
+      "subsystem": "Shared Infrastructure",
+      "in_degree_centrality": 0.14285714285714285,
+      "out_degree_centrality": 0.14285714285714285,
+      "betweenness_centrality": 0.008547008547008546,
+      "risk_score": 0.0757020757020757
+    },
+    {
+      "id": "application_1",
+      "name": "Application 2",
+      "type": "service",
+      "subsystem": "Applications",
+      "in_degree_centrality": 0.07142857142857142,
+      "out_degree_centrality": 0.21428571428571427,
+      "betweenness_centrality": 0.013644688644688647,
+      "risk_score": 0.0711080586080586
+    },
+    {
+      "id": "application_2",
+      "name": "Application 3",
+      "type": "service",
+      "subsystem": "Applications",
+      "in_degree_centrality": 0.07142857142857142,
+      "out_degree_centrality": 0.21428571428571427,
+      "betweenness_centrality": 0.011935286935286938,
+      "risk_score": 0.07025335775335775
+    },
+    {
+      "id": "application_3",
+      "name": "Application 4",
+      "type": "service",
+      "subsystem": "Applications",
+      "in_degree_centrality": 0.07142857142857142,
+      "out_degree_centrality": 0.21428571428571427,
+      "betweenness_centrality": 0.0097985347985348,
+      "risk_score": 0.06918498168498168
+    },
+    {
+      "id": "database_0",
+      "name": "Database 1",
+      "type": "database",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.21428571428571427,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.06428571428571428
+    },
+    {
+      "id": "database_1",
+      "name": "Database 2",
+      "type": "database",
+      "subsystem": "Storage",
+      "in_degree_centrality": 0.21428571428571427,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.06428571428571428
+    },
+    {
+      "id": "application_0",
+      "name": "Application 1",
+      "type": "service",
+      "subsystem": "Applications",
+      "in_degree_centrality": 0.07142857142857142,
+      "out_degree_centrality": 0.14285714285714285,
+      "betweenness_centrality": 0.019230769230769232,
+      "risk_score": 0.05961538461538461
+    },
+    {
+      "id": "client_0",
+      "name": "Client 1",
+      "type": "client",
+      "subsystem": "Access",
+      "in_degree_centrality": 0.0,
+      "out_degree_centrality": 0.2857142857142857,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.05714285714285714
+    },
+    {
+      "id": "shared_service_0",
+      "name": "Shared Service 1",
+      "type": "service",
+      "subsystem": "Shared Infrastructure",
+      "in_degree_centrality": 0.07142857142857142,
+      "out_degree_centrality": 0.14285714285714285,
+      "betweenness_centrality": 0.006288156288156288,
+      "risk_score": 0.05314407814407814
+    },
+    {
+      "id": "application_4",
+      "name": "Application 5",
+      "type": "service",
+      "subsystem": "Applications",
+      "in_degree_centrality": 0.07142857142857142,
+      "out_degree_centrality": 0.07142857142857142,
+      "betweenness_centrality": 0.008241758241758242,
+      "risk_score": 0.03983516483516483
+    },
+    {
+      "id": "application_5",
+      "name": "Application 6",
+      "type": "service",
+      "subsystem": "Applications",
+      "in_degree_centrality": 0.07142857142857142,
+      "out_degree_centrality": 0.07142857142857142,
+      "betweenness_centrality": 0.0030830280830280834,
+      "risk_score": 0.037255799755799755
+    },
+    {
+      "id": "client_1",
+      "name": "Client 2",
+      "type": "client",
+      "subsystem": "Access",
+      "in_degree_centrality": 0.0,
+      "out_degree_centrality": 0.14285714285714285,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.02857142857142857
+    }
+  ]
+}

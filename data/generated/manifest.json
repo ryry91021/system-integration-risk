@@ -1,0 +1,486 @@
+{
+  "seed": 42,
+  "source": "synthetic",
+  "graphs": [
+    {
+      "id": "layered_000",
+      "pattern": "layered",
+      "split": "test",
+      "path": "test/layered_000",
+      "nodes": 33,
+      "edges": 64
+    },
+    {
+      "id": "layered_001",
+      "pattern": "layered",
+      "split": "validation",
+      "path": "validation/layered_001",
+      "nodes": 16,
+      "edges": 25
+    },
+    {
+      "id": "layered_002",
+      "pattern": "layered",
+      "split": "validation",
+      "path": "validation/layered_002",
+      "nodes": 17,
+      "edges": 26
+    },
+    {
+      "id": "layered_003",
+      "pattern": "layered",
+      "split": "test",
+      "path": "test/layered_003",
+      "nodes": 27,
+      "edges": 40
+    },
+    {
+      "id": "layered_004",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_004",
+      "nodes": 23,
+      "edges": 40
+    },
+    {
+      "id": "layered_005",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_005",
+      "nodes": 24,
+      "edges": 44
+    },
+    {
+      "id": "layered_006",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_006",
+      "nodes": 24,
+      "edges": 39
+    },
+    {
+      "id": "layered_007",
+      "pattern": "layered",
+      "split": "test",
+      "path": "test/layered_007",
+      "nodes": 30,
+      "edges": 57
+    },
+    {
+      "id": "layered_008",
+      "pattern": "layered",
+      "split": "test",
+      "path": "test/layered_008",
+      "nodes": 26,
+      "edges": 40
+    },
+    {
+      "id": "layered_009",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_009",
+      "nodes": 21,
+      "edges": 37
+    },
+    {
+      "id": "layered_010",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_010",
+      "nodes": 36,
+      "edges": 76
+    },
+    {
+      "id": "layered_011",
+      "pattern": "layered",
+      "split": "validation",
+      "path": "validation/layered_011",
+      "nodes": 21,
+      "edges": 32
+    },
+    {
+      "id": "layered_012",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_012",
+      "nodes": 30,
+      "edges": 58
+    },
+    {
+      "id": "layered_013",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_013",
+      "nodes": 23,
+      "edges": 40
+    },
+    {
+      "id": "layered_014",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_014",
+      "nodes": 27,
+      "edges": 45
+    },
+    {
+      "id": "layered_015",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_015",
+      "nodes": 23,
+      "edges": 41
+    },
+    {
+      "id": "layered_016",
+      "pattern": "layered",
+      "split": "validation",
+      "path": "validation/layered_016",
+      "nodes": 27,
+      "edges": 49
+    },
+    {
+      "id": "layered_017",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_017",
+      "nodes": 27,
+      "edges": 43
+    },
+    {
+      "id": "layered_018",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_018",
+      "nodes": 30,
+      "edges": 59
+    },
+    {
+      "id": "layered_019",
+      "pattern": "layered",
+      "split": "train",
+      "path": "train/layered_019",
+      "nodes": 25,
+      "edges": 44
+    },
+    {
+      "id": "shared_service_000",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_000",
+      "nodes": 15,
+      "edges": 27
+    },
+    {
+      "id": "shared_service_001",
+      "pattern": "shared_service",
+      "split": "validation",
+      "path": "validation/shared_service_001",
+      "nodes": 21,
+      "edges": 54
+    },
+    {
+      "id": "shared_service_002",
+      "pattern": "shared_service",
+      "split": "test",
+      "path": "test/shared_service_002",
+      "nodes": 22,
+      "edges": 47
+    },
+    {
+      "id": "shared_service_003",
+      "pattern": "shared_service",
+      "split": "validation",
+      "path": "validation/shared_service_003",
+      "nodes": 18,
+      "edges": 37
+    },
+    {
+      "id": "shared_service_004",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_004",
+      "nodes": 24,
+      "edges": 45
+    },
+    {
+      "id": "shared_service_005",
+      "pattern": "shared_service",
+      "split": "test",
+      "path": "test/shared_service_005",
+      "nodes": 14,
+      "edges": 26
+    },
+    {
+      "id": "shared_service_006",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_006",
+      "nodes": 19,
+      "edges": 34
+    },
+    {
+      "id": "shared_service_007",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_007",
+      "nodes": 21,
+      "edges": 36
+    },
+    {
+      "id": "shared_service_008",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_008",
+      "nodes": 19,
+      "edges": 30
+    },
+    {
+      "id": "shared_service_009",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_009",
+      "nodes": 19,
+      "edges": 39
+    },
+    {
+      "id": "shared_service_010",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_010",
+      "nodes": 20,
+      "edges": 35
+    },
+    {
+      "id": "shared_service_011",
+      "pattern": "shared_service",
+      "split": "test",
+      "path": "test/shared_service_011",
+      "nodes": 21,
+      "edges": 37
+    },
+    {
+      "id": "shared_service_012",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_012",
+      "nodes": 19,
+      "edges": 35
+    },
+    {
+      "id": "shared_service_013",
+      "pattern": "shared_service",
+      "split": "validation",
+      "path": "validation/shared_service_013",
+      "nodes": 13,
+      "edges": 26
+    },
+    {
+      "id": "shared_service_014",
+      "pattern": "shared_service",
+      "split": "test",
+      "path": "test/shared_service_014",
+      "nodes": 12,
+      "edges": 21
+    },
+    {
+      "id": "shared_service_015",
+      "pattern": "shared_service",
+      "split": "validation",
+      "path": "validation/shared_service_015",
+      "nodes": 19,
+      "edges": 37
+    },
+    {
+      "id": "shared_service_016",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_016",
+      "nodes": 20,
+      "edges": 40
+    },
+    {
+      "id": "shared_service_017",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_017",
+      "nodes": 22,
+      "edges": 38
+    },
+    {
+      "id": "shared_service_018",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_018",
+      "nodes": 20,
+      "edges": 39
+    },
+    {
+      "id": "shared_service_019",
+      "pattern": "shared_service",
+      "split": "train",
+      "path": "train/shared_service_019",
+      "nodes": 18,
+      "edges": 41
+    },
+    {
+      "id": "modular_000",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_000",
+      "nodes": 24,
+      "edges": 39
+    },
+    {
+      "id": "modular_001",
+      "pattern": "modular",
+      "split": "test",
+      "path": "test/modular_001",
+      "nodes": 21,
+      "edges": 37
+    },
+    {
+      "id": "modular_002",
+      "pattern": "modular",
+      "split": "test",
+      "path": "test/modular_002",
+      "nodes": 23,
+      "edges": 35
+    },
+    {
+      "id": "modular_003",
+      "pattern": "modular",
+      "split": "validation",
+      "path": "validation/modular_003",
+      "nodes": 25,
+      "edges": 40
+    },
+    {
+      "id": "modular_004",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_004",
+      "nodes": 32,
+      "edges": 51
+    },
+    {
+      "id": "modular_005",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_005",
+      "nodes": 19,
+      "edges": 31
+    },
+    {
+      "id": "modular_006",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_006",
+      "nodes": 34,
+      "edges": 59
+    },
+    {
+      "id": "modular_007",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_007",
+      "nodes": 37,
+      "edges": 57
+    },
+    {
+      "id": "modular_008",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_008",
+      "nodes": 21,
+      "edges": 34
+    },
+    {
+      "id": "modular_009",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_009",
+      "nodes": 21,
+      "edges": 32
+    },
+    {
+      "id": "modular_010",
+      "pattern": "modular",
+      "split": "validation",
+      "path": "validation/modular_010",
+      "nodes": 25,
+      "edges": 39
+    },
+    {
+      "id": "modular_011",
+      "pattern": "modular",
+      "split": "test",
+      "path": "test/modular_011",
+      "nodes": 22,
+      "edges": 40
+    },
+    {
+      "id": "modular_012",
+      "pattern": "modular",
+      "split": "validation",
+      "path": "validation/modular_012",
+      "nodes": 25,
+      "edges": 39
+    },
+    {
+      "id": "modular_013",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_013",
+      "nodes": 21,
+      "edges": 34
+    },
+    {
+      "id": "modular_014",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_014",
+      "nodes": 34,
+      "edges": 63
+    },
+    {
+      "id": "modular_015",
+      "pattern": "modular",
+      "split": "validation",
+      "path": "validation/modular_015",
+      "nodes": 26,
+      "edges": 41
+    },
+    {
+      "id": "modular_016",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_016",
+      "nodes": 34,
+      "edges": 53
+    },
+    {
+      "id": "modular_017",
+      "pattern": "modular",
+      "split": "test",
+      "path": "test/modular_017",
+      "nodes": 26,
+      "edges": 45
+    },
+    {
+      "id": "modular_018",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_018",
+      "nodes": 25,
+      "edges": 39
+    },
+    {
+      "id": "modular_019",
+      "pattern": "modular",
+      "split": "train",
+      "path": "train/modular_019",
+      "nodes": 20,
+      "edges": 36
+    }
+  ]
+}

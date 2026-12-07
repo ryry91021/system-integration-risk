@@ -1,0 +1,221 @@
+{
+  "weights": {
+    "in_degree": 0.3,
+    "out_degree": 0.2,
+    "betweenness": 0.5
+  },
+  "nodes": 21,
+  "edges": 32,
+  "components": [
+    {
+      "id": "module_1_service_0",
+      "name": "Module 1 Service 1",
+      "type": "service",
+      "subsystem": "Module 2",
+      "in_degree_centrality": 0.1,
+      "out_degree_centrality": 0.2,
+      "betweenness_centrality": 0.02894736842105263,
+      "risk_score": 0.08447368421052633
+    },
+    {
+      "id": "module_2_database_0",
+      "name": "Module 2 Database 1",
+      "type": "database",
+      "subsystem": "Module 3",
+      "in_degree_centrality": 0.2,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.06
+    },
+    {
+      "id": "module_2_service_2",
+      "name": "Module 2 Service 3",
+      "type": "service",
+      "subsystem": "Module 3",
+      "in_degree_centrality": 0.1,
+      "out_degree_centrality": 0.1,
+      "betweenness_centrality": 0.018421052631578946,
+      "risk_score": 0.05921052631578948
+    },
+    {
+      "id": "module_0_service_0",
+      "name": "Module 0 Service 1",
+      "type": "service",
+      "subsystem": "Module 1",
+      "in_degree_centrality": 0.05,
+      "out_degree_centrality": 0.15000000000000002,
+      "betweenness_centrality": 0.013157894736842105,
+      "risk_score": 0.05157894736842106
+    },
+    {
+      "id": "module_0_service_2",
+      "name": "Module 0 Service 3",
+      "type": "service",
+      "subsystem": "Module 1",
+      "in_degree_centrality": 0.05,
+      "out_degree_centrality": 0.15000000000000002,
+      "betweenness_centrality": 0.010526315789473684,
+      "risk_score": 0.05026315789473685
+    },
+    {
+      "id": "module_0_database_0",
+      "name": "Module 0 Database 1",
+      "type": "database",
+      "subsystem": "Module 1",
+      "in_degree_centrality": 0.15000000000000002,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.045000000000000005
+    },
+    {
+      "id": "module_0_database_1",
+      "name": "Module 0 Database 2",
+      "type": "database",
+      "subsystem": "Module 1",
+      "in_degree_centrality": 0.15000000000000002,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.045000000000000005
+    },
+    {
+      "id": "module_3_database_0",
+      "name": "Module 3 Database 1",
+      "type": "database",
+      "subsystem": "Module 4",
+      "in_degree_centrality": 0.15000000000000002,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.045000000000000005
+    },
+    {
+      "id": "module_0_service_1",
+      "name": "Module 0 Service 2",
+      "type": "service",
+      "subsystem": "Module 1",
+      "in_degree_centrality": 0.05,
+      "out_degree_centrality": 0.1,
+      "betweenness_centrality": 0.010526315789473684,
+      "risk_score": 0.04026315789473685
+    },
+    {
+      "id": "module_3_service_0",
+      "name": "Module 3 Service 1",
+      "type": "service",
+      "subsystem": "Module 4",
+      "in_degree_centrality": 0.05,
+      "out_degree_centrality": 0.1,
+      "betweenness_centrality": 0.007894736842105263,
+      "risk_score": 0.03894736842105263
+    },
+    {
+      "id": "module_2_service_0",
+      "name": "Module 2 Service 1",
+      "type": "service",
+      "subsystem": "Module 3",
+      "in_degree_centrality": 0.05,
+      "out_degree_centrality": 0.1,
+      "betweenness_centrality": 0.005263157894736842,
+      "risk_score": 0.037631578947368426
+    },
+    {
+      "id": "module_2_service_1",
+      "name": "Module 2 Service 2",
+      "type": "service",
+      "subsystem": "Module 3",
+      "in_degree_centrality": 0.05,
+      "out_degree_centrality": 0.1,
+      "betweenness_centrality": 0.005263157894736842,
+      "risk_score": 0.037631578947368426
+    },
+    {
+      "id": "module_3_service_1",
+      "name": "Module 3 Service 2",
+      "type": "service",
+      "subsystem": "Module 4",
+      "in_degree_centrality": 0.05,
+      "out_degree_centrality": 0.1,
+      "betweenness_centrality": 0.005263157894736842,
+      "risk_score": 0.037631578947368426
+    },
+    {
+      "id": "module_1_service_1",
+      "name": "Module 1 Service 2",
+      "type": "service",
+      "subsystem": "Module 2",
+      "in_degree_centrality": 0.05,
+      "out_degree_centrality": 0.1,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.035
+    },
+    {
+      "id": "client_0",
+      "name": "Client 1",
+      "type": "client",
+      "subsystem": "Access",
+      "in_degree_centrality": 0.0,
+      "out_degree_centrality": 0.15000000000000002,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.030000000000000006
+    },
+    {
+      "id": "module_1_database_0",
+      "name": "Module 1 Database 1",
+      "type": "database",
+      "subsystem": "Module 2",
+      "in_degree_centrality": 0.1,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.03
+    },
+    {
+      "id": "module_1_database_1",
+      "name": "Module 1 Database 2",
+      "type": "database",
+      "subsystem": "Module 2",
+      "in_degree_centrality": 0.1,
+      "out_degree_centrality": 0.0,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.03
+    },
+    {
+      "id": "module_0_service_3",
+      "name": "Module 0 Service 4",
+      "type": "service",
+      "subsystem": "Module 1",
+      "in_degree_centrality": 0.05,
+      "out_degree_centrality": 0.05,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.025
+    },
+    {
+      "id": "module_2_service_3",
+      "name": "Module 2 Service 4",
+      "type": "service",
+      "subsystem": "Module 3",
+      "in_degree_centrality": 0.05,
+      "out_degree_centrality": 0.05,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.025
+    },
+    {
+      "id": "module_3_service_2",
+      "name": "Module 3 Service 3",
+      "type": "service",
+      "subsystem": "Module 4",
+      "in_degree_centrality": 0.05,
+      "out_degree_centrality": 0.05,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.025
+    },
+    {
+      "id": "client_1",
+      "name": "Client 2",
+      "type": "client",
+      "subsystem": "Access",
+      "in_degree_centrality": 0.0,
+      "out_degree_centrality": 0.1,
+      "betweenness_centrality": 0.0,
+      "risk_score": 0.020000000000000004
+    }
+  ]
+}

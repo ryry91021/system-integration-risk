@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-07">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="name" type="string" />
+      <attribute id="1" title="type" type="string" />
+      <attribute id="2" title="subsystem" type="string" />
+      <attribute id="3" title="description" type="string" />
+    </attributes>
+    <nodes>
+      <node id="client_0" label="client_0">
+        <attvalues>
+          <attvalue for="0" value="Client 1" />
+          <attvalue for="1" value="client" />
+          <attvalue for="2" value="Access" />
+          <attvalue for="3" value="client in Access" />
+        </attvalues>
+      </node>
+      <node id="client_1" label="client_1">
+        <attvalues>
+          <attvalue for="0" value="Client 2" />
+          <attvalue for="1" value="client" />
+          <attvalue for="2" value="Access" />
+          <attvalue for="3" value="client in Access" />
+        </attvalues>
+      </node>
+      <node id="application_0" label="application_0">
+        <attvalues>
+          <attvalue for="0" value="Application 1" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Applications" />
+          <attvalue for="3" value="service in Applications" />
+        </attvalues>
+      </node>
+      <node id="application_1" label="application_1">
+        <attvalues>
+          <attvalue for="0" value="Application 2" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Applications" />
+          <attvalue for="3" value="service in Applications" />
+        </attvalues>
+      </node>
+      <node id="application_2" label="application_2">
+        <attvalues>
+          <attvalue for="0" value="Application 3" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Applications" />
+          <attvalue for="3" value="service in Applications" />
+        </attvalues>
+      </node>
+      <node id="application_3" label="application_3">
+        <attvalues>
+          <attvalue for="0" value="Application 4" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Applications" />
+          <attvalue for="3" value="service in Applications" />
+        </attvalues>
+      </node>
+      <node id="application_4" label="application_4">
+        <attvalues>
+          <attvalue for="0" value="Application 5" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Applications" />
+          <attvalue for="3" value="service in Applications" />
+        </attvalues>
+      </node>
+      <node id="application_5" label="application_5">
+        <attvalues>
+          <attvalue for="0" value="Application 6" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Applications" />
+          <attvalue for="3" value="service in Applications" />
+        </attvalues>
+      </node>
+      <node id="shared_service_0" label="shared_service_0">
+        <attvalues>
+          <attvalue for="0" value="Shared Service 1" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Shared Infrastructure" />
+          <attvalue for="3" value="service in Shared Infrastructure" />
+        </attvalues>
+      </node>
+      <node id="shared_service_1" label="shared_service_1">
+        <attvalues>
+          <attvalue for="0" value="Shared Service 2" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Shared Infrastructure" />
+          <attvalue for="3" value="service in Shared Infrastructure" />
+        </attvalues>
+      </node>
+      <node id="shared_service_2" label="shared_service_2">
+        <attvalues>
+          <attvalue for="0" value="Shared Service 3" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Shared Infrastructure" />
+          <attvalue for="3" value="service in Shared Infrastructure" />
+        </attvalues>
+      </node>
+      <node id="shared_service_3" label="shared_service_3">
+        <attvalues>
+          <attvalue for="0" value="Shared Service 4" />
+          <attvalue for="1" value="service" />
+          <attvalue for="2" value="Shared Infrastructure" />
+          <attvalue for="3" value="service in Shared Infrastructure" />
+        </attvalues>
+      </node>
+      <node id="database_0" label="database_0">
+        <attvalues>
+          <attvalue for="0" value="Database 1" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Storage" />
+          <attvalue for="3" value="database in Storage" />
+        </attvalues>
+      </node>
+      <node id="database_1" label="database_1">
+        <attvalues>
+          <attvalue for="0" value="Database 2" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Storage" />
+          <attvalue for="3" value="database in Storage" />
+        </attvalues>
+      </node>
+      <node id="database_2" label="database_2">
+        <attvalues>
+          <attvalue for="0" value="Database 3" />
+          <attvalue for="1" value="database" />
+          <attvalue for="2" value="Storage" />
+          <attvalue for="3" value="database in Storage" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="client_0" target="application_2" id="0" type="depends_on" />
+      <edge source="client_0" target="application_1" id="1" type="depends_on" />
+      <edge source="client_0" target="application_3" id="2" type="depends_on" />
+      <edge source="client_0" target="application_5" id="3" type="depends_on" />
+      <edge source="client_1" target="application_0" id="4" type="depends_on" />
+      <edge source="client_1" target="application_4" id="5" type="depends_on" />
+      <edge source="application_0" target="shared_service_1" id="6" type="depends_on" />
+      <edge source="application_0" target="database_1" id="7" type="depends_on" />
+      <edge source="application_1" target="shared_service_0" id="8" type="depends_on" />
+      <edge source="application_1" target="shared_service_3" id="9" type="depends_on" />
+      <edge source="application_1" target="shared_service_1" id="10" type="depends_on" />
+      <edge source="application_2" target="shared_service_3" id="11" type="depends_on" />
+      <edge source="application_2" target="shared_service_2" id="12" type="depends_on" />
+      <edge source="application_2" target="database_0" id="13" type="depends_on" />
+      <edge source="application_3" target="shared_service_2" id="14" type="depends_on" />
+      <edge source="application_3" target="shared_service_3" id="15" type="depends_on" />
+      <edge source="application_3" target="shared_service_1" id="16" type="depends_on" />
+      <edge source="application_4" target="shared_service_3" id="17" type="depends_on" />
+      <edge source="application_5" target="shared_service_3" id="18" type="depends_on" />
+      <edge source="shared_service_0" target="database_2" id="19" type="depends_on" />
+      <edge source="shared_service_0" target="database_1" id="20" type="depends_on" />
+      <edge source="shared_service_1" target="database_2" id="21" type="depends_on" />
+      <edge source="shared_service_1" target="database_0" id="22" type="depends_on" />
+      <edge source="shared_service_2" target="database_2" id="23" type="depends_on" />
+      <edge source="shared_service_2" target="database_0" id="24" type="depends_on" />
+      <edge source="shared_service_3" target="database_1" id="25" type="depends_on" />
+      <edge source="shared_service_3" target="database_2" id="26" type="depends_on" />
+    </edges>
+  </graph>
+</gexf>

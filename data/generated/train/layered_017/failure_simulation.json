@@ -1,0 +1,854 @@
+{
+  "nodes": 27,
+  "edges": 43,
+  "assumption": "All dependencies are required",
+  "components": [
+    {
+      "id": "database_1",
+      "name": "Database 2",
+      "subsystem": "Storage",
+      "directly_affected": [
+        "service_layer_3_0",
+        "service_layer_3_2"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5",
+        "service_layer_1_6",
+        "service_layer_2_0",
+        "service_layer_2_1",
+        "service_layer_2_2"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5",
+        "service_layer_1_6",
+        "service_layer_2_0",
+        "service_layer_2_1",
+        "service_layer_2_2",
+        "service_layer_3_0",
+        "service_layer_3_2"
+      ],
+      "affected_count": 22,
+      "failure_impact": 0.8461538461538461
+    },
+    {
+      "id": "database_2",
+      "name": "Database 3",
+      "subsystem": "Storage",
+      "directly_affected": [
+        "service_layer_3_1",
+        "service_layer_3_2"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5",
+        "service_layer_1_6",
+        "service_layer_2_0",
+        "service_layer_2_1"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5",
+        "service_layer_1_6",
+        "service_layer_2_0",
+        "service_layer_2_1",
+        "service_layer_3_1",
+        "service_layer_3_2"
+      ],
+      "affected_count": 21,
+      "failure_impact": 0.8076923076923077
+    },
+    {
+      "id": "service_layer_3_1",
+      "name": "Service Layer 3 2",
+      "subsystem": "Application Layer 4",
+      "directly_affected": [
+        "service_layer_2_0",
+        "service_layer_2_1"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5",
+        "service_layer_1_6"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5",
+        "service_layer_1_6",
+        "service_layer_2_0",
+        "service_layer_2_1"
+      ],
+      "affected_count": 19,
+      "failure_impact": 0.7307692307692307
+    },
+    {
+      "id": "database_0",
+      "name": "Database 1",
+      "subsystem": "Storage",
+      "directly_affected": [
+        "service_layer_3_0"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5",
+        "service_layer_2_0",
+        "service_layer_2_2"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5",
+        "service_layer_2_0",
+        "service_layer_2_2",
+        "service_layer_3_0"
+      ],
+      "affected_count": 19,
+      "failure_impact": 0.7307692307692307
+    },
+    {
+      "id": "service_layer_3_0",
+      "name": "Service Layer 3 1",
+      "subsystem": "Application Layer 4",
+      "directly_affected": [
+        "service_layer_2_0",
+        "service_layer_2_2"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5",
+        "service_layer_2_0",
+        "service_layer_2_2"
+      ],
+      "affected_count": 18,
+      "failure_impact": 0.6923076923076923
+    },
+    {
+      "id": "database_3",
+      "name": "Database 4",
+      "subsystem": "Storage",
+      "directly_affected": [
+        "service_layer_3_2"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_6",
+        "service_layer_2_1"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_6",
+        "service_layer_2_1",
+        "service_layer_3_2"
+      ],
+      "affected_count": 17,
+      "failure_impact": 0.6538461538461539
+    },
+    {
+      "id": "service_layer_2_2",
+      "name": "Service Layer 2 3",
+      "subsystem": "Application Layer 3",
+      "directly_affected": [
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5"
+      ],
+      "affected_count": 16,
+      "failure_impact": 0.6153846153846154
+    },
+    {
+      "id": "service_layer_3_2",
+      "name": "Service Layer 3 3",
+      "subsystem": "Application Layer 4",
+      "directly_affected": [
+        "service_layer_2_1"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_6"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_6",
+        "service_layer_2_1"
+      ],
+      "affected_count": 16,
+      "failure_impact": 0.6153846153846154
+    },
+    {
+      "id": "service_layer_2_0",
+      "name": "Service Layer 2 1",
+      "subsystem": "Application Layer 3",
+      "directly_affected": [
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_0",
+        "service_layer_1_1",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_5"
+      ],
+      "affected_count": 15,
+      "failure_impact": 0.5769230769230769
+    },
+    {
+      "id": "service_layer_2_1",
+      "name": "Service Layer 2 2",
+      "subsystem": "Application Layer 3",
+      "directly_affected": [
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_6"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0",
+        "service_layer_0_1",
+        "service_layer_0_2",
+        "service_layer_0_3",
+        "service_layer_1_1",
+        "service_layer_1_2",
+        "service_layer_1_3",
+        "service_layer_1_4",
+        "service_layer_1_6"
+      ],
+      "affected_count": 15,
+      "failure_impact": 0.5769230769230769
+    },
+    {
+      "id": "service_layer_1_0",
+      "name": "Service Layer 1 1",
+      "subsystem": "Application Layer 2",
+      "directly_affected": [
+        "service_layer_0_2"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_2"
+      ],
+      "affected_count": 7,
+      "failure_impact": 0.2692307692307692
+    },
+    {
+      "id": "service_layer_1_1",
+      "name": "Service Layer 1 2",
+      "subsystem": "Application Layer 2",
+      "directly_affected": [
+        "service_layer_0_1"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_1"
+      ],
+      "affected_count": 7,
+      "failure_impact": 0.2692307692307692
+    },
+    {
+      "id": "service_layer_1_2",
+      "name": "Service Layer 1 3",
+      "subsystem": "Application Layer 2",
+      "directly_affected": [
+        "service_layer_0_2"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_2"
+      ],
+      "affected_count": 7,
+      "failure_impact": 0.2692307692307692
+    },
+    {
+      "id": "service_layer_1_3",
+      "name": "Service Layer 1 4",
+      "subsystem": "Application Layer 2",
+      "directly_affected": [
+        "service_layer_0_0"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0"
+      ],
+      "affected_count": 7,
+      "failure_impact": 0.2692307692307692
+    },
+    {
+      "id": "service_layer_1_4",
+      "name": "Service Layer 1 5",
+      "subsystem": "Application Layer 2",
+      "directly_affected": [
+        "service_layer_0_3"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_3"
+      ],
+      "affected_count": 7,
+      "failure_impact": 0.2692307692307692
+    },
+    {
+      "id": "service_layer_1_5",
+      "name": "Service Layer 1 6",
+      "subsystem": "Application Layer 2",
+      "directly_affected": [
+        "service_layer_0_0"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_0"
+      ],
+      "affected_count": 7,
+      "failure_impact": 0.2692307692307692
+    },
+    {
+      "id": "service_layer_1_6",
+      "name": "Service Layer 1 7",
+      "subsystem": "Application Layer 2",
+      "directly_affected": [
+        "service_layer_0_1"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0",
+        "service_layer_0_1"
+      ],
+      "affected_count": 7,
+      "failure_impact": 0.2692307692307692
+    },
+    {
+      "id": "service_layer_0_0",
+      "name": "Service Layer 0 1",
+      "subsystem": "Application Layer 1",
+      "directly_affected": [
+        "gateway_0"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0"
+      ],
+      "affected_count": 6,
+      "failure_impact": 0.23076923076923078
+    },
+    {
+      "id": "service_layer_0_1",
+      "name": "Service Layer 0 2",
+      "subsystem": "Application Layer 1",
+      "directly_affected": [
+        "gateway_0"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0"
+      ],
+      "affected_count": 6,
+      "failure_impact": 0.23076923076923078
+    },
+    {
+      "id": "service_layer_0_2",
+      "name": "Service Layer 0 3",
+      "subsystem": "Application Layer 1",
+      "directly_affected": [
+        "gateway_0"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0"
+      ],
+      "affected_count": 6,
+      "failure_impact": 0.23076923076923078
+    },
+    {
+      "id": "service_layer_0_3",
+      "name": "Service Layer 0 4",
+      "subsystem": "Application Layer 1",
+      "directly_affected": [
+        "gateway_0"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4",
+        "gateway_0"
+      ],
+      "affected_count": 6,
+      "failure_impact": 0.23076923076923078
+    },
+    {
+      "id": "gateway_0",
+      "name": "Gateway 1",
+      "subsystem": "Access",
+      "directly_affected": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4"
+      ],
+      "indirectly_affected": [],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "client_2",
+        "client_3",
+        "client_4"
+      ],
+      "affected_count": 5,
+      "failure_impact": 0.19230769230769232
+    },
+    {
+      "id": "client_0",
+      "name": "Client 1",
+      "subsystem": "Presentation",
+      "directly_affected": [],
+      "indirectly_affected": [],
+      "affected_components": [],
+      "affected_count": 0,
+      "failure_impact": 0.0
+    },
+    {
+      "id": "client_1",
+      "name": "Client 2",
+      "subsystem": "Presentation",
+      "directly_affected": [],
+      "indirectly_affected": [],
+      "affected_components": [],
+      "affected_count": 0,
+      "failure_impact": 0.0
+    },
+    {
+      "id": "client_2",
+      "name": "Client 3",
+      "subsystem": "Presentation",
+      "directly_affected": [],
+      "indirectly_affected": [],
+      "affected_components": [],
+      "affected_count": 0,
+      "failure_impact": 0.0
+    },
+    {
+      "id": "client_3",
+      "name": "Client 4",
+      "subsystem": "Presentation",
+      "directly_affected": [],
+      "indirectly_affected": [],
+      "affected_components": [],
+      "affected_count": 0,
+      "failure_impact": 0.0
+    },
+    {
+      "id": "client_4",
+      "name": "Client 5",
+      "subsystem": "Presentation",
+      "directly_affected": [],
+      "indirectly_affected": [],
+      "affected_components": [],
+      "affected_count": 0,
+      "failure_impact": 0.0
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "nodes": 21,
+  "edges": 34,
+  "assumption": "All dependencies are required",
+  "components": [
+    {
+      "id": "module_3_database_0",
+      "name": "Module 3 Database 1",
+      "subsystem": "Module 4",
+      "directly_affected": [
+        "module_3_service_1",
+        "module_3_service_2",
+        "module_3_service_3",
+        "module_3_service_4"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1",
+        "module_3_service_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1",
+        "module_3_service_0",
+        "module_3_service_1",
+        "module_3_service_2",
+        "module_3_service_3",
+        "module_3_service_4"
+      ],
+      "affected_count": 10,
+      "failure_impact": 0.5
+    },
+    {
+      "id": "module_3_database_1",
+      "name": "Module 3 Database 2",
+      "subsystem": "Module 4",
+      "directly_affected": [
+        "module_3_service_0",
+        "module_3_service_3",
+        "module_3_service_4"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1",
+        "module_3_service_1",
+        "module_3_service_2"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1",
+        "module_3_service_0",
+        "module_3_service_1",
+        "module_3_service_2",
+        "module_3_service_3",
+        "module_3_service_4"
+      ],
+      "affected_count": 10,
+      "failure_impact": 0.5
+    },
+    {
+      "id": "module_3_service_4",
+      "name": "Module 3 Service 5",
+      "subsystem": "Module 4",
+      "directly_affected": [
+        "module_3_service_3"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1",
+        "module_3_service_0",
+        "module_3_service_1",
+        "module_3_service_2"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1",
+        "module_3_service_0",
+        "module_3_service_1",
+        "module_3_service_2",
+        "module_3_service_3"
+      ],
+      "affected_count": 9,
+      "failure_impact": 0.45
+    },
+    {
+      "id": "module_1_database_0",
+      "name": "Module 1 Database 1",
+      "subsystem": "Module 2",
+      "directly_affected": [
+        "module_1_service_0",
+        "module_1_service_1"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "module_0_service_0",
+        "module_0_service_1",
+        "module_0_service_2",
+        "module_0_service_3"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "module_0_service_0",
+        "module_0_service_1",
+        "module_0_service_2",
+        "module_0_service_3",
+        "module_1_service_0",
+        "module_1_service_1"
+      ],
+      "affected_count": 8,
+      "failure_impact": 0.4
+    },
+    {
+      "id": "module_1_database_1",
+      "name": "Module 1 Database 2",
+      "subsystem": "Module 2",
+      "directly_affected": [
+        "module_1_service_0",
+        "module_1_service_1"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "module_0_service_0",
+        "module_0_service_1",
+        "module_0_service_2",
+        "module_0_service_3"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "module_0_service_0",
+        "module_0_service_1",
+        "module_0_service_2",
+        "module_0_service_3",
+        "module_1_service_0",
+        "module_1_service_1"
+      ],
+      "affected_count": 8,
+      "failure_impact": 0.4
+    },
+    {
+      "id": "module_3_service_3",
+      "name": "Module 3 Service 4",
+      "subsystem": "Module 4",
+      "directly_affected": [
+        "module_3_service_2"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1",
+        "module_3_service_0",
+        "module_3_service_1"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1",
+        "module_3_service_0",
+        "module_3_service_1",
+        "module_3_service_2"
+      ],
+      "affected_count": 8,
+      "failure_impact": 0.4
+    },
+    {
+      "id": "module_1_service_1",
+      "name": "Module 1 Service 2",
+      "subsystem": "Module 2",
+      "directly_affected": [
+        "module_0_service_3",
+        "module_1_service_0"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "module_0_service_0",
+        "module_0_service_1",
+        "module_0_service_2"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "module_0_service_0",
+        "module_0_service_1",
+        "module_0_service_2",
+        "module_0_service_3",
+        "module_1_service_0"
+      ],
+      "affected_count": 7,
+      "failure_impact": 0.35
+    },
+    {
+      "id": "module_3_service_2",
+      "name": "Module 3 Service 3",
+      "subsystem": "Module 4",
+      "directly_affected": [
+        "module_3_service_1"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1",
+        "module_3_service_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1",
+        "module_3_service_0",
+        "module_3_service_1"
+      ],
+      "affected_count": 7,
+      "failure_impact": 0.35
+    },
+    {
+      "id": "module_3_service_1",
+      "name": "Module 3 Service 2",
+      "subsystem": "Module 4",
+      "directly_affected": [
+        "module_2_service_1",
+        "module_3_service_0"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1",
+        "module_3_service_0"
+      ],
+      "affected_count": 6,
+      "failure_impact": 0.3
+    },
+    {
+      "id": "module_0_database_0",
+      "name": "Module 0 Database 1",
+      "subsystem": "Module 1",
+      "directly_affected": [
+        "module_0_service_0",
+        "module_0_service_1",
+        "module_0_service_2",
+        "module_0_service_3"
+      ],
+      "indirectly_affected": [
+        "client_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "module_0_service_0",
+        "module_0_service_1",
+        "module_0_service_2",
+        "module_0_service_3"
+      ],
+      "affected_count": 5,
+      "failure_impact": 0.25
+    },
+    {
+      "id": "module_0_service_3",
+      "name": "Module 0 Service 4",
+      "subsystem": "Module 1",
+      "directly_affected": [
+        "module_0_service_2"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "module_0_service_0",
+        "module_0_service_1"
+      ],
+      "affected_components": [
+        "client_0",
+        "module_0_service_0",
+        "module_0_service_1",
+        "module_0_service_2"
+      ],
+      "affected_count": 4,
+      "failure_impact": 0.2
+    },
+    {
+      "id": "module_2_database_0",
+      "name": "Module 2 Database 1",
+      "subsystem": "Module 3",
+      "directly_affected": [
+        "module_2_service_0",
+        "module_2_service_1"
+      ],
+      "indirectly_affected": [
+        "client_1",
+        "module_1_service_0"
+      ],
+      "affected_components": [
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0",
+        "module_2_service_1"
+      ],
+      "affected_count": 4,
+      "failure_impact": 0.2
+    },
+    {
+      "id": "module_0_service_2",
+      "name": "Module 0 Service 3",
+      "subsystem": "Module 1",
+      "directly_affected": [
+        "module_0_service_1"
+      ],
+      "indirectly_affected": [
+        "client_0",
+        "module_0_service_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "module_0_service_0",
+        "module_0_service_1"
+      ],
+      "affected_count": 3,
+      "failure_impact": 0.15
+    },
+    {
+      "id": "module_2_service_1",
+      "name": "Module 2 Service 2",
+      "subsystem": "Module 3",
+      "directly_affected": [
+        "module_2_service_0"
+      ],
+      "indirectly_affected": [
+        "client_1",
+        "module_1_service_0"
+      ],
+      "affected_components": [
+        "client_1",
+        "module_1_service_0",
+        "module_2_service_0"
+      ],
+      "affected_count": 3,
+      "failure_impact": 0.15
+    },
+    {
+      "id": "module_0_service_1",
+      "name": "Module 0 Service 2",
+      "subsystem": "Module 1",
+      "directly_affected": [
+        "module_0_service_0"
+      ],
+      "indirectly_affected": [
+        "client_0"
+      ],
+      "affected_components": [
+        "client_0",
+        "module_0_service_0"
+      ],
+      "affected_count": 2,
+      "failure_impact": 0.1
+    },
+    {
+      "id": "module_2_service_0",
+      "name": "Module 2 Service 1",
+      "subsystem": "Module 3",
+      "directly_affected": [
+        "client_1",
+        "module_1_service_0"
+      ],
+      "indirectly_affected": [],
+      "affected_components": [
+        "client_1",
+        "module_1_service_0"
+      ],
+      "affected_count": 2,
+      "failure_impact": 0.1
+    },
+    {
+      "id": "module_3_service_0",
+      "name": "Module 3 Service 1",
+      "subsystem": "Module 4",
+      "directly_affected": [
+        "client_0",
+        "client_1"
+      ],
+      "indirectly_affected": [],
+      "affected_components": [
+        "client_0",
+        "client_1"
+      ],
+      "affected_count": 2,
+      "failure_impact": 0.1
+    },
+    {
+      "id": "module_0_service_0",
+      "name": "Module 0 Service 1",
+      "subsystem": "Module 1",
+      "directly_affected": [
+        "client_0"
+      ],
+      "indirectly_affected": [],
+      "affected_components": [
+        "client_0"
+      ],
+      "affected_count": 1,
+      "failure_impact": 0.05
+    },
+    {
+      "id": "module_1_service_0",
+      "name": "Module 1 Service 1",
+      "subsystem": "Module 2",
+      "directly_affected": [
+        "client_1"
+      ],
+      "indirectly_affected": [],
+      "affected_components": [
+        "client_1"
+      ],
+      "affected_count": 1,
+      "failure_impact": 0.05
+    },
+    {
+      "id": "client_0",
+      "name": "Client 1",
+      "subsystem": "Access",
+      "directly_affected": [],
+      "indirectly_affected": [],
+      "affected_components": [],
+      "affected_count": 0,
+      "failure_impact": 0.0
+    },
+    {
+      "id": "client_1",
+      "name": "Client 2",
+      "subsystem": "Access",
+      "directly_affected": [],
+      "indirectly_affected": [],
+      "affected_components": [],
+      "affected_count": 0,
+      "failure_impact": 0.0
+    }
+  ]
+}
