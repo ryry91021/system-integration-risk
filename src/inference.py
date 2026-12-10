@@ -24,7 +24,12 @@ RISK_COLORS = {
 }
 
 
-def get_deployment_seed():
+def get_deployment_seed()-> int:
+    """
+    Reads evaluation summaries and retrieves training seed for deployment
+    Returns:
+        int: Saved deployment seed value
+    """
     summary = json.loads(
         (MODEL_DIR / "evaluation_summary.json").read_text()
     )
@@ -32,7 +37,15 @@ def get_deployment_seed():
     return summary["deployment_seed"]
 
 
-def cluster_risk(predictions):
+def cluster_risk(predictions: np.ndarray | list[float])-> list[str]:
+    """
+    Groups predicted failure impacts with K-means.
+    Creates up to 3 clusters and assigns categories based on increasing cluster centers
+    Args:
+        predictions (np.ndarray | list[float]): predicted component failure impacts
+    Returns:
+        list[str]: Risk category per prediction, in same order
+    """
     values = np.asarray(predictions).reshape(-1, 1)
 
     n_clusters = min(3, len(np.unique(values)))
@@ -65,7 +78,16 @@ def cluster_risk(predictions):
 
 
 @torch.no_grad()
-def predict_risk(graph, seed=None):
+def predict_risk(graph:nx.DiGraph, seed=None)-> dict:
+    """
+    Loads trained GCN, converted to model inputs, and predicts component failure impacts.
+    Assigns risk clusters and sorts results by impact.
+    Args:
+        graph (nx.DiGraph): Directed dependency graph with component attributes
+        seed (int | None=None): Identifies saved training run to load.
+    Returns:
+        dict: model, edges and node counts, components/
+    """
     if seed is None:
         seed = get_deployment_seed()
 
@@ -108,7 +130,16 @@ def predict_risk(graph, seed=None):
     }
 
 
-def visualize_risk(graph, results, output_path):
+def visualize_risk(graph: nx.DiGraph, results: dict, output_path: Path)-> None:
+    """
+    Draws colored node dependency graph for risk clustering.
+    Args:
+        graph (nx.DiGraph): Dependency graph
+        results (dict): Prediction results for every graph node (predict_risk())
+        output_path (pathlib.Path): destination image path
+    Returns:
+        None: saves locally
+    """
     components = {
         c["id"]: c
         for c in results["components"]
@@ -177,7 +208,16 @@ def visualize_risk(graph, results, output_path):
     plt.close(fig)
 
 
-def run_inference(graph, output_dir, seed=None):
+def run_inference(graph: nx.DiGraph, output_dir: Path, seed: int | None=None)-> dict:
+    """
+    Runs prediction and visualization process. Creates predicted risk outputs.
+    Args: 
+        graph (nx.DiGraph: Directed dependency graph
+        output_dir (pathlib.Path): Prediction results and visualization
+        seed (int | None=None): Saved model seed.
+    Returns:
+        dict: prediction results from predict_risk()
+    """
     output_dir.mkdir(parents=True, exist_ok=True)
 
     results = predict_risk(graph, seed)

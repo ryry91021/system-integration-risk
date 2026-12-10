@@ -13,6 +13,13 @@ RISK_WEIGHTS = {
 
 
 def calculate_risk_scores(graph: nx.DiGraph) -> dict:
+    """
+    Calculates structural risk score for each component with in-degree, out-degree, and betweenness centrality
+    Args:
+        graph (nx.DiGraph); Directed dependency graph
+    Returns:
+        dict: weights, component and dependency counts, and component list results with risk score
+    """
     n = graph.number_of_nodes()
 
     if n > 1:
@@ -22,11 +29,7 @@ def calculate_risk_scores(graph: nx.DiGraph) -> dict:
         in_degree = dict.fromkeys(graph.nodes, 0.0)
         out_degree = dict.fromkeys(graph.nodes, 0.0)
 
-    betweenness = nx.betweenness_centrality(
-        graph,
-        normalized=True,
-    )
-
+    betweenness = nx.betweenness_centrality(graph, normalized=True)
     components = []
 
     for node, data in graph.nodes(data=True):

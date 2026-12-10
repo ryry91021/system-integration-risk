@@ -32,6 +32,15 @@ NUM_FEATURES = len(COMPONENT_TYPES) + len(SUBSYSTEM_TYPES)
 
 
 def one_hot(value: str, categories: list[str]) -> list[float]:
+    """
+    Encodes category as list with 1.0 at matching position and 0 elsewhere.
+    Unknown values marked as `other`
+    Args:
+        value (str): Category value to encode
+        categories (list[str]): Ordered categories without defining output positions
+    Returns:
+        list[float]: Encoded values in category order.
+    """
     if value not in categories:
         value = "other"
 
@@ -42,6 +51,13 @@ def one_hot(value: str, categories: list[str]) -> list[float]:
 
 
 def normalize_subsystem(value: str) -> str:
+    """
+    Removes whitespace lowers case. Groups names with `application layer` or `module` under those categories
+    Args:
+        value (str): Subsystem name to normalize
+    Returns:
+        str: Normalized subsystem category
+    """
     value = value.strip().lower()
 
     if value.startswith("application layer"):
@@ -54,7 +70,14 @@ def normalize_subsystem(value: str) -> str:
 
 
 def encode_node(attributes: dict) -> list[float]:
-
+    """
+    Converts component attributes to numerical features by combining component type and subsystem one-hot encodings
+    Normalizes attributes and infers unfamiliar component types. Maps aliasing
+    Args:
+        attributes (dict): Node attributes with optional `type`, `name`, and `subsystem` or `other`
+    Returns:
+        list[float]: 5 component type indicators with 8 subsystem indicators
+    """
     component_type = (
         attributes.get("type") or "other"
     ).strip().lower()
@@ -65,28 +88,18 @@ def encode_node(attributes: dict) -> list[float]:
 
     # Resolve generic or unfamiliar component types.
     if component_type not in COMPONENT_TYPES or component_type == "other":
-
         if "database" in name or "cache" in name:
             component_type = "database"
-
         elif "gateway" in name or "load balancer" in name:
             component_type = "gateway"
-
         elif "client" in name:
             component_type = "client"
-
-        elif any(
-            term in name
-            for term in ["service", "provider", "broker"]
-        ):
+        elif any(term in name for term in ["service", "provider", "broker"]):
             component_type = "service"
-
         else:
             component_type = "other"
 
-    subsystem = normalize_subsystem(
-        attributes.get("subsystem") or "other"
-    )
+    subsystem = normalize_subsystem(attributes.get("subsystem") or "other")
 
     subsystem_aliases = {
         "client access": "access",
@@ -94,10 +107,7 @@ def encode_node(attributes: dict) -> list[float]:
         "commerce": "applications",
     }
 
-    subsystem = subsystem_aliases.get(
-        subsystem,
-        subsystem,
-    )
+    subsystem = subsystem_aliases.get(subsystem, subsystem)
 
     return (
         one_hot(component_type, COMPONENT_TYPES)
@@ -105,11 +115,17 @@ def encode_node(attributes: dict) -> list[float]:
     )
 
 
-def graph_to_data(
-    graph: nx.DiGraph,
-    simulation: dict | None = None,
-) -> Data:
-
+def graph_to_data(graph: nx.DiGraph, simulation: dict | None = None) -> Data:
+    """
+    Converts directed NetworkX graph to PyTorch Geometric Data object
+    Args:
+        graph (nx.DiGraph): Directed dependency graph where nodes contain component attrs.
+        simulation (dict | None = None): Simulation results with component IDs and failure impacts
+    Returns:
+        torch_geometric.data.Data: Contains feature tensor, edge tensor, component count, node IDs, and failure-impact labels 
+    Raises:
+        ValueError: undirected or empty graphs, duplicate labels, mismatched IDs, incorrect impacts, or invalid structure
+    """
     if not graph.is_directed():
         raise ValueError("Expected a directed dependency graph")
 
@@ -194,10 +210,17 @@ def graph_to_data(
     return data
 
 
-def load_dataset(
-    dataset_dir: Path = DATASET_DIR,
-) -> dict[str, list[Data]]:
-
+def load_dataset(dataset_dir: Path = DATASET_DIR) -> dict[str, list[Data]]:
+    """
+    Reads manifest.json to load graphs and failure simulation results.
+    Converts using `graph_to_data()`
+    Args:
+        dataset_dir (pathlib.Path): Dataset root directory (`data/generated`)
+    Returns:
+        dict[str, list[Data]]: Contains train/test, and validation lists of labeled graph objects
+    Raises:
+        ValueError: Duplicate dataset entries or graph-size mismatches
+    """
     manifest = json.loads(
         (dataset_dir / "manifest.json").read_text(
             encoding="utf-8"
@@ -259,7 +282,14 @@ def load_dataset(
     return dataset
 
 
-def print_dataset_summary(dataset):
+def print_dataset_summary(dataset)-> None:
+    """
+    Prints graph, node, and edge totals for each split, and feature-category counts.
+    Args:
+        dataset (dict[str, list[Data]]): Dataset with at least one rtaining graph
+    Returns:
+        None: Prints summary to stdout
+    """
     print("=" * 50)
     print("ML DATASET SUMMARY")
     print("=" * 50)

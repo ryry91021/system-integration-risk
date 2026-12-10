@@ -11,6 +11,8 @@ from scipy.stats import spearmanr, kendalltau
 from src.graph_dataset import load_dataset
 from src.gnn import RiskGCN
 
+from typing import SupportsFloat, cast
+
 
 SEEDS = [42, 43, 44, 45, 46]
 
@@ -18,14 +20,30 @@ DATASET_DIR = Path("data/generated")
 MODEL_DIR = Path("outputs/ml")
 
 
-def save_json(data, path):
+def save_json(data, path: Path):
+    """
+    Serializes data to json.
+    Args:
+        data (JSON object): Content to save
+        path (pathlib.Path): destination file path
+    Returns:
+        None: Writes data to destination path
+    """
     path.write_text(
         json.dumps(data, indent=2, allow_nan=False),
         encoding="utf-8",
     )
 
 
-def load_gnn(seed):
+def load_gnn(seed: int)-> RiskGCN:
+    """
+    Loads GCN checkpoint for training seed.
+    Reconstructs the model using saved configs, restores weights, and switches to evaluation mode
+    Args:
+        seed (int): Identifies saved training run to load
+    Returns:
+        RiskGCN: Loaded model, ready for inference
+    """
     checkpoint = torch.load(
         MODEL_DIR / f"seed_{seed}" / "gnn_model.pt",
         map_location="cpu",
@@ -47,7 +65,16 @@ def load_gnn(seed):
     return model
 
 
-def calculate_rank_metrics(actual, predicted):
+def calculate_rank_metrics(actual: np.ndarray, predicted: np.ndarray)-> dict[str, float | None]:
+    """
+    Calculates spearman correlation and Kendall tau-b to measure actual and predicted agreement.
+    Returns None for both metrics when fewer than two observations or any array is constant
+    Args:
+        actual (np.ndarray): Actual failure impacts
+        predicted (np.ndarray): predictions or structural scores, in same component order
+    Returns:
+        dict[str, float | None]: Contains `spearman` and `kendall`
+    """
     # Correlation is undefined for constant values.
     if (
         len(actual) < 2
@@ -61,17 +88,24 @@ def calculate_rank_metrics(actual, predicted):
 
     return {
         "spearman": float(
-            spearmanr(actual, predicted).statistic
+            cast(SupportsFloat, spearmanr(actual, predicted)[0])
         ),
         "kendall": float(
-            kendalltau(actual, predicted).statistic
+            cast(SupportsFloat, kendalltau(actual, predicted)[0])
         ),
     }
 
 
-def calculate_metrics(actual, predicted):
+def calculate_metrics(actual: np.ndarray, predicted: np.ndarray)-> dict[str, float]:
+    """
+    Calculates MAE, MSE, and RMSE between predictions and actual failures
+    Args:
+        actual (np.ndarray): Actual failure impacts
+        predicted (np.ndarray): Corresponding predicted failure impacts
+    Returns:
+        dict[str, float]: Contains mae, rmse, and mse values
+    """
     errors = predicted - actual
-
     return {
         "mae": float(np.mean(np.abs(errors))),
         "mse": float(np.mean(errors ** 2)),
@@ -79,7 +113,17 @@ def calculate_metrics(actual, predicted):
     }
 
 
-def summarize_rankings(graph_results, model_name):
+def summarize_rankings(graph_results: list[dict], model_name: str)-> dict[str, float | int | None]:
+    """
+    Averages selected method's spearman and kendall correlations across graphs.
+    Counts how many graphs contribute to each average.
+    Args:
+        graph_results (list[dict]): Evaluation results
+        model_name (str): Method key: `gnn`, `random_forest`, or `structural_risk`
+    Returns:
+        dict[str, float | int | None]: Contains average correlations and method graph counts.
+        Average is `None` when no valid values exist
+    """
     summary = {}
 
     for metric in ["spearman", "kendall"]:
@@ -89,27 +133,24 @@ def summarize_rankings(graph_results, model_name):
             if result[model_name][metric] is not None
         ]
 
-        summary[metric] = (
-            mean(values) if values else None
-        )
-
+        summary[metric] = (mean(values) if values else None)
         summary[f"{metric}_valid_graphs"] = len(values)
 
     return summary
 
 
-def load_structural_scores():
-    manifest = json.loads(
-        (DATASET_DIR / "manifest.json").read_text()
-    )
+def load_structural_scores()-> dict[str, dict[str, float]]:
+    """
+    Reads datasets and loads structural risk scores for graphs in test split
+    Returns:
+        dict[str, dict[str, float]]: Maps graph id to dictionaries mapping component IDs to structural-risk scores.
+    """
+    manifest = json.loads((DATASET_DIR / "manifest.json").read_text())
 
     scores = {}
-
     for entry in manifest["graphs"]:
-
         if entry["split"] != "test":
             continue
-
         risk = json.loads(
             (
                 DATASET_DIR
@@ -117,24 +158,33 @@ def load_structural_scores():
                 / "risk_scores.json"
             ).read_text()
         )
-
         scores[entry["id"]] = {
             component["id"]: component["risk_score"]
             for component in risk["components"]
         }
-
     return scores
 
-
 @torch.no_grad()
-def evaluate_seed(test_graphs, structural_scores, seed):
+def evaluate_seed(
+    test_graphs: list, 
+    structural_scores: dict[str, dict[str, float]], 
+    seed: int
+    )-> dict:
+    """
+    Loads GCN and random forest for training seed and tests on supplied test graphs.
+    Calculates prediction error and ranking correlations. Computes overall error across test nodes and averages rank.
+    Saves summar results to `test_results.json` and component-level predictions to `test_predictions.json`
+    Args:
+        test_graphs (list[torch_geometric.data.Data]): Labeled test graphs with features, edges, graph and node IDs and architecture patterns
+        structural_scores (dict[str, dict[str, float]]): Structural scores by graph and component ID
+        seed (int): Identifies saved models to evaluate
+    Returns:
+        dict: contains seed, graph and node counts, metrics, and individual graph results.
+    """
     output_dir = MODEL_DIR / f"seed_{seed}"
 
     gnn = load_gnn(seed)
-
-    baseline = joblib.load(
-        output_dir / "random_forest.joblib"
-    )
+    baseline = joblib.load(output_dir / "random_forest.joblib")
 
     all_actual = []
     all_gnn = []
@@ -144,17 +194,13 @@ def evaluate_seed(test_graphs, structural_scores, seed):
     component_results = []
 
     for graph in test_graphs:
-
         actual = graph.y.numpy()
-
         gnn_predictions = gnn(
             graph.x,
             graph.edge_index,
         ).numpy()
 
-        baseline_predictions = baseline.predict(
-            graph.x.numpy()
-        )
+        baseline_predictions = baseline.predict(graph.x.numpy())
 
         structural_predictions = np.array([
             structural_scores[graph.graph_id][node]
@@ -243,20 +289,20 @@ def evaluate_seed(test_graphs, structural_scores, seed):
         "per_graph": graph_results,
     }
 
-    save_json(
-        results,
-        output_dir / "test_results.json",
-    )
-
-    save_json(
-        component_results,
-        output_dir / "test_predictions.json",
-    )
-
+    save_json(results, output_dir / "test_results.json")
+    save_json(component_results, output_dir / "test_predictions.json")
     return results
 
 
 def aggregate_results(results):
+    """
+    Combines results across training seeds. Calculates each GCN and Random forest
+    metric's mean, sample std, and num of valid runs, excluding `None` values
+    Args:
+        results (list[dict]): Returned by evaluate_seed
+    Returns:
+        dict: Aggregated model metrics and risk summary.
+    """
     summary = {}
 
     for model in ["gnn", "random_forest"]:
@@ -288,30 +334,30 @@ def aggregate_results(results):
     return summary
 
 
-def select_deployment_seed():
-    validation_losses = {}
+def select_deployment_seed()-> int:
+    """
+    Reads training result for each seed and selects seed with least GCN MSE
+    Returns:
+        int: selected seed
+    """
+    validation_losses: dict[int, float] = {}
 
     for seed in SEEDS:
+        path = MODEL_DIR / f"seed_{seed}" / "training_results.json"
+        results = json.loads(path.read_text())
+        validation_losses[seed] = results["gnn_validation"]["mse"]
 
-        results = json.loads(
-            (
-                MODEL_DIR
-                / f"seed_{seed}"
-                / "training_results.json"
-            ).read_text()
-        )
-
-        validation_losses[seed] = (
-            results["gnn_validation"]["mse"]
-        )
-
-    return min(
-        validation_losses,
-        key=validation_losses.get,
-    )
+    return min(validation_losses, key=lambda seed: validation_losses[seed])
 
 
-def format_metric(value):
+def format_metric(value: float | None)-> str:
+    """
+    Formats metric into 6 decimals, or N/a if none
+    Args:
+        value (float | None): Metric value
+    Returns:
+        str: formatted values
+    """
     return (
         f"{value:.6f}"
         if value is not None
@@ -320,7 +366,6 @@ def format_metric(value):
 
 
 if __name__ == "__main__":
-
     torch.set_num_threads(2)
 
     dataset = load_dataset()
@@ -328,7 +373,7 @@ if __name__ == "__main__":
 
     structural_scores = load_structural_scores()
 
-    # Select the deployment model using validation data,
+    # Select deployment model using validation data,
     # never test-set performance.
     deployment_seed = select_deployment_seed()
 
@@ -340,8 +385,8 @@ if __name__ == "__main__":
 
     print(f"Test graphs: {len(test_graphs)}")
     print(
-        f"Test nodes: "
-        f"{sum(g.num_nodes for g in test_graphs)}"
+        f"Test nodes: ",
+        sum(len(g.node_ids) for g in test_graphs)
     )
 
     for seed in SEEDS:
@@ -349,7 +394,7 @@ if __name__ == "__main__":
         result = evaluate_seed(
             test_graphs,
             structural_scores,
-            seed,
+            seed
         )
 
         results.append(result)
@@ -404,7 +449,6 @@ if __name__ == "__main__":
         )
 
     print(f"\nSelected deployment seed: {deployment_seed}")
-
     print("\nEvaluation completed successfully.")
     print(f"Results saved to {MODEL_DIR}")
     print("=" * 65)

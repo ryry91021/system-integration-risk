@@ -30,6 +30,13 @@ class SystemGraph(BaseModel):
 
     @model_validator(mode="after")
     def validate_graph(self):
+        """
+        Checks component IDs unique and dependency source and targets exist
+        Args:
+            self (SystemGraph): system model validated
+        Returns:
+            SystemGraph: Instance after validations
+        """
         ids = [node.id for node in self.nodes]
         if len(ids) != len(set(ids)):
             raise ValueError("Duplicate component IDs")
@@ -53,6 +60,13 @@ SYSTEM_PROMPT = (
 
 
 def extract_system(description: str) -> SystemGraph:
+    """
+    Sends system description to Ollama from prompt txt and with system output format.
+    Args:
+        description (str): natural language description of system components, subsystems, dependencies and interfaces.
+    Returns:
+        SystemGraph: Extracted components and dependencies that after passing validation
+    """
     response = chat(
         model="qwen3.5:4b",
         messages=[
@@ -64,8 +78,6 @@ def extract_system(description: str) -> SystemGraph:
     )
     
     message=str(response.message.content)
-    
-
     return SystemGraph.model_validate_json(message)
 
 

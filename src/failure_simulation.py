@@ -6,11 +6,17 @@ import networkx as nx
 
 
 def simulate_failures(graph: nx.DiGraph) -> dict:
+    """
+    Calculates impact of component failure.
+    Args:
+        graph (nx.DiGraph): System dependency graph where edges point from dependent component to dependency
+    Returns:
+        dict: contains # of nodes, edges, assumptions, and components sorted by failure impacts
+    """
     n = graph.number_of_nodes()
     components = []
 
     for node, data in graph.nodes(data=True):
-
         direct = set(graph.predecessors(node))
         affected = nx.ancestors(graph, node)
         indirect = affected - direct

@@ -62,13 +62,8 @@ if __name__ == "__main__":
 
     dataset = load_dataset()
 
-    x_train, y_train = flatten_graphs(
-        dataset["train"]
-    )
-
-    x_val, y_val = flatten_graphs(
-        dataset["validation"]
-    )
+    x_train, y_train = flatten_graphs(dataset["train"])
+    x_val, y_val = flatten_graphs(dataset["validation"])
 
     print("=" * 50)
     print("RANDOM FOREST BASELINE")
@@ -80,10 +75,7 @@ if __name__ == "__main__":
 
     print("\nTraining Random Forest...")
 
-    model = train_baseline(
-        dataset["train"],
-        seed=42,
-    )
+    model = train_baseline(dataset["train"], seed=42)
 
     predictions = model.predict(x_val)
 
@@ -91,13 +83,9 @@ if __name__ == "__main__":
     assert np.isfinite(predictions).all()
     assert ((predictions >= 0) & (predictions <= 1)).all()
 
-    mae = mean_absolute_error(
-        y_val, predictions
-    )
+    mae = mean_absolute_error(y_val, predictions)
 
-    rmse = np.sqrt(
-        mean_squared_error(y_val, predictions)
-    )
+    rmse = np.sqrt(mean_squared_error(y_val, predictions))
 
     print("\nValidation Results")
     print(f"MAE: {mae:.6f}")

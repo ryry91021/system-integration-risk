@@ -12,6 +12,12 @@ def build_graph(system: SystemGraph) -> nx.DiGraph:
 
     Nodes represent components.
     Edges represent dependencies: A -> B means A depends on B.
+    Args:
+        system (SystemGraph): System data with nodes and edges, defined by `llm_extractor.py`
+    Returns:
+        nx.DiGraph: Constructed graph with component nodes, directed dependencies, and attributes
+    Raises:
+        ValueError: component depends on self, or dependency repeats existing connection
     """
 
     graph = nx.DiGraph()
@@ -31,12 +37,8 @@ def build_graph(system: SystemGraph) -> nx.DiGraph:
 
     # Add component dependencies as directed edges
     for dependency in system.edges:
-
         if dependency.source == dependency.target:
-            raise ValueError(
-                f"Self-dependency: {dependency.source}"
-            )
-
+            raise ValueError(f"Self-dependency: {dependency.source}")
         if graph.has_edge(dependency.source, dependency.target):
             raise ValueError(
                 f"Duplicate dependency: "
@@ -47,13 +49,11 @@ def build_graph(system: SystemGraph) -> nx.DiGraph:
 
         if dependency.interface is not None:
             attributes["interface"] = dependency.interface
-
         graph.add_edge(
             dependency.source,
             dependency.target,
             **attributes
         )
-
     return graph
 
 

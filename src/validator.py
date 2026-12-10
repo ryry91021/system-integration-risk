@@ -4,10 +4,24 @@ from pathlib import Path
 
 
 def normalize(value: str) -> str:
+    """
+    Standardizes text
+    """
     return " ".join(value.casefold().split())
 
 
 def extract_entities(system: dict) -> dict:
+    """
+    Converts system data to sets for comparison.
+    Resolves IDs to names for references
+    Args:
+        system (dict): System data containing nodes and edges. 
+    Returns:
+        dict: component names, dependencies (pairs), subsystems, interfaces
+    Raises:
+        ValueError: Duplicate component IDs or normalized component names
+        KeyError: edge references unknown ID
+    """
     id_to_name = {
         node["id"]: normalize(node["name"])
         for node in system["nodes"]
@@ -54,6 +68,16 @@ def extract_entities(system: dict) -> dict:
 
 
 def calculate_metrics(expected: set, actual: set) -> dict:
+    """
+    Compares reference and extracted entity sets. Counts matching, unexpected, or missing entities.
+    Calculates precision, recall, and F1
+    Args:
+        expected (set): Reference entities that should be there
+        actual (set): What got extracted
+    Returns:
+        dict: Expected and extracted counts, precision, recall, and F1 metrics, missing, unexpected
+
+    """
     tp = len(expected & actual)
     fp = len(actual - expected)
     fn = len(expected - actual)
@@ -82,6 +106,15 @@ def calculate_metrics(expected: set, actual: set) -> dict:
 
 
 def validate_extraction(expected: dict, actual: dict) -> dict:
+    """
+    Extracts comparable entity sets from reference and extracted systems.
+    Calculated metrics separately per component, dependencies, subsystems, and interfaces
+    Args:
+        expected (dict): True system with reference nodes and edges
+        actual (dict): Extracted system with predicted nodes and edges
+    Returns:
+        dict: Maps components, dependencies, subsystems, and interfaces to metric dictionaries from `calculate_metrics()`
+    """
     expected_entities = extract_entities(expected)
     actual_entities = extract_entities(actual)
 
@@ -120,10 +153,7 @@ if __name__ == "__main__":
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
 
-    output.write_text(
-        json.dumps(results, indent=2),
-        encoding="utf-8",
-    )
+    output.write_text(json.dumps(results, indent=2), encoding="utf-8")
 
     print(json.dumps(results, indent=2))
     print(f"\nValidation results saved to: {output}")

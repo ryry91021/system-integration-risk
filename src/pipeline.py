@@ -21,6 +21,14 @@ from src.engineering_feedback import write_engineering_feedback
 
 
 def save_json(data: dict, path: Path):
+    """
+    Serializes data to json.
+    Args:
+        data (JSON object): Content to save
+        path (pathlib.Path): destination file path
+    Returns:
+        None: Writes data to destination path
+    """
     path.write_text(
         json.dumps(data, indent=2),
         encoding="utf-8",
@@ -32,6 +40,15 @@ def run_pipeline(
     reference_path: Path | None,
     output_dir: Path,
 ):
+    """
+    Orchestrator running analysis workflow and saves outputs
+    Args:
+        description_path (pathlib.Path): Path to system description txt file
+        reference_path (pathlib.Path | None): Path for evaluating accuracy. Pass none for no comparison
+        output_dir: pathlib.Path
+    Returns:
+        None: Saves locally and prints progress and summary
+    """
     output_dir.mkdir(parents=True, exist_ok=True)
 
     # 1. Extract system information
@@ -48,20 +65,14 @@ def run_pipeline(
 
     # 2. Validate extraction (optional)
     validation = {}
-
     if reference_path is not None:
         print("Validating extraction...")
 
-        expected = json.loads(
-            reference_path.read_text(encoding="utf-8")
-        )
+        expected = json.loads(reference_path.read_text(encoding="utf-8"))
 
         validation = validate_extraction(expected, extracted)
 
-        save_json(
-            validation,
-            output_dir / "extraction_validation.json",
-        )
+        save_json(validation, output_dir / "extraction_validation.json")
     else:
         print("Skipping extraction validation: no reference provided.")
 
@@ -70,71 +81,47 @@ def run_pipeline(
 
     graph = build_graph(system)
 
-    nx.write_gexf(
-        graph,
-        output_dir / "system_graph.gexf",
-    )
+    nx.write_gexf(graph, output_dir / "system_graph.gexf")
 
     # 4. Calculate graph statistics
     print("Calculating graph statistics...")
 
     stats = analyze_graph(graph)
 
-    save_json(
-        stats,
-        output_dir / "graph_statistics.json",
-    )
+    save_json(stats, output_dir / "graph_statistics.json")
 
     # 5. Generate graph visualizations
     print("Generating graph visualizations...")
 
-    visualize_graph(
-        graph,
-        output_dir / "system_graph.png",
-    )
+    visualize_graph(graph, output_dir / "system_graph.png")
 
-    visualize_degree_distribution(
-        stats,
-        output_dir / "degree_distribution.png",
-    )
+    visualize_degree_distribution(stats, output_dir / "degree_distribution.png")
 
     # 6. Calculate structural risk
     print("Calculating structural risk...")
 
     risk = calculate_risk_scores(graph)
 
-    save_json(
-        risk,
-        output_dir / "risk_scores.json",
-    )
+    save_json(risk, output_dir / "risk_scores.json")
 
     # 7. Simulate component failures
     print("Simulating component failures...")
 
     simulation = simulate_failures(graph)
 
-    save_json(
-        simulation,
-        output_dir / "failure_simulation.json",
-    )
+    save_json(simulation, output_dir / "failure_simulation.json")
 
     # 8. Compare risk assessment methodologies
     print("Comparing risk methodologies...")
 
     comparison = compare_risk(risk, simulation)
 
-    save_json(
-        comparison,
-        output_dir / "risk_comparison.json",
-    )
+    save_json(comparison, output_dir / "risk_comparison.json")
 
     visualize_comparison(comparison, output_dir)
     print("Predicting component risk using trained GCN...")
 
-    predictions = run_inference(
-        graph,
-        output_dir,
-    )
+    predictions = run_inference(graph, output_dir)
 
     print("Generating engineering feedback...")
 
@@ -164,7 +151,6 @@ def run_pipeline(
     print("\nRisk Comparison:")
     print(f"  Spearman correlation: {comparison['spearman']}")
     print(f"  Kendall correlation: {comparison['kendall']}")
-
     print("\nHighest Structural Risk:")
 
     for component in risk["components"][:5]:

@@ -6,8 +6,21 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 from scipy.stats import spearmanr, kendalltau
 
+from typing import SupportsFloat, cast
+
 
 def compare_risk(structural: dict, simulation: dict) -> dict:
+    """
+    Matches structural and simulation risk results by component ID.
+    Computes spearman correlation and Kendall tau-b to measure agreement
+    Args:
+        structural (dict): Structural-risk results with components and risk score values
+        simulation (dict): Failure simulation results with components, failure impact, and affected count values
+    Returns:
+        dict: nodes, spearman rank correlation, kendall tau-b rank correlation, components
+    Raises:
+        ValueError: two outputs contain different sets of component IDs
+    """
     structural_nodes = {
         c["id"]: c for c in structural["components"]
     }
@@ -33,8 +46,8 @@ def compare_risk(structural: dict, simulation: dict) -> dict:
     risk = [c["risk_score"] for c in components]
     impact = [c["failure_impact"] for c in components]
 
-    spearman = float(spearmanr(risk, impact).statistic)
-    kendall = float(kendalltau(risk, impact).statistic)
+    spearman = float(cast(SupportsFloat, spearmanr(risk, impact)[0]))
+    kendall = float(cast(SupportsFloat, kendalltau(risk, impact)[0]))
 
     return {
         "nodes": len(components),
@@ -45,6 +58,14 @@ def compare_risk(structural: dict, simulation: dict) -> dict:
 
 
 def visualize_comparison(results: dict, output_dir: Path):
+    """
+    Generates risk correlation and risk comparison charts
+    Args:
+        results (dict): Comparison results from `compare_risk()`
+        output_dir (pathlib.Path): Save destination
+    Returns:
+        None: Saves locally
+    """
     components = results["components"]
 
     risk = [c["risk_score"] for c in components]

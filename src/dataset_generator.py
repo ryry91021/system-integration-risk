@@ -20,12 +20,22 @@ def add_group(
     component_type: str,
     subsystem: str,
 ) -> list[str]:
+    """
+    Adds group of component nodes into graph. Each node gets an id, name, type, subsystem, and description
+    Args:
+        graph (nx.DiGraph): working graph for additions. Modified directly
+        prefix (str): Prefix used for node IDS and names
+        count (int): amount of nodes to add
+        component_type (str): Component category assigned to all nodes
+        subsystem (str): Subsystem assigned to each node
+    Returns:
+        list[str]: IDs of added nodes in created order
+    """
 
     nodes = []
 
     for i in range(count):
         node = f"{prefix}_{i}"
-
         graph.add_node(
             node,
             name=f"{prefix.replace('_', ' ').title()} {i + 1}",
@@ -33,22 +43,29 @@ def add_group(
             subsystem=subsystem,
             description=f"{component_type} in {subsystem}",
         )
-
         nodes.append(node)
 
     return nodes
 
 
-def connect_groups(graph, sources, targets, rng):
+def connect_groups(graph: nx.DiGraph, sources: list[str], targets: list[str], rng: random.Random)-> None:
+    """
+    Adds dependency edges from source to target.
+    Connects source to 1-3 randomly selected targets, then adds connections for each
+    target to have at least one dependent from source group
+    Args:
+        graph (nx.DiGraph): Graph to modify directly
+        sources (list[str]): Source node IDs
+        targets (list[str]): Target node IDs
+        rng (random.Random): Random number generator to create connections
+    Returns:
+        None: updates graph
+    """
     for source in sources:
         count = rng.randint(1, min(3, len(targets)))
 
         for target in rng.sample(targets, count):
-            graph.add_edge(
-                source,
-                target,
-                type="depends_on",
-            )
+            graph.add_edge(source, target, type="depends_on")
 
     # Ensure every target has at least one dependent.
     for target in targets:
@@ -60,9 +77,16 @@ def connect_groups(graph, sources, targets, rng):
             )
 
 
-def generate_layered_graph(rng):
+def generate_layered_graph(rng: random.Random)->nx.DiGraph:
+    """
+    Creates layered graph with clients, gateways, 2-4 service layers, and databases. 
+    Adds dependencies between consecutive layers
+    Args:
+        rng (random.Random): Controls random group size, number of service layers, and connections
+    Returns:
+        Generated layered dependency graph
+    """
     graph = nx.DiGraph()
-
     layers = [
         add_group(
             graph, "client", rng.randint(2, 5),
@@ -98,27 +122,36 @@ def generate_layered_graph(rng):
     return graph
 
 
-def generate_shared_service_graph(rng):
+def generate_shared_service_graph(rng: random.Random):
+    """
+    Clients depend on app, apps depend on services, services depend on databases.
+    Each app has 30% chance of receiving database dependency.
+    Args:
+        rng (random.Random): Controls random group size and dependency connections.
+    Returns:
+        nx.DiGraph: Shared service graph
+
+    """
     graph = nx.DiGraph()
 
     clients = add_group(
         graph, "client", rng.randint(2, 5),
-        "client", "Access",
+        "client", "Access"
     )
 
     applications = add_group(
         graph, "application", rng.randint(5, 12),
-        "service", "Applications",
+        "service", "Applications"
     )
 
     shared_services = add_group(
         graph, "shared_service", rng.randint(2, 4),
-        "service", "Shared Infrastructure",
+        "service", "Shared Infrastructure"
     )
 
     databases = add_group(
         graph, "database", rng.randint(2, 5),
-        "database", "Storage",
+        "database", "Storage"
     )
 
     connect_groups(graph, clients, applications, rng)
@@ -130,18 +163,26 @@ def generate_shared_service_graph(rng):
             graph.add_edge(
                 application,
                 rng.choice(databases),
-                type="depends_on",
+                type="depends_on"
             )
-
     return graph
 
 
-def generate_modular_graph(rng):
+def generate_modular_graph(rng: random.Random)-> nx.DiGraph:
+    """
+    Creates clients and 3-6 modules, with services and databases.
+    Connects services to databases and creates dependency chain.
+    Connects clients to module entry points.
+    Args:
+        rng (random.Random): Controls module counts, component counts, connections, and dependencies
+    Returns:
+        nx.DiGraph: Generated modular dependency graph
+    """
     graph = nx.DiGraph()
 
     clients = add_group(
         graph, "client", rng.randint(2, 5),
-        "client", "Access",
+        "client", "Access"
     )
 
     modules = []
@@ -154,7 +195,7 @@ def generate_modular_graph(rng):
             f"module_{i}_service",
             rng.randint(2, 5),
             "service",
-            subsystem,
+            subsystem
         )
 
         databases = add_group(
@@ -162,7 +203,7 @@ def generate_modular_graph(rng):
             f"module_{i}_database",
             rng.randint(1, 3),
             "database",
-            subsystem,
+            subsystem
         )
 
         connect_groups(graph, services, databases, rng)
@@ -171,7 +212,7 @@ def generate_modular_graph(rng):
             graph.add_edge(
                 source,
                 target,
-                type="depends_on",
+                type="depends_on"
             )
 
         modules.append(services)
@@ -186,7 +227,7 @@ def generate_modular_graph(rng):
             graph.add_edge(
                 rng.choice(module),
                 rng.choice(modules[i + 1]),
-                type="depends_on",
+                type="depends_on"
             )
 
     return graph
@@ -199,14 +240,28 @@ GENERATORS = {
 }
 
 
-def save_json(data, path):
+def save_json(data, path: Path):
+    """
+    Serializes data to json.
+    Args:
+        data (JSON object): Content to save
+        path (pathlib.Path): destination file path
+    Returns:
+        None: Writes data to destination path
+    """
     path.write_text(
         json.dumps(data, indent=2),
         encoding="utf-8",
     )
 
 
-def generate_dataset():
+def generate_dataset()-> None:
+    """
+    Generates all architecture patterns. Creates 20 graphs per pattern.
+    Splits each pattern into 12 training, 4 validation, and 4 test graphs
+    Returns:
+        None: Saves dataset locally
+    """
     rng = random.Random(SEED)
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)

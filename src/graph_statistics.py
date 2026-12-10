@@ -9,6 +9,13 @@ from adjustText import adjust_text
 
 
 def analyze_graph(graph: nx.DiGraph) -> dict:
+    """
+    Calculates graph size, connectivity, and degree stats
+    Args:
+        graph (nx.DiGraph): Directed system dependency graph. Node names optional and default to IDs
+    Returns:
+        dict: Component and dependency count, number of connected groups when edge direction ignored, degree distribution, and components.
+    """
     degree_counts = Counter(
         degree for _, degree in graph.degree()
     )
@@ -36,6 +43,14 @@ def analyze_graph(graph: nx.DiGraph) -> dict:
 
 
 def visualize_graph(graph: nx.DiGraph, output_path: Path):
+    """
+    Draws directed graph with nodes colored by subsystem, labels, dependency arrows, and legend
+    Args:
+        graph (nx.DiGraph): Graph to plot
+        output_path (pathlib.Path): Destination 
+    Returns:
+        None: Saves locally
+    """
     fig, ax = plt.subplots(figsize=(18, 12))
 
     subsystems = sorted({
@@ -101,23 +116,18 @@ def visualize_graph(graph: nx.DiGraph, output_path: Path):
                 va="bottom",
             )
         )
-
     ax.margins(0.15)
-
-
     ax.legend(
         title="Subsystems",
         loc="upper left",
         frameon=True,
     )
-
     ax.set_title(
         "System Dependency Graph",
         fontsize=18,
         fontweight="bold",
         pad=20,
     )
-
     ax.axis("off")
 
     fig.tight_layout()
@@ -142,6 +152,14 @@ def visualize_graph(graph: nx.DiGraph, output_path: Path):
     plt.close(fig)
 
 def visualize_degree_distribution(stats: dict, output: Path):
+    """
+    Creates bar chart of total degrees.
+    Args:
+        stats (dict): Stats with degree distribution mapping.
+        output (pathlib.Path): Destination
+    Returns:
+        None: saves locally
+    """
     distribution = stats["degree_distribution"]
 
     degrees = list(distribution.keys())

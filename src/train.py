@@ -28,13 +28,27 @@ DEVICE = torch.device("cpu")
 OUTPUT_DIR = Path("outputs/ml")
 
 
-def set_seed(seed):
+def set_seed(seed: int):
+    """
+    Sets random seed across all domains
+    Args:
+        seed (int): Seed value
+    """
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
 
 
-def train_epoch(model, loader, optimizer):
+def train_epoch(model: RiskGCN, loader, optimizer: torch.optim.Optimizer)-> float:
+    """
+    Trains model, clears gradients, predicts failure impact, calculates MSE loss, backpropogrates, and updates params
+    Args:
+        model (RiskGCN): Model for parameter training
+        loader (torch_geometric.loader.DataLoader): Labeled training batches with node features, edges, and failure-impact labels
+        optimizer (torch.optim.Optimizer): Optimizer that updates model params
+    Returns:
+        float: Average training MSE across epochs, weighted by num of nodes in batch
+    """
     model.train()
 
     total_loss = 0.0
@@ -65,7 +79,15 @@ def train_epoch(model, loader, optimizer):
 
 
 @torch.no_grad()
-def validate(model, loader):
+def validate(model: RiskGCN, loader)-> dict[str, float]:
+    """
+    Evaluates model on labeled graph batches, runs predictions and accumulated error across nodes
+    Args:
+        model (RiskGCN): Model to evaluated
+        loader (torch_geometric.loader.DataLoader): Collection of labeled evaluation batches
+    Returns:
+        dict[str, float]: mse, mae, rmse across evaluated nodes
+    """
     model.eval()
 
     total_squared_error = 0.0
@@ -102,6 +124,15 @@ def validate(model, loader):
 
 
 def train_gnn(dataset, seed=42):
+    """
+    Runs GCN and random forest training for given seed.
+    Runs training until 30 consecutive epochs without MSE improvements
+    Args:
+        dataset (dict[str, list[torch_geometric.data.Data]_: train and validation graph lilsts with failure-impact labels
+        seed (int): controls model initialization, training randomness, data shuffling, and random forest randomness
+    Returns:
+        dict: Seed, best epoch, number of epochs, training configs, validation metrics, and training history
+    """
     set_seed(seed)
 
     output_dir = OUTPUT_DIR / f"seed_{seed}"
@@ -150,13 +181,10 @@ def train_gnn(dataset, seed=42):
         train_loss = train_epoch(
             model,
             train_loader,
-            optimizer,
+            optimizer
         )
 
-        validation = validate(
-            model,
-            validation_loader,
-        )
+        validation = validate(model, validation_loader)
 
         validation_loss = validation["mse"]
 
@@ -173,9 +201,7 @@ def train_gnn(dataset, seed=42):
             best_loss = validation_loss
             best_epoch = epoch
 
-            best_state = copy.deepcopy(
-                model.state_dict()
-            )
+            best_state = copy.deepcopy(model.state_dict())
 
             epochs_without_improvement = 0
 
@@ -192,11 +218,7 @@ def train_gnn(dataset, seed=42):
             )
 
         if epochs_without_improvement >= PATIENCE:
-
-            print(
-                f"\nEarly stopping at epoch {epoch}"
-            )
-
+            print(f"\nEarly stopping at epoch {epoch}")
             break
 
     if best_state is None:
@@ -205,21 +227,12 @@ def train_gnn(dataset, seed=42):
     # Restore the best validation checkpoint
     model.load_state_dict(best_state)
 
-    gnn_metrics = validate(
-        model,
-        validation_loader,
-    )
+    gnn_metrics = validate(model, validation_loader)
 
     # Train the non-graph baseline using the same seed
-    baseline = train_baseline(
-        dataset["train"],
-        seed=seed,
-    )
+    baseline = train_baseline(dataset["train"], seed=seed)
 
-    baseline_predictions = predict_baseline(
-        baseline,
-        dataset["validation"],
-    )
+    baseline_predictions = predict_baseline(baseline, dataset["validation"])
 
     actual = np.concatenate([
         graph.y.numpy()
@@ -247,10 +260,7 @@ def train_gnn(dataset, seed=42):
         output_dir / "gnn_model.pt",
     )
 
-    joblib.dump(
-        baseline,
-        output_dir / "random_forest.joblib",
-    )
+    joblib.dump(baseline, output_dir / "random_forest.joblib")
 
     results = {
         "seed": seed,
