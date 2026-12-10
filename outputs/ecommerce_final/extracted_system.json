@@ -1,0 +1,266 @@
+{
+  "nodes": [
+    {
+      "id": "web-client",
+      "name": "Web Client",
+      "type": "Client",
+      "description": "Cloud-based e-commerce platform client interface",
+      "subsystem": "Client Access"
+    },
+    {
+      "id": "load-balancer",
+      "name": "Load Balancer",
+      "type": "Infrastructure",
+      "description": "Traffic distribution service",
+      "subsystem": "Client Access"
+    },
+    {
+      "id": "api-gateway",
+      "name": "API Gateway",
+      "type": "Service",
+      "description": "Gateway for system services",
+      "subsystem": "Client Access"
+    },
+    {
+      "id": "rate-limit-service",
+      "name": "Rate Limit Service",
+      "type": "Service",
+      "description": "Traffic rate limiting service",
+      "subsystem": "Client Access"
+    },
+    {
+      "id": "authentication-service",
+      "name": "Authentication Service",
+      "type": "Service",
+      "description": "User authentication and session management",
+      "subsystem": "Identity"
+    },
+    {
+      "id": "user-service",
+      "name": "User Service",
+      "type": "Service",
+      "description": "User data management service",
+      "subsystem": "Identity"
+    },
+    {
+      "id": "user-database",
+      "name": "User Database",
+      "type": "Database",
+      "description": "Storage for user records",
+      "subsystem": "Identity"
+    },
+    {
+      "id": "session-cache",
+      "name": "Session Cache",
+      "type": "Cache",
+      "description": "Session storage cache",
+      "subsystem": "Identity"
+    },
+    {
+      "id": "catalog-service",
+      "name": "Catalog Service",
+      "type": "Service",
+      "description": "Product catalog management service",
+      "subsystem": "Commerce"
+    },
+    {
+      "id": "cart-service",
+      "name": "Cart Service",
+      "type": "Service",
+      "description": "Shopping cart management service",
+      "subsystem": "Commerce"
+    },
+    {
+      "id": "order-service",
+      "name": "Order Service",
+      "type": "Service",
+      "description": "Order processing and management service",
+      "subsystem": "Commerce"
+    },
+    {
+      "id": "inventory-service",
+      "name": "Inventory Service",
+      "type": "Service",
+      "description": "Inventory tracking service",
+      "subsystem": "Commerce"
+    },
+    {
+      "id": "catalog-database",
+      "name": "Catalog Database",
+      "type": "Database",
+      "description": "Storage for product catalog data",
+      "subsystem": "Storage"
+    },
+    {
+      "id": "cart-cache",
+      "name": "Cart Cache",
+      "type": "Cache",
+      "description": "Shopping cart storage cache",
+      "subsystem": "Storage"
+    },
+    {
+      "id": "order-database",
+      "name": "Order Database",
+      "type": "Database",
+      "description": "Storage for order records",
+      "subsystem": "Storage"
+    },
+    {
+      "id": "inventory-database",
+      "name": "Inventory Database",
+      "type": "Database",
+      "description": "Storage for inventory data",
+      "subsystem": "Storage"
+    },
+    {
+      "id": "payment-service",
+      "name": "Payment Service",
+      "type": "Service",
+      "description": "Payment processing service",
+      "subsystem": "Integrations"
+    },
+    {
+      "id": "payment-provider",
+      "name": "Payment Provider",
+      "type": "External",
+      "description": "External payment processing provider",
+      "subsystem": "Integrations"
+    },
+    {
+      "id": "message-broker",
+      "name": "Message Broker",
+      "type": "Infrastructure",
+      "description": "Event messaging infrastructure",
+      "subsystem": "Integrations"
+    },
+    {
+      "id": "notification-service",
+      "name": "Notification Service",
+      "type": "Service",
+      "description": "Customer notification service",
+      "subsystem": "Integrations"
+    }
+  ],
+  "edges": [
+    {
+      "source": "web-client",
+      "target": "load-balancer",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "load-balancer",
+      "target": "api-gateway",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "api-gateway",
+      "target": "rate-limit-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "api-gateway",
+      "target": "authentication-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "api-gateway",
+      "target": "catalog-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "api-gateway",
+      "target": "cart-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "api-gateway",
+      "target": "order-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "api-gateway",
+      "target": "user-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "rate-limit-service",
+      "target": "session-cache",
+      "interface": "Redis protocol"
+    },
+    {
+      "source": "authentication-service",
+      "target": "user-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "authentication-service",
+      "target": "session-cache",
+      "interface": "Redis protocol"
+    },
+    {
+      "source": "user-service",
+      "target": "user-database",
+      "interface": "PostgreSQL protocol"
+    },
+    {
+      "source": "catalog-service",
+      "target": "catalog-database",
+      "interface": "PostgreSQL protocol"
+    },
+    {
+      "source": "cart-service",
+      "target": "cart-cache",
+      "interface": "Redis protocol"
+    },
+    {
+      "source": "cart-service",
+      "target": "catalog-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "order-service",
+      "target": "order-database",
+      "interface": "PostgreSQL protocol"
+    },
+    {
+      "source": "order-service",
+      "target": "cart-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "order-service",
+      "target": "inventory-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "order-service",
+      "target": "payment-service",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "order-service",
+      "target": "message-broker",
+      "interface": "AMQP"
+    },
+    {
+      "source": "inventory-service",
+      "target": "inventory-database",
+      "interface": "PostgreSQL protocol"
+    },
+    {
+      "source": "payment-service",
+      "target": "payment-provider",
+      "interface": "HTTPS"
+    },
+    {
+      "source": "notification-service",
+      "target": "message-broker",
+      "interface": "AMQP"
+    },
+    {
+      "source": "notification-service",
+      "target": "user-service",
+      "interface": "HTTPS"
+    }
+  ]
+}

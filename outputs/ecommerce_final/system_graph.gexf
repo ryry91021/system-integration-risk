@@ -1,0 +1,301 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-10">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="4" title="interface" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="name" type="string" />
+      <attribute id="1" title="type" type="string" />
+      <attribute id="2" title="description" type="string" />
+      <attribute id="3" title="subsystem" type="string" />
+    </attributes>
+    <nodes>
+      <node id="web-client" label="web-client">
+        <attvalues>
+          <attvalue for="0" value="Web Client" />
+          <attvalue for="1" value="Client" />
+          <attvalue for="2" value="Cloud-based e-commerce platform client interface" />
+          <attvalue for="3" value="Client Access" />
+        </attvalues>
+      </node>
+      <node id="load-balancer" label="load-balancer">
+        <attvalues>
+          <attvalue for="0" value="Load Balancer" />
+          <attvalue for="1" value="Infrastructure" />
+          <attvalue for="2" value="Traffic distribution service" />
+          <attvalue for="3" value="Client Access" />
+        </attvalues>
+      </node>
+      <node id="api-gateway" label="api-gateway">
+        <attvalues>
+          <attvalue for="0" value="API Gateway" />
+          <attvalue for="1" value="Service" />
+          <attvalue for="2" value="Gateway for system services" />
+          <attvalue for="3" value="Client Access" />
+        </attvalues>
+      </node>
+      <node id="rate-limit-service" label="rate-limit-service">
+        <attvalues>
+          <attvalue for="0" value="Rate Limit Service" />
+          <attvalue for="1" value="Service" />
+          <attvalue for="2" value="Traffic rate limiting service" />
+          <attvalue for="3" value="Client Access" />
+        </attvalues>
+      </node>
+      <node id="authentication-service" label="authentication-service">
+        <attvalues>
+          <attvalue for="0" value="Authentication Service" />
+          <attvalue for="1" value="Service" />
+          <attvalue for="2" value="User authentication and session management" />
+          <attvalue for="3" value="Identity" />
+        </attvalues>
+      </node>
+      <node id="user-service" label="user-service">
+        <attvalues>
+          <attvalue for="0" value="User Service" />
+          <attvalue for="1" value="Service" />
+          <attvalue for="2" value="User data management service" />
+          <attvalue for="3" value="Identity" />
+        </attvalues>
+      </node>
+      <node id="user-database" label="user-database">
+        <attvalues>
+          <attvalue for="0" value="User Database" />
+          <attvalue for="1" value="Database" />
+          <attvalue for="2" value="Storage for user records" />
+          <attvalue for="3" value="Identity" />
+        </attvalues>
+      </node>
+      <node id="session-cache" label="session-cache">
+        <attvalues>
+          <attvalue for="0" value="Session Cache" />
+          <attvalue for="1" value="Cache" />
+          <attvalue for="2" value="Session storage cache" />
+          <attvalue for="3" value="Identity" />
+        </attvalues>
+      </node>
+      <node id="catalog-service" label="catalog-service">
+        <attvalues>
+          <attvalue for="0" value="Catalog Service" />
+          <attvalue for="1" value="Service" />
+          <attvalue for="2" value="Product catalog management service" />
+          <attvalue for="3" value="Commerce" />
+        </attvalues>
+      </node>
+      <node id="cart-service" label="cart-service">
+        <attvalues>
+          <attvalue for="0" value="Cart Service" />
+          <attvalue for="1" value="Service" />
+          <attvalue for="2" value="Shopping cart management service" />
+          <attvalue for="3" value="Commerce" />
+        </attvalues>
+      </node>
+      <node id="order-service" label="order-service">
+        <attvalues>
+          <attvalue for="0" value="Order Service" />
+          <attvalue for="1" value="Service" />
+          <attvalue for="2" value="Order processing and management service" />
+          <attvalue for="3" value="Commerce" />
+        </attvalues>
+      </node>
+      <node id="inventory-service" label="inventory-service">
+        <attvalues>
+          <attvalue for="0" value="Inventory Service" />
+          <attvalue for="1" value="Service" />
+          <attvalue for="2" value="Inventory tracking service" />
+          <attvalue for="3" value="Commerce" />
+        </attvalues>
+      </node>
+      <node id="catalog-database" label="catalog-database">
+        <attvalues>
+          <attvalue for="0" value="Catalog Database" />
+          <attvalue for="1" value="Database" />
+          <attvalue for="2" value="Storage for product catalog data" />
+          <attvalue for="3" value="Storage" />
+        </attvalues>
+      </node>
+      <node id="cart-cache" label="cart-cache">
+        <attvalues>
+          <attvalue for="0" value="Cart Cache" />
+          <attvalue for="1" value="Cache" />
+          <attvalue for="2" value="Shopping cart storage cache" />
+          <attvalue for="3" value="Storage" />
+        </attvalues>
+      </node>
+      <node id="order-database" label="order-database">
+        <attvalues>
+          <attvalue for="0" value="Order Database" />
+          <attvalue for="1" value="Database" />
+          <attvalue for="2" value="Storage for order records" />
+          <attvalue for="3" value="Storage" />
+        </attvalues>
+      </node>
+      <node id="inventory-database" label="inventory-database">
+        <attvalues>
+          <attvalue for="0" value="Inventory Database" />
+          <attvalue for="1" value="Database" />
+          <attvalue for="2" value="Storage for inventory data" />
+          <attvalue for="3" value="Storage" />
+        </attvalues>
+      </node>
+      <node id="payment-service" label="payment-service">
+        <attvalues>
+          <attvalue for="0" value="Payment Service" />
+          <attvalue for="1" value="Service" />
+          <attvalue for="2" value="Payment processing service" />
+          <attvalue for="3" value="Integrations" />
+        </attvalues>
+      </node>
+      <node id="payment-provider" label="payment-provider">
+        <attvalues>
+          <attvalue for="0" value="Payment Provider" />
+          <attvalue for="1" value="External" />
+          <attvalue for="2" value="External payment processing provider" />
+          <attvalue for="3" value="Integrations" />
+        </attvalues>
+      </node>
+      <node id="message-broker" label="message-broker">
+        <attvalues>
+          <attvalue for="0" value="Message Broker" />
+          <attvalue for="1" value="Infrastructure" />
+          <attvalue for="2" value="Event messaging infrastructure" />
+          <attvalue for="3" value="Integrations" />
+        </attvalues>
+      </node>
+      <node id="notification-service" label="notification-service">
+        <attvalues>
+          <attvalue for="0" value="Notification Service" />
+          <attvalue for="1" value="Service" />
+          <attvalue for="2" value="Customer notification service" />
+          <attvalue for="3" value="Integrations" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="web-client" target="load-balancer" id="0" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="load-balancer" target="api-gateway" id="1" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="api-gateway" target="rate-limit-service" id="2" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="api-gateway" target="authentication-service" id="3" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="api-gateway" target="catalog-service" id="4" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="api-gateway" target="cart-service" id="5" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="api-gateway" target="order-service" id="6" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="api-gateway" target="user-service" id="7" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="rate-limit-service" target="session-cache" id="8" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="Redis protocol" />
+        </attvalues>
+      </edge>
+      <edge source="authentication-service" target="user-service" id="9" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="authentication-service" target="session-cache" id="10" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="Redis protocol" />
+        </attvalues>
+      </edge>
+      <edge source="user-service" target="user-database" id="11" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="PostgreSQL protocol" />
+        </attvalues>
+      </edge>
+      <edge source="catalog-service" target="catalog-database" id="12" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="PostgreSQL protocol" />
+        </attvalues>
+      </edge>
+      <edge source="cart-service" target="cart-cache" id="13" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="Redis protocol" />
+        </attvalues>
+      </edge>
+      <edge source="cart-service" target="catalog-service" id="14" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="order-service" target="order-database" id="15" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="PostgreSQL protocol" />
+        </attvalues>
+      </edge>
+      <edge source="order-service" target="cart-service" id="16" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="order-service" target="inventory-service" id="17" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="order-service" target="payment-service" id="18" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="order-service" target="message-broker" id="19" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="AMQP" />
+        </attvalues>
+      </edge>
+      <edge source="inventory-service" target="inventory-database" id="20" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="PostgreSQL protocol" />
+        </attvalues>
+      </edge>
+      <edge source="payment-service" target="payment-provider" id="21" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+      <edge source="notification-service" target="message-broker" id="22" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="AMQP" />
+        </attvalues>
+      </edge>
+      <edge source="notification-service" target="user-service" id="23" type="depends_on">
+        <attvalues>
+          <attvalue for="4" value="HTTPS" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

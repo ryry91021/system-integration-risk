@@ -16,6 +16,9 @@ from src.risk_scoring import calculate_risk_scores
 from src.failure_simulation import simulate_failures
 from src.risk_comparison import compare_risk, visualize_comparison
 
+from src.inference import run_inference
+from src.engineering_feedback import write_engineering_feedback
+
 
 def save_json(data: dict, path: Path):
     path.write_text(
@@ -126,6 +129,21 @@ def run_pipeline(
     )
 
     visualize_comparison(comparison, output_dir)
+    print("Predicting component risk using trained GCN...")
+
+    predictions = run_inference(
+        graph,
+        output_dir,
+    )
+
+    print("Generating engineering feedback...")
+
+    feedback_path = write_engineering_feedback(
+        predictions,
+        simulation,
+        risk,
+        output_dir,
+    )
 
     # 9. Display pipeline summary
     print("\n" + "=" * 50)
@@ -163,6 +181,17 @@ def run_pipeline(
             f"{component['failure_impact']:.4f} "
             f"({component['affected_count']} affected)"
         )
+
+    print("\nHighest GCN-Predicted Risk:")
+
+    for component in predictions["components"][:5]:
+        print(
+            f"  {component['name']}: "
+            f"{component['predicted_risk']:.4f} "
+            f"({component['risk_cluster']})"
+        )
+
+    print(f"\nEngineering feedback: {feedback_path}")
 
     print(f"\nResults saved to {output_dir}")
     print("=" * 50)

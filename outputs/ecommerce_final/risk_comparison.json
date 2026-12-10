@@ -1,0 +1,147 @@
+{
+  "nodes": 20,
+  "spearman": -0.2850131067875906,
+  "kendall": -0.2479889111161716,
+  "components": [
+    {
+      "id": "api-gateway",
+      "name": "API Gateway",
+      "risk_score": 0.12573099415204678,
+      "failure_impact": 0.10526315789473684,
+      "affected_count": 2
+    },
+    {
+      "id": "order-service",
+      "name": "Order Service",
+      "risk_score": 0.09473684210526315,
+      "failure_impact": 0.15789473684210525,
+      "affected_count": 3
+    },
+    {
+      "id": "user-service",
+      "name": "User Service",
+      "risk_score": 0.0652046783625731,
+      "failure_impact": 0.2631578947368421,
+      "affected_count": 5
+    },
+    {
+      "id": "cart-service",
+      "name": "Cart Service",
+      "risk_score": 0.06140350877192982,
+      "failure_impact": 0.21052631578947367,
+      "affected_count": 4
+    },
+    {
+      "id": "load-balancer",
+      "name": "Load Balancer",
+      "risk_score": 0.05116959064327485,
+      "failure_impact": 0.05263157894736842,
+      "affected_count": 1
+    },
+    {
+      "id": "catalog-service",
+      "name": "Catalog Service",
+      "risk_score": 0.049415204678362565,
+      "failure_impact": 0.2631578947368421,
+      "affected_count": 5
+    },
+    {
+      "id": "authentication-service",
+      "name": "Authentication Service",
+      "risk_score": 0.03903508771929824,
+      "failure_impact": 0.15789473684210525,
+      "affected_count": 3
+    },
+    {
+      "id": "inventory-service",
+      "name": "Inventory Service",
+      "risk_score": 0.03216374269005848,
+      "failure_impact": 0.21052631578947367,
+      "affected_count": 4
+    },
+    {
+      "id": "payment-service",
+      "name": "Payment Service",
+      "risk_score": 0.03216374269005848,
+      "failure_impact": 0.21052631578947367,
+      "affected_count": 4
+    },
+    {
+      "id": "session-cache",
+      "name": "Session Cache",
+      "risk_score": 0.03157894736842105,
+      "failure_impact": 0.2631578947368421,
+      "affected_count": 5
+    },
+    {
+      "id": "message-broker",
+      "name": "Message Broker",
+      "risk_score": 0.03157894736842105,
+      "failure_impact": 0.2631578947368421,
+      "affected_count": 5
+    },
+    {
+      "id": "rate-limit-service",
+      "name": "Rate Limit Service",
+      "risk_score": 0.02850877192982456,
+      "failure_impact": 0.15789473684210525,
+      "affected_count": 3
+    },
+    {
+      "id": "notification-service",
+      "name": "Notification Service",
+      "risk_score": 0.021052631578947368,
+      "failure_impact": 0.0,
+      "affected_count": 0
+    },
+    {
+      "id": "user-database",
+      "name": "User Database",
+      "risk_score": 0.015789473684210523,
+      "failure_impact": 0.3157894736842105,
+      "affected_count": 6
+    },
+    {
+      "id": "catalog-database",
+      "name": "Catalog Database",
+      "risk_score": 0.015789473684210523,
+      "failure_impact": 0.3157894736842105,
+      "affected_count": 6
+    },
+    {
+      "id": "cart-cache",
+      "name": "Cart Cache",
+      "risk_score": 0.015789473684210523,
+      "failure_impact": 0.2631578947368421,
+      "affected_count": 5
+    },
+    {
+      "id": "order-database",
+      "name": "Order Database",
+      "risk_score": 0.015789473684210523,
+      "failure_impact": 0.21052631578947367,
+      "affected_count": 4
+    },
+    {
+      "id": "inventory-database",
+      "name": "Inventory Database",
+      "risk_score": 0.015789473684210523,
+      "failure_impact": 0.2631578947368421,
+      "affected_count": 5
+    },
+    {
+      "id": "payment-provider",
+      "name": "Payment Provider",
+      "risk_score": 0.015789473684210523,
+      "failure_impact": 0.2631578947368421,
+      "affected_count": 5
+    },
+    {
+      "id": "web-client",
+      "name": "Web Client",
+      "risk_score": 0.010526315789473684,
+      "failure_impact": 0.0,
+      "affected_count": 0
+    }
+  ]
+}

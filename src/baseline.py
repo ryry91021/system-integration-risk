@@ -11,17 +11,8 @@ def flatten_graphs(graphs):
     Convert graph datasets into independent node observations.
     Graph connectivity is deliberately excluded.
     """
-
-    x = np.concatenate(
-        [graph.x.cpu().numpy() for graph in graphs],
-        axis=0,
-    )
-
-    y = np.concatenate(
-        [graph.y.cpu().numpy() for graph in graphs],
-        axis=0,
-    )
-
+    x = np.concatenate([graph.x.cpu().numpy() for graph in graphs], axis=0)
+    y = np.concatenate([graph.y.cpu().numpy() for graph in graphs], axis=0)
     return x, y
 
 
