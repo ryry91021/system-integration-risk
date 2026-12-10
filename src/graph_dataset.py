@@ -1,0 +1,263 @@
+import json
+import math
+from pathlib import Path
+
+import networkx as nx
+import torch
+from torch_geometric.data import Data
+
+
+DATASET_DIR = Path("data/generated")
+
+COMPONENT_TYPES = [
+    "client",
+    "gateway",
+    "service",
+    "database",
+    "other",
+]
+
+SUBSYSTEM_TYPES = [
+    "presentation",
+    "access",
+    "applications",
+    "application layer",
+    "shared infrastructure",
+    "storage",
+    "module",
+    "other",
+]
+
+NUM_FEATURES = len(COMPONENT_TYPES) + len(SUBSYSTEM_TYPES)
+
+
+def one_hot(value: str, categories: list[str]) -> list[float]:
+    if value not in categories:
+        value = "other"
+
+    return [
+        float(value == category)
+        for category in categories
+    ]
+
+
+def normalize_subsystem(value: str) -> str:
+    value = value.strip().lower()
+
+    if value.startswith("application layer"):
+        return "application layer"
+
+    if value.startswith("module"):
+        return "module"
+
+    return value
+
+
+def encode_node(attributes: dict) -> list[float]:
+    component_type = (
+        attributes.get("type") or "other"
+    ).strip().lower()
+
+    subsystem = normalize_subsystem(
+        attributes.get("subsystem") or "other"
+    )
+
+    return (
+        one_hot(component_type, COMPONENT_TYPES)
+        + one_hot(subsystem, SUBSYSTEM_TYPES)
+    )
+
+
+def graph_to_data(
+    graph: nx.DiGraph,
+    simulation: dict | None = None,
+) -> Data:
+
+    if not graph.is_directed():
+        raise ValueError("Expected a directed dependency graph")
+
+    nodes = list(graph.nodes())
+
+    if not nodes:
+        raise ValueError("Graph contains no components")
+
+    node_index = {
+        node: i for i, node in enumerate(nodes)
+    }
+
+    # 1. Construct node feature matrix
+    x = torch.tensor(
+        [encode_node(graph.nodes[node]) for node in nodes],
+        dtype=torch.float32,
+    )
+
+    # 2. Construct directed edge indices
+    edges = [
+        [node_index[source], node_index[target]]
+        for source, target in graph.edges()
+    ]
+
+    edge_index = (
+        torch.tensor(edges, dtype=torch.long)
+        .reshape(-1, 2)
+        .t()
+        .contiguous()
+    )
+
+    # 3. Construct PyTorch Geometric data object
+    data = Data(
+        x=x,
+        edge_index=edge_index,
+        num_nodes=len(nodes),
+        node_ids=nodes,
+    )
+
+    # 4. Attach training labels when available
+    if simulation is not None:
+        components = simulation["components"]
+
+        labels = {
+            component["id"]: component["failure_impact"]
+            for component in components
+        }
+
+        if len(labels) != len(components):
+            raise ValueError("Duplicate component labels")
+
+        if set(labels) != set(nodes):
+            raise ValueError(
+                "Graph nodes and simulation labels do not match"
+            )
+
+        # Verify simulation label integrity
+        for node in nodes:
+            expected = (
+                len(nx.ancestors(graph, node))
+                / (len(nodes) - 1)
+                if len(nodes) > 1
+                else 0.0
+            )
+
+            actual = labels[node]
+
+            if not math.isclose(
+                actual, expected, abs_tol=1e-8
+            ):
+                raise ValueError(
+                    f"Incorrect failure impact for {node}"
+                )
+
+        data.y = torch.tensor(
+            [labels[node] for node in nodes],
+            dtype=torch.float32,
+        )
+
+    data.validate(raise_on_error=True)
+
+    return data
+
+
+def load_dataset(
+    dataset_dir: Path = DATASET_DIR,
+) -> dict[str, list[Data]]:
+
+    manifest = json.loads(
+        (dataset_dir / "manifest.json").read_text(
+            encoding="utf-8"
+        )
+    )
+
+    dataset = {
+        "train": [],
+        "validation": [],
+        "test": [],
+    }
+
+    seen_ids = set()
+    seen_paths = set()
+
+    for entry in manifest["graphs"]:
+        graph_id = entry["id"]
+        split = entry["split"]
+
+        graph_dir = (
+            dataset_dir / entry["path"]
+        ).resolve()
+
+        if graph_id in seen_ids or graph_dir in seen_paths:
+            raise ValueError(
+                f"Duplicate dataset entry: {graph_id}"
+            )
+
+        seen_ids.add(graph_id)
+        seen_paths.add(graph_dir)
+
+        graph = nx.read_gexf(
+            graph_dir / "system_graph.gexf"
+        )
+
+        simulation = json.loads(
+            (
+                graph_dir / "failure_simulation.json"
+            ).read_text(encoding="utf-8")
+        )
+
+        if graph.number_of_nodes() != entry["nodes"]:
+            raise ValueError(
+                f"Node count mismatch: {graph_id}"
+            )
+
+        if graph.number_of_edges() != entry["edges"]:
+            raise ValueError(
+                f"Edge count mismatch: {graph_id}"
+            )
+
+        data = graph_to_data(graph, simulation)
+
+        data.graph_id = graph_id
+        data.pattern = entry["pattern"]
+
+        dataset[split].append(data)
+
+    return dataset
+
+
+def print_dataset_summary(dataset):
+    print("=" * 50)
+    print("ML DATASET SUMMARY")
+    print("=" * 50)
+
+    for split, graphs in dataset.items():
+        nodes = sum(g.num_nodes for g in graphs)
+        edges = sum(g.num_edges for g in graphs)
+
+        print(f"\n{split.upper()}")
+        print(f"  Graphs: {len(graphs)}")
+        print(f"  Nodes: {nodes}")
+        print(f"  Edges: {edges}")
+
+    print("\nFeature Configuration")
+    print(f"  Component features: {len(COMPONENT_TYPES)}")
+    print(f"  Subsystem features: {len(SUBSYSTEM_TYPES)}")
+    print(f"  Total features: {NUM_FEATURES}")
+
+    sample = dataset["train"][0]
+
+    print("\nSample Training Graph")
+    print(f"  Graph ID: {sample.graph_id}")
+    print(f"  Feature matrix: {tuple(sample.x.shape)}")
+    print(f"  Edge indices: {tuple(sample.edge_index.shape)}")
+    print(f"  Labels: {tuple(sample.y.shape)}")
+
+    print("\nSample Component")
+    print(f"  ID: {sample.node_ids[0]}")
+    print(f"  Features: {sample.x[0].tolist()}")
+    print(f"  Failure impact: {sample.y[0].item():.4f}")
+
+    print("\nDataset loaded and verified successfully.")
+    print("=" * 50)
+
+
+if __name__ == "__main__":
+    dataset = load_dataset()
+    print_dataset_summary(dataset)

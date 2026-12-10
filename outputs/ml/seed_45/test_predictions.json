@@ -1,0 +1,2218 @@
+[
+  {
+    "graph_id": "layered_000",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.00625
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.018750000000000003
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "client_2",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.00625
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "gateway_0",
+    "actual_failure_impact": 0.09375,
+    "gnn_prediction": 0.02856988087296486,
+    "random_forest_prediction": 0.12116847977227282,
+    "structural_risk": 0.07544088865574544
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "gateway_1",
+    "actual_failure_impact": 0.03125,
+    "gnn_prediction": 0.057474326342344284,
+    "random_forest_prediction": 0.12116847977227282,
+    "structural_risk": 0.032348538268831654
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "gateway_2",
+    "actual_failure_impact": 0.03125,
+    "gnn_prediction": 0.057474326342344284,
+    "random_forest_prediction": 0.12116847977227282,
+    "structural_risk": 0.03212992791413259
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_0_0",
+    "actual_failure_impact": 0.15625,
+    "gnn_prediction": 0.20157402753829956,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.05249940579243789
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_0_1",
+    "actual_failure_impact": 0.125,
+    "gnn_prediction": 0.2030351161956787,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.04015045624196966
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_0_2",
+    "actual_failure_impact": 0.09375,
+    "gnn_prediction": 0.17361502349376678,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.04839972188005898
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_0_3",
+    "actual_failure_impact": 0.0625,
+    "gnn_prediction": 0.16773252189159393,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.03299047511265486
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_0_4",
+    "actual_failure_impact": 0.0625,
+    "gnn_prediction": 0.16773252189159393,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.016892170493804103
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_0_5",
+    "actual_failure_impact": 0.0625,
+    "gnn_prediction": 0.16773252189159393,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.025257490528103707
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_0_6",
+    "actual_failure_impact": 0.125,
+    "gnn_prediction": 0.2030351161956787,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.04016108640258372
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_1_0",
+    "actual_failure_impact": 0.3125,
+    "gnn_prediction": 0.3925621211528778,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.0678891178746873
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_1_1",
+    "actual_failure_impact": 0.28125,
+    "gnn_prediction": 0.35527563095092773,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.051723609912715955
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_1_2",
+    "actual_failure_impact": 0.3125,
+    "gnn_prediction": 0.3541560471057892,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.07858317208693481
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_1_3",
+    "actual_failure_impact": 0.21875,
+    "gnn_prediction": 0.33137044310569763,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.02995397468640308
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_1_4",
+    "actual_failure_impact": 0.25,
+    "gnn_prediction": 0.3345649242401123,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.041609463234750683
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_1_5",
+    "actual_failure_impact": 0.25,
+    "gnn_prediction": 0.34547993540763855,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.06693421059160495
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_2_0",
+    "actual_failure_impact": 0.40625,
+    "gnn_prediction": 0.49699071049690247,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.032932825719421896
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_2_1",
+    "actual_failure_impact": 0.5,
+    "gnn_prediction": 0.5416153073310852,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.055575617299192644
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_2_2",
+    "actual_failure_impact": 0.5625,
+    "gnn_prediction": 0.6318466663360596,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.1095797339177938
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_2_3",
+    "actual_failure_impact": 0.4375,
+    "gnn_prediction": 0.5388420820236206,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.051710210160365845
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_3_0",
+    "actual_failure_impact": 0.59375,
+    "gnn_prediction": 0.5007765293121338,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.03779877991514718
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_3_1",
+    "actual_failure_impact": 0.4375,
+    "gnn_prediction": 0.49742522835731506,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.0175094386226477
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_3_2",
+    "actual_failure_impact": 0.625,
+    "gnn_prediction": 0.6264027953147888,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.029357924241127802
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_3_3",
+    "actual_failure_impact": 0.59375,
+    "gnn_prediction": 0.5007765293121338,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.03779877991514718
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_3_4",
+    "actual_failure_impact": 0.46875,
+    "gnn_prediction": 0.5113072991371155,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.03991585532165618
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "service_layer_3_5",
+    "actual_failure_impact": 0.53125,
+    "gnn_prediction": 0.4873957931995392,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.018062770371370752
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "database_0",
+    "actual_failure_impact": 0.5,
+    "gnn_prediction": 0.4949553906917572,
+    "random_forest_prediction": 0.6738892158690795,
+    "structural_risk": 0.009375
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "database_1",
+    "actual_failure_impact": 0.8125,
+    "gnn_prediction": 0.6506325006484985,
+    "random_forest_prediction": 0.6738892158690795,
+    "structural_risk": 0.0375
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "database_2",
+    "actual_failure_impact": 0.71875,
+    "gnn_prediction": 0.6100578904151917,
+    "random_forest_prediction": 0.6738892158690795,
+    "structural_risk": 0.028124999999999997
+  },
+  {
+    "graph_id": "layered_000",
+    "component_id": "database_3",
+    "actual_failure_impact": 0.8125,
+    "gnn_prediction": 0.6619794368743896,
+    "random_forest_prediction": 0.6738892158690795,
+    "structural_risk": 0.0375
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.007692307692307693
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.015384615384615385
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "client_2",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.007692307692307693
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "client_3",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.015384615384615385
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "gateway_0",
+    "actual_failure_impact": 0.03846153989434242,
+    "gnn_prediction": 0.057474326342344284,
+    "random_forest_prediction": 0.12116847977227288,
+    "structural_risk": 0.03252136752136752
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "gateway_1",
+    "actual_failure_impact": 0.07692307978868484,
+    "gnn_prediction": 0.0383232906460762,
+    "random_forest_prediction": 0.12116847977227288,
+    "structural_risk": 0.04182417582417583
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "gateway_2",
+    "actual_failure_impact": 0.11538461595773697,
+    "gnn_prediction": 0.02856988087296486,
+    "random_forest_prediction": 0.12116847977227288,
+    "structural_risk": 0.07334676434676435
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_0_0",
+    "actual_failure_impact": 0.11538461595773697,
+    "gnn_prediction": 0.1742444932460785,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.04182417582417583
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_0_1",
+    "actual_failure_impact": 0.1538461595773697,
+    "gnn_prediction": 0.2030351161956787,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.0435018315018315
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_0_2",
+    "actual_failure_impact": 0.07692307978868484,
+    "gnn_prediction": 0.16773252189159393,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.03401709401709402
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_0_3",
+    "actual_failure_impact": 0.19230769574642181,
+    "gnn_prediction": 0.20157402753829956,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.05373382173382174
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_1_0",
+    "actual_failure_impact": 0.1538461595773697,
+    "gnn_prediction": 0.2934452295303345,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.03398901098901099
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_1_1",
+    "actual_failure_impact": 0.26923078298568726,
+    "gnn_prediction": 0.3254777491092682,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.05457875457875458
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_1_2",
+    "actual_failure_impact": 0.19230769574642181,
+    "gnn_prediction": 0.3026004433631897,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.04567826617826618
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_1_3",
+    "actual_failure_impact": 0.23076923191547394,
+    "gnn_prediction": 0.31595268845558167,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.023132478632478633
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_1_4",
+    "actual_failure_impact": 0.11538461595773697,
+    "gnn_prediction": 0.31392303109169006,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.03123931623931624
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_1_5",
+    "actual_failure_impact": 0.11538461595773697,
+    "gnn_prediction": 0.31392303109169006,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.03123931623931624
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_1_6",
+    "actual_failure_impact": 0.1538461595773697,
+    "gnn_prediction": 0.2934452295303345,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.03398901098901099
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_2_0",
+    "actual_failure_impact": 0.6538461446762085,
+    "gnn_prediction": 0.7298671007156372,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.10862637362637363
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_2_1",
+    "actual_failure_impact": 0.23076923191547394,
+    "gnn_prediction": 0.5601869821548462,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.04521978021978022
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_2_2",
+    "actual_failure_impact": 0.23076923191547394,
+    "gnn_prediction": 0.49431857466697693,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.02041880341880342
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "service_layer_2_3",
+    "actual_failure_impact": 0.5,
+    "gnn_prediction": 0.6847777366638184,
+    "random_forest_prediction": 0.3470176231873571,
+    "structural_risk": 0.0918888888888889
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "database_0",
+    "actual_failure_impact": 0.5384615659713745,
+    "gnn_prediction": 0.5762349367141724,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.011538461538461539
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "database_1",
+    "actual_failure_impact": 0.5769230723381042,
+    "gnn_prediction": 0.7258585095405579,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.023076923076923078
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "database_2",
+    "actual_failure_impact": 0.692307710647583,
+    "gnn_prediction": 0.5879505276679993,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.011538461538461539
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "database_3",
+    "actual_failure_impact": 0.7307692170143127,
+    "gnn_prediction": 0.7339247465133667,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.023076923076923078
+  },
+  {
+    "graph_id": "layered_003",
+    "component_id": "database_4",
+    "actual_failure_impact": 0.26923078298568726,
+    "gnn_prediction": 0.589677631855011,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.011538461538461539
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.013793103448275862
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.013793103448275862
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "client_2",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.013793103448275862
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "client_3",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.013793103448275862
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "client_4",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.020689655172413793
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "gateway_0",
+    "actual_failure_impact": 0.1034482792019844,
+    "gnn_prediction": 0.02856988087296486,
+    "random_forest_prediction": 0.12116847977227288,
+    "structural_risk": 0.07071335205571659
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "gateway_1",
+    "actual_failure_impact": 0.13793103396892548,
+    "gnn_prediction": 0.02164917066693306,
+    "random_forest_prediction": 0.12116847977227288,
+    "structural_risk": 0.05936587359001152
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "gateway_2",
+    "actual_failure_impact": 0.13793103396892548,
+    "gnn_prediction": 0.02164917066693306,
+    "random_forest_prediction": 0.12116847977227288,
+    "structural_risk": 0.09664491228530636
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_0_0",
+    "actual_failure_impact": 0.24137930572032928,
+    "gnn_prediction": 0.24730804562568665,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.03550866210964733
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_0_1",
+    "actual_failure_impact": 0.24137930572032928,
+    "gnn_prediction": 0.24730804562568665,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.05890334521800039
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_0_2",
+    "actual_failure_impact": 0.24137930572032928,
+    "gnn_prediction": 0.24730804562568665,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.05734570916221163
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_0_3",
+    "actual_failure_impact": 0.17241379618644714,
+    "gnn_prediction": 0.22541126608848572,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.05218317020964804
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_1_0",
+    "actual_failure_impact": 0.3103448152542114,
+    "gnn_prediction": 0.32431286573410034,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.05189786609121584
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_1_1",
+    "actual_failure_impact": 0.27586206793785095,
+    "gnn_prediction": 0.2977241575717926,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.0228234409268892
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_1_2",
+    "actual_failure_impact": 0.27586206793785095,
+    "gnn_prediction": 0.2977241575717926,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.04556266291180084
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_1_3",
+    "actual_failure_impact": 0.2068965584039688,
+    "gnn_prediction": 0.3102000653743744,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.031414911033137635
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_1_4",
+    "actual_failure_impact": 0.27586206793785095,
+    "gnn_prediction": 0.2977241575717926,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.044404781042712074
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_1_5",
+    "actual_failure_impact": 0.2068965584039688,
+    "gnn_prediction": 0.3102000653743744,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.03847189175083264
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_1_6",
+    "actual_failure_impact": 0.2068965584039688,
+    "gnn_prediction": 0.3102000653743744,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.01998109648971718
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_2_0",
+    "actual_failure_impact": 0.48275861144065857,
+    "gnn_prediction": 0.5532397031784058,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.0591855940993872
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_2_1",
+    "actual_failure_impact": 0.4482758641242981,
+    "gnn_prediction": 0.5607113242149353,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.064814776083249
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_2_2",
+    "actual_failure_impact": 0.24137930572032928,
+    "gnn_prediction": 0.4946916997432709,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.026191511690280164
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_2_3",
+    "actual_failure_impact": 0.5517241358757019,
+    "gnn_prediction": 0.5649096369743347,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.07477103834862456
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_2_4",
+    "actual_failure_impact": 0.3103448152542114,
+    "gnn_prediction": 0.43801480531692505,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.03323915069604725
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_2_5",
+    "actual_failure_impact": 0.3103448152542114,
+    "gnn_prediction": 0.43801480531692505,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.018513096099302996
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "service_layer_2_6",
+    "actual_failure_impact": 0.4137931168079376,
+    "gnn_prediction": 0.5198773145675659,
+    "random_forest_prediction": 0.347017623187357,
+    "structural_risk": 0.02944246845108914
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "database_0",
+    "actual_failure_impact": 0.517241358757019,
+    "gnn_prediction": 0.7116736769676208,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.020689655172413793
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "database_1",
+    "actual_failure_impact": 0.7241379022598267,
+    "gnn_prediction": 0.8307821154594421,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.041379310344827586
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "database_2",
+    "actual_failure_impact": 0.8620689511299133,
+    "gnn_prediction": 0.8825777769088745,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.06206896551724138
+  },
+  {
+    "graph_id": "layered_007",
+    "component_id": "database_3",
+    "actual_failure_impact": 0.7241379022598267,
+    "gnn_prediction": 0.8307821154594421,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.041379310344827586
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.008
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.008
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "client_2",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.016
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "client_3",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.04160604253411293,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.016
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "gateway_0",
+    "actual_failure_impact": 0.11999999731779099,
+    "gnn_prediction": 0.02856988087296486,
+    "random_forest_prediction": 0.12116847977227288,
+    "structural_risk": 0.08295729700420776
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "gateway_1",
+    "actual_failure_impact": 0.11999999731779099,
+    "gnn_prediction": 0.02856988087296486,
+    "random_forest_prediction": 0.12116847977227288,
+    "structural_risk": 0.09487603632912557
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_0_0",
+    "actual_failure_impact": 0.23999999463558197,
+    "gnn_prediction": 0.23200352489948273,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.06200939269646363
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_0_1",
+    "actual_failure_impact": 0.23999999463558197,
+    "gnn_prediction": 0.23200352489948273,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.10716710607385665
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_0_2",
+    "actual_failure_impact": 0.1599999964237213,
+    "gnn_prediction": 0.2030351161956787,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.02382350122967972
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_1_0",
+    "actual_failure_impact": 0.2800000011920929,
+    "gnn_prediction": 0.2994299530982971,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.0632886396170149
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_1_1",
+    "actual_failure_impact": 0.3199999928474426,
+    "gnn_prediction": 0.3251640498638153,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.07011090361033154
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_1_2",
+    "actual_failure_impact": 0.3199999928474426,
+    "gnn_prediction": 0.31637319922447205,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.04687466434319981
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_1_3",
+    "actual_failure_impact": 0.2800000011920929,
+    "gnn_prediction": 0.2994299530982971,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.028059125762787088
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_2_0",
+    "actual_failure_impact": 0.36000001430511475,
+    "gnn_prediction": 0.48591211438179016,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.056396029303351955
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_2_1",
+    "actual_failure_impact": 0.3199999928474426,
+    "gnn_prediction": 0.4421946704387665,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.07095173607645003
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_2_2",
+    "actual_failure_impact": 0.36000001430511475,
+    "gnn_prediction": 0.3852849006652832,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.03130718849440245
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_2_3",
+    "actual_failure_impact": 0.4399999976158142,
+    "gnn_prediction": 0.4388941824436188,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.06951171279246222
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_3_0",
+    "actual_failure_impact": 0.5600000023841858,
+    "gnn_prediction": 0.7543226480484009,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.08481311012489502
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_3_1",
+    "actual_failure_impact": 0.5600000023841858,
+    "gnn_prediction": 0.6617466807365417,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.05644940634414319
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_3_2",
+    "actual_failure_impact": 0.36000001430511475,
+    "gnn_prediction": 0.5883949398994446,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.03752525252525253
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "service_layer_3_3",
+    "actual_failure_impact": 0.6399999856948853,
+    "gnn_prediction": 0.7545704245567322,
+    "random_forest_prediction": 0.34701762318735696,
+    "structural_risk": 0.05237889767237593
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "database_0",
+    "actual_failure_impact": 0.4000000059604645,
+    "gnn_prediction": 0.6031166911125183,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.012
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "database_1",
+    "actual_failure_impact": 0.6000000238418579,
+    "gnn_prediction": 0.5630669593811035,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.012
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "database_2",
+    "actual_failure_impact": 0.7599999904632568,
+    "gnn_prediction": 0.6862281560897827,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.024
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "database_3",
+    "actual_failure_impact": 0.6399999856948853,
+    "gnn_prediction": 0.6979109644889832,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.024
+  },
+  {
+    "graph_id": "layered_008",
+    "component_id": "database_4",
+    "actual_failure_impact": 0.7599999904632568,
+    "gnn_prediction": 0.6891834139823914,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.024
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.0380952380952381
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.047619047619047616
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "client_2",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.0380952380952381
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_0",
+    "actual_failure_impact": 0.0476190485060215,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.04523809523809524
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_1",
+    "actual_failure_impact": 0.0476190485060215,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.03464285714285714
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_2",
+    "actual_failure_impact": 0.0476190485060215,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.035238095238095235
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_3",
+    "actual_failure_impact": 0.095238097012043,
+    "gnn_prediction": 0.03962165489792824,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.05099206349206349
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_4",
+    "actual_failure_impact": 0.0476190485060215,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.04535714285714286
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_5",
+    "actual_failure_impact": 0.0476190485060215,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.04523809523809524
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_6",
+    "actual_failure_impact": 0.0476190485060215,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.03464285714285714
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_7",
+    "actual_failure_impact": 0.0476190485060215,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.035515873015873015
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_8",
+    "actual_failure_impact": 0.0476190485060215,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.035515873015873015
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_9",
+    "actual_failure_impact": 0.0476190485060215,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.03464285714285714
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_10",
+    "actual_failure_impact": 0.0476190485060215,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.04523809523809524
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "application_11",
+    "actual_failure_impact": 0.0476190485060215,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.03511904761904762
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "shared_service_0",
+    "actual_failure_impact": 0.6666666865348816,
+    "gnn_prediction": 0.5580771565437317,
+    "random_forest_prediction": 0.4446060173232374,
+    "structural_risk": 0.2452380952380952
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "shared_service_1",
+    "actual_failure_impact": 0.6666666865348816,
+    "gnn_prediction": 0.5580771565437317,
+    "random_forest_prediction": 0.4446060173232374,
+    "structural_risk": 0.19642857142857142
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "database_0",
+    "actual_failure_impact": 0.8095238208770752,
+    "gnn_prediction": 0.719333827495575,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.057142857142857134
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "database_1",
+    "actual_failure_impact": 0.7142857313156128,
+    "gnn_prediction": 0.5951481461524963,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.028571428571428567
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "database_2",
+    "actual_failure_impact": 0.7142857313156128,
+    "gnn_prediction": 0.5951481461524963,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.028571428571428567
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "database_3",
+    "actual_failure_impact": 0.7142857313156128,
+    "gnn_prediction": 0.592376172542572,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.04285714285714285
+  },
+  {
+    "graph_id": "shared_service_002",
+    "component_id": "database_4",
+    "actual_failure_impact": 0.7142857313156128,
+    "gnn_prediction": 0.5898727774620056,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.014285714285714284
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.03076923076923077
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.046153846153846156
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "client_2",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.06153846153846154
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "application_0",
+    "actual_failure_impact": 0.07692307978868484,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.07670940170940171
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "application_1",
+    "actual_failure_impact": 0.07692307978868484,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.05918803418803419
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "application_2",
+    "actual_failure_impact": 0.1538461595773697,
+    "gnn_prediction": 0.03962165489792824,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.08440170940170941
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "application_3",
+    "actual_failure_impact": 0.1538461595773697,
+    "gnn_prediction": 0.03962165489792824,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.06527777777777778
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "application_4",
+    "actual_failure_impact": 0.1538461595773697,
+    "gnn_prediction": 0.03962165489792824,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.09455128205128205
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "application_5",
+    "actual_failure_impact": 0.07692307978868484,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.07564102564102565
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "shared_service_0",
+    "actual_failure_impact": 0.6153846383094788,
+    "gnn_prediction": 0.4774836301803589,
+    "random_forest_prediction": 0.44460601732323746,
+    "structural_risk": 0.21068376068376068
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "shared_service_1",
+    "actual_failure_impact": 0.6153846383094788,
+    "gnn_prediction": 0.4849199056625366,
+    "random_forest_prediction": 0.44460601732323746,
+    "structural_risk": 0.14252136752136751
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "database_0",
+    "actual_failure_impact": 0.8461538553237915,
+    "gnn_prediction": 0.6697407364845276,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.06923076923076923
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "database_1",
+    "actual_failure_impact": 0.692307710647583,
+    "gnn_prediction": 0.5502906441688538,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.046153846153846156
+  },
+  {
+    "graph_id": "shared_service_005",
+    "component_id": "database_2",
+    "actual_failure_impact": 0.692307710647583,
+    "gnn_prediction": 0.5502906441688538,
+    "random_forest_prediction": 0.6738892158690792,
+    "structural_risk": 0.046153846153846156
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.020000000000000004
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.030000000000000006
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "client_2",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.030000000000000006
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "client_3",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.010000000000000002
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "application_0",
+    "actual_failure_impact": 0.05000000074505806,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.06827030245226802,
+    "structural_risk": 0.05065789473684211
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "application_1",
+    "actual_failure_impact": 0.05000000074505806,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.06827030245226802,
+    "structural_risk": 0.026842105263157896
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "application_2",
+    "actual_failure_impact": 0.05000000074505806,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.06827030245226802,
+    "structural_risk": 0.05105263157894738
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "application_3",
+    "actual_failure_impact": 0.05000000074505806,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.06827030245226802,
+    "structural_risk": 0.026842105263157896
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "application_4",
+    "actual_failure_impact": 0.05000000074505806,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.06827030245226802,
+    "structural_risk": 0.0518421052631579
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "application_5",
+    "actual_failure_impact": 0.05000000074505806,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.06827030245226802,
+    "structural_risk": 0.038026315789473686
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "application_6",
+    "actual_failure_impact": 0.05000000074505806,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.06827030245226802,
+    "structural_risk": 0.026842105263157896
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "application_7",
+    "actual_failure_impact": 0.05000000074505806,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.06827030245226802,
+    "structural_risk": 0.04289473684210526
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "application_8",
+    "actual_failure_impact": 0.05000000074505806,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.06827030245226802,
+    "structural_risk": 0.04947368421052632
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "shared_service_0",
+    "actual_failure_impact": 0.44999998807907104,
+    "gnn_prediction": 0.4626091420650482,
+    "random_forest_prediction": 0.44460601732323773,
+    "structural_risk": 0.1230701754385965
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "shared_service_1",
+    "actual_failure_impact": 0.550000011920929,
+    "gnn_prediction": 0.49637097120285034,
+    "random_forest_prediction": 0.44460601732323773,
+    "structural_risk": 0.1637280701754386
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "shared_service_2",
+    "actual_failure_impact": 0.4000000059604645,
+    "gnn_prediction": 0.4626091420650482,
+    "random_forest_prediction": 0.44460601732323773,
+    "structural_risk": 0.12399122807017544
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "database_0",
+    "actual_failure_impact": 0.800000011920929,
+    "gnn_prediction": 0.797721803188324,
+    "random_forest_prediction": 0.6738892158690791,
+    "structural_risk": 0.045000000000000005
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "database_1",
+    "actual_failure_impact": 0.800000011920929,
+    "gnn_prediction": 0.7933688759803772,
+    "random_forest_prediction": 0.6738892158690791,
+    "structural_risk": 0.06
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "database_2",
+    "actual_failure_impact": 0.6000000238418579,
+    "gnn_prediction": 0.5762514472007751,
+    "random_forest_prediction": 0.6738892158690791,
+    "structural_risk": 0.015
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "database_3",
+    "actual_failure_impact": 0.44999998807907104,
+    "gnn_prediction": 0.5535146594047546,
+    "random_forest_prediction": 0.6738892158690791,
+    "structural_risk": 0.015
+  },
+  {
+    "graph_id": "shared_service_011",
+    "component_id": "database_4",
+    "actual_failure_impact": 0.5,
+    "gnn_prediction": 0.5705395340919495,
+    "random_forest_prediction": 0.6738892158690791,
+    "structural_risk": 0.03
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.05454545454545454
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.03636363636363637
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "application_0",
+    "actual_failure_impact": 0.09090909361839294,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.04787878787878788
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "application_1",
+    "actual_failure_impact": 0.09090909361839294,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.07500000000000001
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "application_2",
+    "actual_failure_impact": 0.09090909361839294,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.1146969696969697
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "application_3",
+    "actual_failure_impact": 0.09090909361839294,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.07500000000000001
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "application_4",
+    "actual_failure_impact": 0.09090909361839294,
+    "gnn_prediction": 0.07269434630870819,
+    "random_forest_prediction": 0.068270302452268,
+    "structural_risk": 0.06924242424242424
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "shared_service_0",
+    "actual_failure_impact": 0.4545454680919647,
+    "gnn_prediction": 0.41829219460487366,
+    "random_forest_prediction": 0.4446060173232375,
+    "structural_risk": 0.10681818181818181
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "shared_service_1",
+    "actual_failure_impact": 0.4545454680919647,
+    "gnn_prediction": 0.41829219460487366,
+    "random_forest_prediction": 0.4446060173232375,
+    "structural_risk": 0.13704545454545453
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "shared_service_2",
+    "actual_failure_impact": 0.5454545617103577,
+    "gnn_prediction": 0.4430614411830902,
+    "random_forest_prediction": 0.4446060173232375,
+    "structural_risk": 0.17431818181818182
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "database_0",
+    "actual_failure_impact": 0.9090909361839294,
+    "gnn_prediction": 0.7518847584724426,
+    "random_forest_prediction": 0.6738892158690795,
+    "structural_risk": 0.10909090909090909
+  },
+  {
+    "graph_id": "shared_service_014",
+    "component_id": "database_1",
+    "actual_failure_impact": 0.8181818127632141,
+    "gnn_prediction": 0.672257661819458,
+    "random_forest_prediction": 0.6738892158690795,
+    "structural_risk": 0.05454545454545454
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.020000000000000004
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.030000000000000006
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "client_2",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.020000000000000004
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "client_3",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.030000000000000006
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_0_service_0",
+    "actual_failure_impact": 0.20000000298023224,
+    "gnn_prediction": 0.016452280804514885,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.12421052631578947
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_0_service_1",
+    "actual_failure_impact": 0.25,
+    "gnn_prediction": 0.2571456730365753,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.07
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_0_database_0",
+    "actual_failure_impact": 0.30000001192092896,
+    "gnn_prediction": 0.24959801137447357,
+    "random_forest_prediction": 0.2531880281812769,
+    "structural_risk": 0.015
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_0_database_1",
+    "actual_failure_impact": 0.30000001192092896,
+    "gnn_prediction": 0.315820574760437,
+    "random_forest_prediction": 0.2531880281812769,
+    "structural_risk": 0.03
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_0_database_2",
+    "actual_failure_impact": 0.25,
+    "gnn_prediction": 0.26445913314819336,
+    "random_forest_prediction": 0.2531880281812769,
+    "structural_risk": 0.015
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_1_service_0",
+    "actual_failure_impact": 0.10000000149011612,
+    "gnn_prediction": 0.03152557462453842,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.07315789473684212
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_1_service_1",
+    "actual_failure_impact": 0.15000000596046448,
+    "gnn_prediction": 0.18135462701320648,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.07078947368421054
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_1_service_2",
+    "actual_failure_impact": 0.20000000298023224,
+    "gnn_prediction": 0.23267294466495514,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.07078947368421054
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_1_service_3",
+    "actual_failure_impact": 0.44999998807907104,
+    "gnn_prediction": 0.29089370369911194,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.07710526315789475
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_1_database_0",
+    "actual_failure_impact": 0.5,
+    "gnn_prediction": 0.28287145495414734,
+    "random_forest_prediction": 0.2531880281812769,
+    "structural_risk": 0.03
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_1_database_1",
+    "actual_failure_impact": 0.5,
+    "gnn_prediction": 0.32635289430618286,
+    "random_forest_prediction": 0.2531880281812769,
+    "structural_risk": 0.06
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_1_database_2",
+    "actual_failure_impact": 0.5,
+    "gnn_prediction": 0.32635289430618286,
+    "random_forest_prediction": 0.2531880281812769,
+    "structural_risk": 0.06
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_2_service_0",
+    "actual_failure_impact": 0.3499999940395355,
+    "gnn_prediction": 0.029299460351467133,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.1318421052631579
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_2_service_1",
+    "actual_failure_impact": 0.4000000059604645,
+    "gnn_prediction": 0.28219547867774963,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.06605263157894738
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_2_service_2",
+    "actual_failure_impact": 0.44999998807907104,
+    "gnn_prediction": 0.2222656011581421,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.035
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_2_database_0",
+    "actual_failure_impact": 0.5,
+    "gnn_prediction": 0.35203030705451965,
+    "random_forest_prediction": 0.2531880281812769,
+    "structural_risk": 0.045000000000000005
+  },
+  {
+    "graph_id": "modular_001",
+    "component_id": "module_2_database_1",
+    "actual_failure_impact": 0.5,
+    "gnn_prediction": 0.2657875418663025,
+    "random_forest_prediction": 0.2531880281812769,
+    "structural_risk": 0.03
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.018181818181818184
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.009090909090909092
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "client_2",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.02727272727272727
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "client_3",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.009090909090909092
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "client_4",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.009090909090909092
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_0_service_0",
+    "actual_failure_impact": 0.09090909361839294,
+    "gnn_prediction": 0.03152557462453842,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.07294372294372295
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_0_service_1",
+    "actual_failure_impact": 0.13636364042758942,
+    "gnn_prediction": 0.18135462701320648,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.06038961038961039
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_0_service_2",
+    "actual_failure_impact": 0.1818181872367859,
+    "gnn_prediction": 0.23267294466495514,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.05454545454545455
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_0_database_0",
+    "actual_failure_impact": 0.22727273404598236,
+    "gnn_prediction": 0.2888237535953522,
+    "random_forest_prediction": 0.25318802818127684,
+    "structural_risk": 0.0409090909090909
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_0_database_1",
+    "actual_failure_impact": 0.1818181872367859,
+    "gnn_prediction": 0.23547334969043732,
+    "random_forest_prediction": 0.25318802818127684,
+    "structural_risk": 0.02727272727272727
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_1_service_0",
+    "actual_failure_impact": 0.27272728085517883,
+    "gnn_prediction": 0.11742143332958221,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.07467532467532467
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_1_service_1",
+    "actual_failure_impact": 0.3181818127632141,
+    "gnn_prediction": 0.21483971178531647,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.0512987012987013
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_1_database_0",
+    "actual_failure_impact": 0.3636363744735718,
+    "gnn_prediction": 0.2506198287010193,
+    "random_forest_prediction": 0.25318802818127684,
+    "structural_risk": 0.02727272727272727
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_2_service_0",
+    "actual_failure_impact": 0.13636364042758942,
+    "gnn_prediction": 0.022772373631596565,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.09199134199134198
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_2_service_1",
+    "actual_failure_impact": 0.1818181872367859,
+    "gnn_prediction": 0.2257787436246872,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.04047619047619048
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_2_service_2",
+    "actual_failure_impact": 0.5454545617103577,
+    "gnn_prediction": 0.2539786696434021,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.06601731601731602
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_2_service_3",
+    "actual_failure_impact": 0.5909090638160706,
+    "gnn_prediction": 0.2477668970823288,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.022727272727272728
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_2_database_0",
+    "actual_failure_impact": 0.6363636255264282,
+    "gnn_prediction": 0.35638582706451416,
+    "random_forest_prediction": 0.25318802818127684,
+    "structural_risk": 0.05454545454545454
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_3_service_0",
+    "actual_failure_impact": 0.22727273404598236,
+    "gnn_prediction": 0.05600294843316078,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.08073593073593073
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_3_service_1",
+    "actual_failure_impact": 0.27272728085517883,
+    "gnn_prediction": 0.19187869131565094,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.0538961038961039
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_3_service_2",
+    "actual_failure_impact": 0.3181818127632141,
+    "gnn_prediction": 0.20150581002235413,
+    "random_forest_prediction": 0.16125816136525944,
+    "structural_risk": 0.03181818181818182
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_3_database_0",
+    "actual_failure_impact": 0.3636363744735718,
+    "gnn_prediction": 0.2807241678237915,
+    "random_forest_prediction": 0.25318802818127684,
+    "structural_risk": 0.0409090909090909
+  },
+  {
+    "graph_id": "modular_002",
+    "component_id": "module_3_database_1",
+    "actual_failure_impact": 0.3636363744735718,
+    "gnn_prediction": 0.2508811354637146,
+    "random_forest_prediction": 0.25318802818127684,
+    "structural_risk": 0.02727272727272727
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.01904761904761905
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.01904761904761905
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "client_2",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.01904761904761905
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_0_service_0",
+    "actual_failure_impact": 0.1428571492433548,
+    "gnn_prediction": 0.022772373631596565,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.09523809523809523
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_0_service_1",
+    "actual_failure_impact": 0.190476194024086,
+    "gnn_prediction": 0.2257787436246872,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.047619047619047616
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_0_service_2",
+    "actual_failure_impact": 0.2380952388048172,
+    "gnn_prediction": 0.24024567008018494,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.04523809523809524
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_0_service_3",
+    "actual_failure_impact": 0.2857142984867096,
+    "gnn_prediction": 0.2475580871105194,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.04047619047619048
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_0_service_4",
+    "actual_failure_impact": 0.3333333432674408,
+    "gnn_prediction": 0.2602863013744354,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.023809523809523808
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_0_database_0",
+    "actual_failure_impact": 0.380952388048172,
+    "gnn_prediction": 0.3920026421546936,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.07142857142857142
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_1_service_0",
+    "actual_failure_impact": 0.190476194024086,
+    "gnn_prediction": 0.05600294843316078,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.10952380952380952
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_1_service_1",
+    "actual_failure_impact": 0.2380952388048172,
+    "gnn_prediction": 0.19187869131565094,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.08333333333333334
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_1_service_2",
+    "actual_failure_impact": 0.2857142984867096,
+    "gnn_prediction": 0.20150581002235413,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.0880952380952381
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_1_service_3",
+    "actual_failure_impact": 0.3333333432674408,
+    "gnn_prediction": 0.2475580871105194,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.09047619047619049
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_1_database_0",
+    "actual_failure_impact": 0.380952388048172,
+    "gnn_prediction": 0.32123804092407227,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.057142857142857134
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_2_service_0",
+    "actual_failure_impact": 0.380952388048172,
+    "gnn_prediction": 0.1221669465303421,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.12380952380952381
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_2_service_1",
+    "actual_failure_impact": 0.4285714328289032,
+    "gnn_prediction": 0.21483971178531647,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.08571428571428572
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_2_service_2",
+    "actual_failure_impact": 0.4761904776096344,
+    "gnn_prediction": 0.21437375247478485,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.07738095238095238
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_2_service_3",
+    "actual_failure_impact": 0.523809552192688,
+    "gnn_prediction": 0.2520451843738556,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.06547619047619048
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_2_service_4",
+    "actual_failure_impact": 0.5714285969734192,
+    "gnn_prediction": 0.2602863013744354,
+    "random_forest_prediction": 0.16125816136525947,
+    "structural_risk": 0.03333333333333333
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_2_database_0",
+    "actual_failure_impact": 0.6190476417541504,
+    "gnn_prediction": 0.36618804931640625,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.057142857142857134
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_2_database_1",
+    "actual_failure_impact": 0.5714285969734192,
+    "gnn_prediction": 0.3327426314353943,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.057142857142857134
+  },
+  {
+    "graph_id": "modular_011",
+    "component_id": "module_2_database_2",
+    "actual_failure_impact": 0.6190476417541504,
+    "gnn_prediction": 0.3420616686344147,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.057142857142857134
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "client_0",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.024
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "client_1",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.024
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "client_2",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.024
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "client_3",
+    "actual_failure_impact": 0.0,
+    "gnn_prediction": 0.03403019532561302,
+    "random_forest_prediction": 0.0,
+    "structural_risk": 0.016
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_0_service_0",
+    "actual_failure_impact": 0.11999999731779099,
+    "gnn_prediction": 0.022772373631596565,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.067
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_0_service_1",
+    "actual_failure_impact": 0.1599999964237213,
+    "gnn_prediction": 0.2257787436246872,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.05733333333333333
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_0_database_0",
+    "actual_failure_impact": 0.20000000298023224,
+    "gnn_prediction": 0.2452736794948578,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.012
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_0_database_1",
+    "actual_failure_impact": 0.20000000298023224,
+    "gnn_prediction": 0.2452736794948578,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.012
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_0_database_2",
+    "actual_failure_impact": 0.20000000298023224,
+    "gnn_prediction": 0.2833136320114136,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.024
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_1_service_0",
+    "actual_failure_impact": 0.03999999910593033,
+    "gnn_prediction": 0.04035714641213417,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.03133333333333333
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_1_service_1",
+    "actual_failure_impact": 0.07999999821186066,
+    "gnn_prediction": 0.12017311155796051,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.03133333333333333
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_1_service_2",
+    "actual_failure_impact": 0.11999999731779099,
+    "gnn_prediction": 0.22039860486984253,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.0305
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_1_service_3",
+    "actual_failure_impact": 0.36000001430511475,
+    "gnn_prediction": 0.293117880821228,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.036166666666666666
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_1_database_0",
+    "actual_failure_impact": 0.4000000059604645,
+    "gnn_prediction": 0.26970869302749634,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.048
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_2_service_0",
+    "actual_failure_impact": 0.11999999731779099,
+    "gnn_prediction": 0.022772373631596565,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.09600000000000002
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_2_service_1",
+    "actual_failure_impact": 0.1599999964237213,
+    "gnn_prediction": 0.2257787436246872,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.054
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_2_service_2",
+    "actual_failure_impact": 0.20000000298023224,
+    "gnn_prediction": 0.24024567008018494,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.044333333333333336
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_2_service_3",
+    "actual_failure_impact": 0.23999999463558197,
+    "gnn_prediction": 0.2475580871105194,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.041
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_2_service_4",
+    "actual_failure_impact": 0.2800000011920929,
+    "gnn_prediction": 0.2602863013744354,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.02
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_2_database_0",
+    "actual_failure_impact": 0.2800000011920929,
+    "gnn_prediction": 0.3610838055610657,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.048
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_2_database_1",
+    "actual_failure_impact": 0.20000000298023224,
+    "gnn_prediction": 0.2833136320114136,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.024
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_2_database_2",
+    "actual_failure_impact": 0.3199999928474426,
+    "gnn_prediction": 0.3920026421546936,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.06
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_3_service_0",
+    "actual_failure_impact": 0.1599999964237213,
+    "gnn_prediction": 0.016452280804514885,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.07150000000000001
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_3_service_1",
+    "actual_failure_impact": 0.23999999463558197,
+    "gnn_prediction": 0.2988531291484833,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.04583333333333334
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_3_service_2",
+    "actual_failure_impact": 0.2800000011920929,
+    "gnn_prediction": 0.24841032922267914,
+    "random_forest_prediction": 0.16125816136525953,
+    "structural_risk": 0.02
+  },
+  {
+    "graph_id": "modular_017",
+    "component_id": "module_3_database_0",
+    "actual_failure_impact": 0.3199999928474426,
+    "gnn_prediction": 0.34722110629081726,
+    "random_forest_prediction": 0.25318802818127695,
+    "structural_risk": 0.036
+  }
+]
