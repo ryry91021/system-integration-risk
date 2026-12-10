@@ -54,12 +54,49 @@ def normalize_subsystem(value: str) -> str:
 
 
 def encode_node(attributes: dict) -> list[float]:
+
     component_type = (
         attributes.get("type") or "other"
     ).strip().lower()
 
+    name = (
+        attributes.get("name") or ""
+    ).strip().lower()
+
+    # Resolve generic or unfamiliar component types.
+    if component_type not in COMPONENT_TYPES or component_type == "other":
+
+        if "database" in name or "cache" in name:
+            component_type = "database"
+
+        elif "gateway" in name or "load balancer" in name:
+            component_type = "gateway"
+
+        elif "client" in name:
+            component_type = "client"
+
+        elif any(
+            term in name
+            for term in ["service", "provider", "broker"]
+        ):
+            component_type = "service"
+
+        else:
+            component_type = "other"
+
     subsystem = normalize_subsystem(
         attributes.get("subsystem") or "other"
+    )
+
+    subsystem_aliases = {
+        "client access": "access",
+        "identity": "applications",
+        "commerce": "applications",
+    }
+
+    subsystem = subsystem_aliases.get(
+        subsystem,
+        subsystem,
     )
 
     return (

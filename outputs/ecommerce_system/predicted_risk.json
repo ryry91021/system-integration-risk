@@ -1,0 +1,168 @@
+{
+  "model": "RiskGCN",
+  "seed": 45,
+  "nodes": 20,
+  "edges": 24,
+  "components": [
+    {
+      "id": "User Database",
+      "name": "User Database",
+      "type": "Component",
+      "subsystem": "Identity",
+      "predicted_risk": 0.031403373926877975,
+      "risk_cluster": "High"
+    },
+    {
+      "id": "Cart Cache",
+      "name": "Cart Cache",
+      "type": "Component",
+      "subsystem": "Storage",
+      "predicted_risk": 0.031020594760775566,
+      "risk_cluster": "High"
+    },
+    {
+      "id": "Catalog Database",
+      "name": "Catalog Database",
+      "type": "Component",
+      "subsystem": "Storage",
+      "predicted_risk": 0.030973726883530617,
+      "risk_cluster": "High"
+    },
+    {
+      "id": "Order Database",
+      "name": "Order Database",
+      "type": "Component",
+      "subsystem": "Storage",
+      "predicted_risk": 0.025807548314332962,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "Inventory Database",
+      "name": "Inventory Database",
+      "type": "Component",
+      "subsystem": "Storage",
+      "predicted_risk": 0.025807548314332962,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "API Gateway",
+      "name": "API Gateway",
+      "type": "Component",
+      "subsystem": "Client Access",
+      "predicted_risk": 0.023450402542948723,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "Web Client",
+      "name": "Web Client",
+      "type": "Component",
+      "subsystem": "Client Access",
+      "predicted_risk": 0.0233297161757946,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "Rate Limit Service",
+      "name": "Rate Limit Service",
+      "type": "Component",
+      "subsystem": "Client Access",
+      "predicted_risk": 0.0233297161757946,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "Authentication Service",
+      "name": "Authentication Service",
+      "type": "Component",
+      "subsystem": "Identity",
+      "predicted_risk": 0.0233297161757946,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "Order Service",
+      "name": "Order Service",
+      "type": "Component",
+      "subsystem": "Commerce",
+      "predicted_risk": 0.0233297161757946,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "Inventory Service",
+      "name": "Inventory Service",
+      "type": "Component",
+      "subsystem": "Commerce",
+      "predicted_risk": 0.0233297161757946,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "Payment Service",
+      "name": "Payment Service",
+      "type": "Component",
+      "subsystem": "Integrations",
+      "predicted_risk": 0.0233297161757946,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "Payment Provider",
+      "name": "Payment Provider",
+      "type": "Component",
+      "subsystem": "Integrations",
+      "predicted_risk": 0.0233297161757946,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "Notification Service",
+      "name": "Notification Service",
+      "type": "Component",
+      "subsystem": "Integrations",
+      "predicted_risk": 0.0233297161757946,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "Catalog Service",
+      "name": "Catalog Service",
+      "type": "Component",
+      "subsystem": "Commerce",
+      "predicted_risk": 0.02014268934726715,
+      "risk_cluster": "Medium"
+    },
+    {
+      "id": "Session Cache",
+      "name": "Session Cache",
+      "type": "Component",
+      "subsystem": "Identity",
+      "predicted_risk": 0.01729644648730755,
+      "risk_cluster": "Low"
+    },
+    {
+      "id": "Cart Service",
+      "name": "Cart Service",
+      "type": "Component",
+      "subsystem": "Commerce",
+      "predicted_risk": 0.01729644648730755,
+      "risk_cluster": "Low"
+    },
+    {
+      "id": "Load Balancer",
+      "name": "Load Balancer",
+      "type": "Component",
+      "subsystem": "Client Access",
+      "predicted_risk": 0.01544678583741188,
+      "risk_cluster": "Low"
+    },
+    {
+      "id": "Message Broker",
+      "name": "Message Broker",
+      "type": "Component",
+      "subsystem": "Integrations",
+      "predicted_risk": 0.012315898202359676,
+      "risk_cluster": "Low"
+    },
+    {
+      "id": "User Service",
+      "name": "User Service",
+      "type": "Component",
+      "subsystem": "Identity",
+      "predicted_risk": 0.00930324662476778,
+      "risk_cluster": "Low"
+    }
+  ]
+}
