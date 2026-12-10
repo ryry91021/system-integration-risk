@@ -6,17 +6,28 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error
 from src.graph_dataset import load_dataset
 
 
-def flatten_graphs(graphs):
+def flatten_graphs(graphs: list)-> tuple[np.ndarray, np.ndarray]:
     """
-    Convert graph datasets into independent node observations.
-    Graph connectivity is deliberately excluded.
+    Combines node features and labels into arrays, ignoring connections
+    Args:
+        graphs (list[torch_geometric.data.Data]): Graphs containing node features and labels
+    Returns:
+        tuple[np.ndarray, np.ndarray]: Features shaped (nodes, num of features), failure impacts shaped (total nodes)
     """
     x = np.concatenate([graph.x.cpu().numpy() for graph in graphs], axis=0)
     y = np.concatenate([graph.y.cpu().numpy() for graph in graphs], axis=0)
     return x, y
 
 
-def train_baseline(graphs, seed=42):
+def train_baseline(graphs, seed=42)-> RandomForestRegressor:
+    """
+    Trains random forest for node failure impact prediction from node features
+    Args:
+        graphs (list[torch_geometric.data.Data]): Labeled training graphs
+        seed (int=42): Random seed for reproducible training
+    Returns:
+        RandomForestRegressor: Fitted model for training
+    """
     x_train, y_train = flatten_graphs(graphs)
 
     model = RandomForestRegressor(
@@ -32,7 +43,16 @@ def train_baseline(graphs, seed=42):
     return model
 
 
-def predict_baseline(model, graphs):
+def predict_baseline(model: RandomForestRegressor, graphs)-> np.ndarray:
+    """
+    Uses trained Random Forest to predict failure impact for each node in supplied graph
+    Args:
+        model (RandomForestRegressor): Fitted model
+        graphs (list[torch_geometric.data.Data]): Graphs with node features and labels. Labels required by flattening implementation
+    Returns:
+        np.ndarray: Predicted failure impacts (total_nodes), preserving graph and node order in each graph
+
+    """
     x, _ = flatten_graphs(graphs)
 
     return model.predict(x)
